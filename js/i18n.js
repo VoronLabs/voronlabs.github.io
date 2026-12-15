@@ -6,9 +6,9 @@ export const SUPPORTED_LANGS = ["tr", "en"];
 
 export const STRINGS = Object.freeze({
   tr: {
-    pageTitle: "VoronLabs — Turing Gate & Bağımsız Mobil Oyun Stüdyosu",
+    pageTitle: "VoronLabs — Turing Gate, Magneto Press & Bağımsız Mobil Oyun Stüdyosu",
     pageDescription:
-      "VoronLabs resmi web sitesi. Turing Gate: siberpunk sınır güvenliği ve dedektiflik mobil oyunu — 21 dil, 8 elebaşı, 10 son, tamamen çevrimdışı oynanabilir.",
+      "VoronLabs resmi web sitesi. Turing Gate ve Magneto Press: 21 dil destekli, tamamen çevrimdışı oynanabilir bağımsız Android mobil oyunları.",
     skipToContent: "Ana içeriğe geç",
     brandSub: "Indie Mobile Studio",
     nav: {
@@ -87,9 +87,9 @@ export const STRINGS = Object.freeze({
   },
 
   en: {
-    pageTitle: "VoronLabs — Turing Gate & Independent Mobile Game Studio",
+    pageTitle: "VoronLabs — Turing Gate, Magneto Press & Independent Mobile Game Studio",
     pageDescription:
-      "Official website of VoronLabs. Turing Gate: cyberpunk border security and deduction game for Android — 21 languages, 8 bosses, 10 endings, playable offline.",
+      "Official website of VoronLabs. Turing Gate and Magneto Press: 21-language, offline-playable indie Android mobile games.",
     skipToContent: "Skip to main content",
     brandSub: "Indie Mobile Studio",
     nav: {

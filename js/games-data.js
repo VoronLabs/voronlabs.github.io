@@ -8,8 +8,10 @@ export const STUDIO = Object.freeze({
   email: "voronlabs1@gmail.com",
   siteUrl: "https://voronlabs.github.io/",
   privacyUrl: "https://voronlabs.github.io/turinggate-legal/",
+  magnetoPrivacyUrl: "https://voronlabs.github.io/magnetopress-legal/",
   appAdsUrl: "./app-ads.txt",
   playUrl: "https://play.google.com/store/apps/details?id=com.voronlabs.turinggate",
+  magnetoPlayUrl: "https://play.google.com/store/apps/details?id=com.voronlabs.magnetopress",
   year: 2026,
 });
 
@@ -162,18 +164,58 @@ export const GAMES = Object.freeze([
     privacyUrl: STUDIO.privacyUrl,
   },
   {
+    id: "magneto-press",
+    featured: true,
+    icon: "assets/magneto-icon-256.png",
+    name: "Magneto Press",
+    status: { tr: "Android · Google Play", en: "Android · Google Play" },
+    statusTone: "gold",
+    subtitle: {
+      tr: "Tek Elle Manyetik Hurda Presi & Arcade Oyunu",
+      en: "One-Hand Magnetic Scrap Crusher & Arcade Game",
+    },
+    description: {
+      tr: "Mıknatıs girdabıyla uçan hurdaları iki kızgın dişlinin arasına çek, 30 bölüm ve 5 dev boss'u ez, atölyeni ve kalıcı Yetenek Ağacını geliştir. 21 dil, %100 çevrimdışı oynanabilir, hesap ve IAP yok.",
+      en: "Pull flying scrap into twin molten gears with a magnetic vortex, crush 30 levels and 5 giant bosses, and upgrade your Workshop and permanent Talent Tree. 21 languages, 100% playable offline, no accounts or IAP.",
+    },
+    specs: {
+      tr: [
+        "Android (ARM64)",
+        "30 Bölüm & 5 Dev Boss",
+        "21 Dil (RTL destekli)",
+        "Çevrimdışı Oynanabilir",
+        "Tek Elle Dikey",
+        "Renk Körü Modu",
+        "30 / 60 / 120 FPS",
+        "Hesap & IAP Yok",
+      ],
+      en: [
+        "Android (ARM64)",
+        "30 Levels & 5 Giant Bosses",
+        "21 Languages (RTL Ready)",
+        "Playable Offline",
+        "One-Handed Portrait",
+        "Colorblind Mode",
+        "30 / 60 / 120 FPS",
+        "No Accounts or IAP",
+      ],
+    },
+    playUrl: STUDIO.magnetoPlayUrl,
+    privacyUrl: STUDIO.magnetoPrivacyUrl,
+  },
+  {
     id: "next-project",
     featured: false,
     name: { tr: "Sıradaki VoronLabs Projesi", en: "Next VoronLabs Title" },
     status: { tr: "Ar-Ge Aşamasında", en: "In R&D" },
     statusTone: "cyan",
     subtitle: {
-      tr: "Yeni taktiksel mobil deneyimler",
-      en: "New tactical mobile experiences",
+      tr: "Yeni taktiksel ve arcade mobil deneyimler",
+      en: "New tactical and arcade mobile experiences",
     },
     description: {
       tr: "VoronLabs; çevrimdışı çalışabilen, gizliliğe saygılı, sade ama derin mekanikli mobil oyunlar geliştirmeye odaklanır. Yeni projeler hazır oldukça bu katalogda yerini alacak.",
-      en: "VoronLabs builds focused, offline-capable, privacy-respecting mobile games with deep tactical loops. Upcoming releases will appear right here in the studio catalog.",
+      en: "VoronLabs builds focused, offline-capable, privacy-respecting mobile games with deep loops. Upcoming releases will appear right here in the studio catalog.",
     },
     specs: {
       tr: ["Çevrimdışı Öncelikli", "Gizlilik Odaklı", "Mobil Yerel"],
@@ -185,12 +227,12 @@ export const GAMES = Object.freeze([
 export const FAQS = Object.freeze([
   {
     q: {
-      tr: "Turing Gate internet olmadan oynanabilir mi?",
-      en: "Can I play Turing Gate offline?",
+      tr: "VoronLabs oyunları internet olmadan oynanabilir mi?",
+      en: "Can I play VoronLabs games offline?",
     },
     a: {
-      tr: "Evet. Tüm hikâye, elebaşı düelloları, günlük meydan okuma ve Siber Hücum dâhil oyunun tamamı internet bağlantısı olmadan oynanabilir. Çevrimdışı olduğunda reklam istenmez ve cihazdan veri çıkmaz.",
-      en: "Yes. The entire game — story mode, boss duels, daily challenges, and Cyber Rush — works completely offline. While offline, no ads are requested and no data leaves your device.",
+      tr: "Evet. Hem Turing Gate hem de Magneto Press internet bağlantısı olmadan %100 oynanabilir. Çevrimdışı olduğunda reklam istenmez ve cihazdan veri çıkmaz.",
+      en: "Yes. Both Turing Gate and Magneto Press are 100% playable without an internet connection. While offline, no ads are requested and no data leaves your device.",
     },
   },
   {
@@ -199,8 +241,8 @@ export const FAQS = Object.freeze([
       en: "Where is my game progress stored?",
     },
     a: {
-      tr: "İlerlemen, ayarların ve açtığın içerikler yalnızca kendi cihazında saklanır; VoronLabs sunucularında hesap veya kişisel veri tutulmaz. Cihazında Android Google Yedekleme açıksa sistem kendi ayarlarına göre yedekleme yapabilir.",
-      en: "Your progress, settings, and unlocks are stored locally on your device. VoronLabs operates no user accounts or servers. If Google Backup is enabled on your Android device, Android manages backups under Google's own policy.",
+      tr: "İlerlemen, ayarların ve açtığın içerikler yalnızca kendi cihazında saklanır; VoronLabs sunucularında hesap veya kişisel veri tutulmaz. Magneto Press'te ayrıca Ayarlar > Kayıt Yedek menüsünden çevrimdışı MP1-... yedek koduyla cihazlar arası aktarım yapabilirsin.",
+      en: "Your progress, settings, and unlocks are stored locally on your device. VoronLabs operates no user accounts or servers. In Magneto Press, you can also transfer saves offline using an MP1-... backup code under Settings > Save Backup.",
     },
   },
   {
@@ -209,8 +251,8 @@ export const FAQS = Object.freeze([
       en: "How do I update my ad & privacy consent preferences?",
     },
     a: {
-      tr: "Yasal olarak gerekli bölgelerde (AEA, Birleşik Krallık, İsviçre vb.) ilk açılışta Google UMP rıza ekranı gösterilir. Tercihlerini istediğin zaman oyun içindeki Ayarlar > Gizlilik menüsünden güncelleyebilirsin.",
-      en: "In regions where required (such as the EEA, UK, and Switzerland), Google UMP prompts for your consent. You can review or change your preferences at any time inside the game via Settings > Privacy.",
+      tr: "Yasal olarak gerekli bölgelerde (AEA, Birleşik Krallık, İsviçre vb.) ilk açılışta Google UMP rıza ekranı gösterilir. Tercihlerini istediğin zaman oyun içindeki Ayarlar > Gizlilik / Gizlilik tercihleri menüsünden güncelleyebilirsin.",
+      en: "In regions where required (such as the EEA, UK, and Switzerland), Google UMP prompts for your consent. You can review or change your preferences at any time inside the game via Settings > Privacy / Privacy options.",
     },
   },
   {
@@ -219,8 +261,8 @@ export const FAQS = Object.freeze([
       en: "Which languages and accessibility options are supported?",
     },
     a: {
-      tr: "Türkçe ve İngilizce dâhil 21 dil (Arapça, Farsça ve İbranice için sağdan sola dizilim dâhil), renk körü modu, flaşları azaltma seçeneği, 3 kademeli grafik ayarı ve 30/60/120 hedef FPS desteği bulunur.",
-      en: "Turing Gate supports 21 languages (including full RTL layout for Arabic, Persian, and Hebrew), colorblind mode, reduced-flash mode, 3 graphics quality tiers, and 30/60/120 target FPS options.",
+      tr: "Oyunlarımızda Türkçe ve İngilizce dâhil 21 dil (Arapça, Farsça ve İbranice için sağdan sola dizilim dâhil), renk körü modu, flaş/sarsıntı azaltma seçeneği, grafik kalitesi ve 30/60/120 hedef FPS desteği bulunur.",
+      en: "Our games support 21 languages (including full RTL layout for Arabic, Persian, and Hebrew), colorblind mode, reduced-flash/shake options, graphics quality settings, and 30/60/120 target FPS.",
     },
   },
 ]);
