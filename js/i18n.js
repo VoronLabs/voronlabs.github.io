@@ -10,7 +10,7 @@ export const STRINGS = Object.freeze({
     pageDescription:
       "VoronLabs resmi web sitesi. Turing Gate ve Magneto Press: 21 dil destekli, tamamen çevrimdışı oynanabilir bağımsız Android mobil oyunları.",
     skipToContent: "Ana içeriğe geç",
-    brandSub: "Indie Mobile Studio",
+    brandSub: "INDIE MOBILE STUDIO",
     nav: {
       features: "Özellikler",
       gallery: "Ekranlar",
@@ -91,7 +91,7 @@ export const STRINGS = Object.freeze({
     pageDescription:
       "Official website of VoronLabs. Turing Gate and Magneto Press: 21-language, offline-playable indie Android mobile games.",
     skipToContent: "Skip to main content",
-    brandSub: "Indie Mobile Studio",
+    brandSub: "INDIE MOBILE STUDIO",
     nav: {
       features: "Features",
       gallery: "Screenshots",

@@ -11,7 +11,7 @@ export const STUDIO = Object.freeze({
   magnetoPrivacyUrl: "https://voronlabs.github.io/magnetopress-legal/",
   appAdsUrl: "./app-ads.txt",
   playUrl: "https://play.google.com/store/apps/details?id=com.voronlabs.turinggate",
-  magnetoPlayUrl: "https://play.google.com/store/apps/details?id=com.voronlabs.magnetopress",
+  magnetoPlayUrl: null, // Yayına geçince: "https://play.google.com/store/apps/details?id=com.voronlabs.magnetopress"
   year: 2026,
 });
 
@@ -168,7 +168,7 @@ export const GAMES = Object.freeze([
     featured: true,
     icon: "assets/magneto-icon-256.png",
     name: "Magneto Press",
-    status: { tr: "Android · Google Play", en: "Android · Google Play" },
+    status: { tr: "Yakında · Google Play", en: "Coming Soon · Google Play" },
     statusTone: "gold",
     subtitle: {
       tr: "Tek Elle Manyetik Hurda Presi & Arcade Oyunu",
