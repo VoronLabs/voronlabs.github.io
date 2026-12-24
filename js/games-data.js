@@ -9,8 +9,10 @@ export const STUDIO = Object.freeze({
   siteUrl: "https://voronlabs.github.io/",
   privacyUrl: "https://voronlabs.github.io/turinggate-legal/",
   magnetoPrivacyUrl: "https://voronlabs.github.io/magnetopress-legal/",
+  batteryPrivacyUrl: "https://voronlabs.github.io/batterydefender-legal/",
   appAdsUrl: "./app-ads.txt",
   playUrl: "https://play.google.com/store/apps/details?id=com.voronlabs.turinggate",
+  batteryPlayUrl: null, // Yayına geçince: "https://play.google.com/store/apps/details?id=com.voronlabs.batterydefender"
   magnetoPlayUrl: null, // Yayına geçince: "https://play.google.com/store/apps/details?id=com.voronlabs.magnetopress"
   year: 2026,
 });
@@ -204,6 +206,28 @@ export const GAMES = Object.freeze([
     privacyUrl: STUDIO.magnetoPrivacyUrl,
   },
   {
+    id: "battery-defender",
+    featured: true,
+    icon: "assets/battery-icon-256.png",
+    name: { tr: "Batarya Savunucu", en: "Battery Defender" },
+    status: { tr: "Yakında · Google Play", en: "Coming Soon · Google Play" },
+    statusTone: "gold",
+    subtitle: {
+      tr: "Telefonun İçinde Geçen Arcade Savunma Oyunu",
+      en: "Arcade Defense Game Set Inside a Phone",
+    },
+    description: {
+      tr: "Siber böcekleri ez, tuzak hata pencerelerini kapat ve 90 saniye boyunca bataryayı koru. Her biri ayrı yöntemle yenilen 4 boss, günlük görevler ve 3 mod. 21 dil, internetsiz oynanabilir; hesap ve uygulama içi satın alma yok.",
+      en: "Smash cyber bugs, close trap error windows, and keep the battery alive for 90 seconds. 4 bosses that each fall in their own way, daily quests, and 3 modes. 21 languages, playable offline, no accounts, and no in-app purchases.",
+    },
+    specs: {
+      tr: ["Android (ARM64)", "4 Boss & 3 Mod", "21 Dil (RTL destekli)", "Çevrimdışı Oynanabilir", "Tek Elle Dikey", "Renk Körü Modu", "30 / 60 / 120 FPS", "Hesap & IAP Yok"],
+      en: ["Android (ARM64)", "4 Bosses & 3 Modes", "21 Languages (RTL Ready)", "Playable Offline", "One-Handed Portrait", "Colorblind Mode", "30 / 60 / 120 FPS", "No Accounts or IAP"],
+    },
+    playUrl: STUDIO.batteryPlayUrl,
+    privacyUrl: STUDIO.batteryPrivacyUrl,
+  },
+  {
     id: "next-project",
     featured: false,
     name: { tr: "Sıradaki VoronLabs Projesi", en: "Next VoronLabs Title" },
@@ -231,8 +255,8 @@ export const FAQS = Object.freeze([
       en: "Can I play VoronLabs games offline?",
     },
     a: {
-      tr: "Evet. Hem Turing Gate hem de Magneto Press internet bağlantısı olmadan %100 oynanabilir. Çevrimdışı olduğunda reklam istenmez ve cihazdan veri çıkmaz.",
-      en: "Yes. Both Turing Gate and Magneto Press are 100% playable without an internet connection. While offline, no ads are requested and no data leaves your device.",
+      tr: "Evet. Bütün VoronLabs oyunları (Turing Gate, Magneto Press ve Batarya Savunucu) internet bağlantısı olmadan oynanabilir. Çevrimdışı olduğunda reklam istenmez ve cihazdan veri çıkmaz.",
+      en: "Yes. All VoronLabs games (Turing Gate, Magneto Press, and Battery Defender) can be played without an internet connection. While offline, no ads are requested and no data leaves your device.",
     },
   },
   {
