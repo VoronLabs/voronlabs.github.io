@@ -3,7 +3,7 @@
    ========================================================================== */
 
 import { STUDIO, STATS, PILLARS, SCREENSHOTS, GAMES, FAQS } from "./games-data.js";
-import { STRINGS, resolveInitialLang, getText } from "./i18n.js";
+import { STRINGS, detectLang, resolveInitialLang, getText } from "./i18n.js";
 
 const SVG_NS = "http://www.w3.org/2000/svg";
 
@@ -343,9 +343,6 @@ function applyTheme(theme) {
 function applyLanguage(lang) {
   state.lang = lang === "tr" ? "tr" : "en";
   document.documentElement.lang = state.lang;
-  try {
-    window.localStorage.setItem("voronlabs_lang", state.lang);
-  } catch (_) {}
 
   document.title = getText(state.lang, "pageTitle");
   const descMeta = document.querySelector('meta[name="description"]');
@@ -361,9 +358,8 @@ function applyLanguage(lang) {
     if (val) node.setAttribute("aria-label", val);
   });
 
-  document.querySelectorAll(".lang-btn").forEach((btn) => {
-    btn.setAttribute("aria-pressed", String(btn.dataset.lang === state.lang));
-  });
+  const langSelect = document.getElementById("lang-select");
+  if (langSelect) langSelect.value = state.lang;
 
   renderStats(state.lang);
   renderPillars(state.lang);
@@ -409,9 +405,18 @@ function init() {
   const yearEl = document.getElementById("footer-year");
   if (yearEl) yearEl.textContent = String(STUDIO.year);
 
-  document.querySelectorAll(".lang-btn").forEach((btn) => {
-    btn.addEventListener("click", () => applyLanguage(btn.dataset.lang));
-  });
+  const langSelect = document.getElementById("lang-select");
+  if (langSelect) {
+    // The detected language always leads the list, whichever one is selected
+    const detected = langSelect.querySelector(`option[value="${detectLang()}"]`);
+    if (detected) langSelect.prepend(detected);
+    langSelect.addEventListener("change", () => {
+      applyLanguage(langSelect.value);
+      try {
+        window.localStorage.setItem("voronlabs_lang", state.lang);
+      } catch (_) {}
+    });
+  }
 
   const themeBtn = document.getElementById("theme-toggle");
   if (themeBtn) {

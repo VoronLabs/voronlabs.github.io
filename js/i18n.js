@@ -6,9 +6,9 @@ export const SUPPORTED_LANGS = ["tr", "en"];
 
 export const STRINGS = Object.freeze({
   tr: {
-    pageTitle: "VoronLabs — Turing Gate, Magneto Press & Bağımsız Mobil Oyun Stüdyosu",
+    pageTitle: "VoronLabs — Turing Gate & Bağımsız Mobil Oyun Stüdyosu",
     pageDescription:
-      "VoronLabs resmi web sitesi. Turing Gate, Magneto Press, Batarya Savunucu, Glitch Master, DungeonCrawl, Kopya & Kaos ve Kusursuz Dilim: 21 dilde, çevrimdışı oynanabilir bağımsız Android oyunları.",
+      "VoronLabs resmi web sitesi. Turing Gate, Batarya Savunucu, Glitch Master, Kopya & Kaos ve Kusursuz Dilim: 21 dilde, çevrimdışı oynanabilir bağımsız Android oyunları.",
     skipToContent: "Ana içeriğe geç",
     brandSub: "INDIE MOBILE STUDIO",
     nav: {
@@ -17,6 +17,7 @@ export const STRINGS = Object.freeze({
       studio: "Oyunlar",
       privacy: "Gizlilik",
       support: "Destek",
+      langLabel: "Dil",
       menuAria: "Gezinme menüsünü aç veya kapat",
       themeToLight: "Açık temaya geç",
       themeToDark: "Koyu temaya geç",
@@ -87,9 +88,9 @@ export const STRINGS = Object.freeze({
   },
 
   en: {
-    pageTitle: "VoronLabs — Turing Gate, Magneto Press & Independent Mobile Game Studio",
+    pageTitle: "VoronLabs — Turing Gate & Independent Mobile Game Studio",
     pageDescription:
-      "Official website of VoronLabs. Turing Gate, Magneto Press, Battery Defender, Glitch Master, DungeonCrawl, Copy & Chaos, and Doner Blade: indie Android games in 21 languages, playable offline.",
+      "Official website of VoronLabs. Turing Gate, Battery Defender, Glitch Master, Copy & Chaos, and Doner Blade: indie Android games in 21 languages, playable offline.",
     skipToContent: "Skip to main content",
     brandSub: "INDIE MOBILE STUDIO",
     nav: {
@@ -98,6 +99,7 @@ export const STRINGS = Object.freeze({
       studio: "Games",
       privacy: "Privacy",
       support: "Support",
+      langLabel: "Language",
       menuAria: "Toggle navigation menu",
       themeToLight: "Switch to light theme",
       themeToDark: "Switch to dark theme",
@@ -168,6 +170,18 @@ export const STRINGS = Object.freeze({
   },
 });
 
+/** First supported language in the visitor's browser list; English otherwise. */
+export function detectLang() {
+  const list = navigator.languages && navigator.languages.length
+    ? navigator.languages
+    : [navigator.language || "en"];
+  for (const raw of list) {
+    const code = String(raw || "").toLowerCase().split("-")[0];
+    if (SUPPORTED_LANGS.includes(code)) return code;
+  }
+  return "en";
+}
+
 export function resolveInitialLang() {
   try {
     const urlLang = new URLSearchParams(window.location.search).get("lang");
@@ -183,16 +197,7 @@ export function resolveInitialLang() {
     }
   } catch (_) {}
 
-  const navLangs = navigator.languages && navigator.languages.length
-    ? navigator.languages
-    : [navigator.language || "en"];
-
-  for (const raw of navLangs) {
-    const code = String(raw || "").toLowerCase().split("-")[0];
-    if (code === "tr") return "tr";
-    if (code === "en") return "en";
-  }
-  return "en";
+  return detectLang();
 }
 
 export function getText(lang, path) {

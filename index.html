@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>VoronLabs — Turing Gate &amp; Independent Mobile Game Studio</title>
-  <meta name="description" content="Official website of VoronLabs. Turing Gate: cyberpunk border security and deduction game for Android — 21 languages, 8 bosses, 10 endings, playable offline.">
+  <meta name="description" content="Official website of VoronLabs. Turing Gate: cyberpunk border security and deduction game for Android — 21 languages, 12 bosses, 10 endings, playable offline.">
   <meta name="theme-color" content="#070d19">
   <link rel="canonical" href="https://voronlabs.github.io/">
   <link rel="icon" type="image/png" href="assets/favicon.png">
@@ -53,9 +53,14 @@
       </nav>
 
       <div class="nav-controls">
-        <div class="lang-switch" role="group" aria-label="Language">
-          <button type="button" class="lang-btn" data-lang="tr" aria-pressed="false">TR</button>
-          <button type="button" class="lang-btn" data-lang="en" aria-pressed="true">EN</button>
+        <div class="lang-picker">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.9 5.6 3.9 9S14.6 18.4 12 21c-2.6-2.6-3.9-5.6-3.9-9S9.4 5.6 12 3z"/>
+          </svg>
+          <select id="lang-select" data-i18n-aria="nav.langLabel" aria-label="Language">
+            <option value="en" lang="en">English</option>
+            <option value="tr" lang="tr">Türkçe</option>
+          </select>
         </div>
 
         <button type="button" class="icon-btn" id="theme-toggle" aria-label="Switch to light theme" title="Switch to light theme">
@@ -112,7 +117,7 @@
               <span data-i18n="hero.ctaPlay">Google Play</span>
             </a>
             <a class="btn btn-secondary" href="#gallery" data-i18n="hero.ctaGallery">See Gameplay</a>
-            <a class="btn btn-ghost" href="https://voronlabs.github.io/turinggate-legal/" data-i18n="hero.ctaPrivacy">Privacy Policy</a>
+            <a class="btn btn-ghost" href="./turinggate-legal/" data-i18n="hero.ctaPrivacy">Privacy Policy</a>
           </div>
 
           <div class="hero-chips">
@@ -145,7 +150,7 @@
       <div class="container">
         <div class="stats-grid" id="stats-grid">
           <div class="stat-card"><div class="stat-value">21</div><div class="stat-label">Supported Languages</div></div>
-          <div class="stat-card"><div class="stat-value">8</div><div class="stat-label">Unique Boss Duels</div></div>
+          <div class="stat-card"><div class="stat-value">12</div><div class="stat-label">Unique Boss Duels</div></div>
           <div class="stat-card"><div class="stat-value">10</div><div class="stat-label">Story Endings</div></div>
           <div class="stat-card"><div class="stat-value">100%</div><div class="stat-label">Playable Offline</div></div>
         </div>
@@ -173,8 +178,8 @@
             <p>Expose lies by matching the right question to your suspicion, and crack armored copies with circuit, sequence, or lock bypass mini-games.</p>
           </article>
           <article class="pillar-card">
-            <h3>8 Boss Duels &amp; Daily Rules</h3>
-            <p>Adapt to daily banned sectors and pulse limits, face 8 bosses with unique mini-games, and test your reflexes in Cyber Rush.</p>
+            <h3>12 Boss Duels &amp; Daily Rules</h3>
+            <p>Adapt to daily banned sectors and pulse limits, face 12 bosses with unique mini-games, and test your reflexes in Cyber Rush.</p>
           </article>
           <article class="pillar-card">
             <h3>Branching Story &amp; 10 Endings</h3>
@@ -256,7 +261,7 @@
           </div>
 
           <div class="privacy-actions">
-            <a class="btn btn-primary" href="https://voronlabs.github.io/turinggate-legal/" data-i18n="privacy.btnPolicy">
+            <a class="btn btn-primary" href="./turinggate-legal/" data-i18n="privacy.btnPolicy">
               Read Privacy Policy (21 Languages)
             </a>
             <a class="btn btn-secondary" href="./app-ads.txt" data-i18n="privacy.btnAppAds">
@@ -321,7 +326,7 @@
         &copy; <span id="footer-year">2026</span> VoronLabs · <span data-i18n="footer.rights">All rights reserved.</span>
       </div>
       <nav class="footer-links" aria-label="Footer">
-        <a href="https://voronlabs.github.io/turinggate-legal/" data-i18n="hero.ctaPrivacy">Privacy Policy</a>
+        <a href="./turinggate-legal/" data-i18n="hero.ctaPrivacy">Privacy Policy</a>
         <a href="./app-ads.txt">app-ads.txt</a>
         <a href="mailto:voronlabs1@gmail.com">voronlabs1@gmail.com</a>
         <a href="#top" data-i18n="footer.backToTop">Back to top</a>

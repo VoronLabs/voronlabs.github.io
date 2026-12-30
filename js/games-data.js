@@ -7,19 +7,15 @@ export const STUDIO = Object.freeze({
   name: "VoronLabs",
   email: "voronlabs1@gmail.com",
   siteUrl: "https://voronlabs.github.io/",
-  privacyUrl: "https://voronlabs.github.io/turinggate-legal/",
-  magnetoPrivacyUrl: "https://voronlabs.github.io/magnetopress-legal/",
-  batteryPrivacyUrl: "https://voronlabs.github.io/batterydefender-legal/",
-  glitchPrivacyUrl: "https://voronlabs.github.io/glitchmaster-legal/",
-  dungeonPrivacyUrl: "https://voronlabs.github.io/dungeoncrawl-legal/",
-  copyPrivacyUrl: "https://voronlabs.github.io/copyandcaos-legal/",
-  donerPrivacyUrl: "https://voronlabs.github.io/perfectslice-legal/",
+  privacyUrl: "./turinggate-legal/",
+  batteryPrivacyUrl: "./batterydefender-legal/",
+  glitchPrivacyUrl: "./glitchmaster-legal/",
+  copyPrivacyUrl: "./copyandcaos-legal/",
+  donerPrivacyUrl: "./perfectslice-legal/",
   appAdsUrl: "./app-ads.txt",
   playUrl: "https://play.google.com/store/apps/details?id=com.voronlabs.turinggate",
   batteryPlayUrl: null, // Yayına geçince: "https://play.google.com/store/apps/details?id=com.voronlabs.batterydefender"
-  magnetoPlayUrl: null, // Yayına geçince: "https://play.google.com/store/apps/details?id=com.voronlabs.magnetopress"
   glitchPlayUrl: null, // Yayına geçince: "https://play.google.com/store/apps/details?id=com.voronlabs.glitchmaster"
-  dungeonPlayUrl: null, // Yayına geçince: "https://play.google.com/store/apps/details?id=com.voronlabs.dungeoncrawl"
   copyPlayUrl: null, // Yayına geçince: "https://play.google.com/store/apps/details?id=com.voronlabs.copyandcaos"
   donerPlayUrl: null, // Yayına geçince: "https://play.google.com/store/apps/details?id=com.voronlabs.perfectslice"
   year: 2026,
@@ -27,7 +23,7 @@ export const STUDIO = Object.freeze({
 
 export const STATS = Object.freeze([
   { value: "21", label: { tr: "Desteklenen Dil", en: "Supported Languages" } },
-  { value: "8", label: { tr: "Özgün Elebaşı Düellosu", en: "Unique Boss Duels" } },
+  { value: "12", label: { tr: "Özgün Elebaşı Düellosu", en: "Unique Boss Duels" } },
   { value: "10", label: { tr: "Farklı Hikâye Sonu", en: "Story Endings" } },
   { value: "100%", label: { tr: "Çevrimdışı Oynanabilir", en: "Playable Offline" } },
 ]);
@@ -64,12 +60,12 @@ export const PILLARS = Object.freeze([
     accent: "gold",
     icon: "shield",
     title: {
-      tr: "8 Elebaşı & Değişen Vardiya Kuralları",
-      en: "8 Boss Duels & Daily Rules",
+      tr: "12 Elebaşı & Değişen Vardiya Kuralları",
+      en: "12 Boss Duels & Daily Rules",
     },
     desc: {
-      tr: "Yasaklı sektörler ve nabız sınırları her gün değişir. Her 5 günde bir özel mini oyunuyla gelen 8 elebaşıyla yüzleş; Gün 40 maratonu, sonsuz mod ve 30 saniyelik Siber Hücum'a gir.",
-      en: "Banned sectors, ID rules, and pulse limits shift every day. Confront 8 bosses with unique mini-games, survive the Day 40 gauntlet, and test your speed in Cyber Rush.",
+      tr: "Yasaklı sektörler ve nabız sınırları her gün değişir. Her biri ayrı bir düelloyla gelen 12 elebaşıyla yüzleş, hikâyeyi Gün 60'a kadar sürdür; sonsuz moda ve 30 saniyelik Siber Hücum'a gir.",
+      en: "Banned sectors, ID rules, and pulse limits shift every day. Confront 12 bosses, each with its own duel, follow the story through Day 60, and test your speed in Endless mode and the 30-second Cyber Rush.",
     },
   },
   {
@@ -128,8 +124,8 @@ export const SCREENSHOTS = Object.freeze([
       en: "Boss Duel",
     },
     caption: {
-      tr: "Kara Dul'un Yalan Ağı dâhil 8 elebaşına özel yüksek tempolu mini oyunlar.",
-      en: "High-stakes bespoke mini-games for all 8 bosses, including Dark Widow.",
+      tr: "Kara Dul'un Yalan Ağı dâhil 12 elebaşına özel yüksek tempolu mini oyunlar.",
+      en: "High-stakes bespoke mini-games for all 12 bosses, including Dark Widow.",
     },
   },
 ]);
@@ -174,46 +170,6 @@ export const GAMES = Object.freeze([
     privacyUrl: STUDIO.privacyUrl,
   },
   {
-    id: "magneto-press",
-    featured: true,
-    icon: "assets/magneto-icon-256.png",
-    name: "Magneto Press",
-    status: { tr: "Yakında · Google Play", en: "Coming Soon · Google Play" },
-    statusTone: "gold",
-    subtitle: {
-      tr: "Tek Elle Manyetik Hurda Presi & Arcade Oyunu",
-      en: "One-Hand Magnetic Scrap Crusher & Arcade Game",
-    },
-    description: {
-      tr: "Mıknatıs girdabıyla uçan hurdaları iki kızgın dişlinin arasına çek, 30 bölüm ve 5 dev boss'u ez, atölyeni ve kalıcı Yetenek Ağacını geliştir. 21 dil, %100 çevrimdışı oynanabilir, hesap ve IAP yok.",
-      en: "Pull flying scrap into twin molten gears with a magnetic vortex, crush 30 levels and 5 giant bosses, and upgrade your Workshop and permanent Talent Tree. 21 languages, 100% playable offline, no accounts or IAP.",
-    },
-    specs: {
-      tr: [
-        "Android (ARM64)",
-        "30 Bölüm & 5 Dev Boss",
-        "21 Dil (RTL destekli)",
-        "Çevrimdışı Oynanabilir",
-        "Tek Elle Dikey",
-        "Renk Körü Modu",
-        "30 / 60 / 120 FPS",
-        "Hesap & IAP Yok",
-      ],
-      en: [
-        "Android (ARM64)",
-        "30 Levels & 5 Giant Bosses",
-        "21 Languages (RTL Ready)",
-        "Playable Offline",
-        "One-Handed Portrait",
-        "Colorblind Mode",
-        "30 / 60 / 120 FPS",
-        "No Accounts or IAP",
-      ],
-    },
-    playUrl: STUDIO.magnetoPlayUrl,
-    privacyUrl: STUDIO.magnetoPrivacyUrl,
-  },
-  {
     id: "battery-defender",
     featured: true,
     icon: "assets/battery-icon-256.png",
@@ -256,28 +212,6 @@ export const GAMES = Object.freeze([
     },
     playUrl: STUDIO.glitchPlayUrl,
     privacyUrl: STUDIO.glitchPrivacyUrl,
-  },
-  {
-    id: "dungeoncrawl",
-    featured: true,
-    icon: "assets/dungeon-icon-256.png",
-    name: "DungeonCrawl",
-    status: { tr: "Yakında · Google Play", en: "Coming Soon · Google Play" },
-    statusTone: "gold",
-    subtitle: {
-      tr: "Zindanda Geçen Arcade Pinball Oyunu",
-      en: "Arcade Pinball Set in a Dungeon",
-    },
-    description: {
-      tr: "Topunu fırlat, iskeletleri ez, odayı temizle ve her 5. odada İskelet Kral'la yüzleş. 3 yetenek, 6 top, 4 masa teması ve 14 başarım. 21 dil; tamamen internetsiz, reklamsız ve veri toplamayan bir oyun.",
-      en: "Launch your ball, smash skeletons, clear the room, and face the Skeleton King in every 5th room. 3 abilities, 6 balls, 4 table themes, and 14 achievements. 21 languages, fully offline, no ads, and no data collection.",
-    },
-    specs: {
-      tr: ["Android (ARM64)", "5 Oda & İskelet Kral", "21 Dil (RTL destekli)", "İnternet İzni Yok", "Reklamsız", "Tek Elle Dikey", "Hesap & IAP Yok"],
-      en: ["Android (ARM64)", "5 Rooms & Skeleton King", "21 Languages (RTL Ready)", "No Internet Permission", "No Ads", "One-Handed Portrait", "No Accounts or IAP"],
-    },
-    playUrl: STUDIO.dungeonPlayUrl,
-    privacyUrl: STUDIO.dungeonPrivacyUrl,
   },
   {
     id: "copy-and-chaos",
@@ -351,8 +285,8 @@ export const FAQS = Object.freeze([
       en: "Can I play VoronLabs games offline?",
     },
     a: {
-      tr: "Evet. Bütün VoronLabs oyunları internet bağlantısı olmadan oynanabilir. Çevrimdışı olduğunda reklam istenmez ve cihazdan veri çıkmaz. DungeonCrawl, Kopya & Kaos ve Kusursuz Dilim tamamen reklamsızdır ve internet izni istemez.",
-      en: "Yes. All VoronLabs games can be played without an internet connection. While offline, no ads are requested and no data leaves your device. DungeonCrawl, Copy & Chaos, and Doner Blade have no ads at all and do not ask for internet permission.",
+      tr: "Evet. Bütün VoronLabs oyunları internet bağlantısı olmadan oynanabilir. Çevrimdışı olduğunda reklam istenmez ve cihazdan veri çıkmaz. Kopya & Kaos ve Kusursuz Dilim tamamen reklamsızdır ve internet izni istemez.",
+      en: "Yes. All VoronLabs games can be played without an internet connection. While offline, no ads are requested and no data leaves your device. Copy & Chaos and Doner Blade have no ads at all and do not ask for internet permission.",
     },
   },
   {
@@ -361,8 +295,8 @@ export const FAQS = Object.freeze([
       en: "Where is my game progress stored?",
     },
     a: {
-      tr: "İlerlemen, ayarların ve açtığın içerikler kendi cihazında, Android yedeklemesi açıksa kendi Google hesabının yedeğinde saklanır; VoronLabs hesap veya kişisel veri tutmaz. Magneto Press'te ayrıca Ayarlar > Kayıt Yedek menüsünden çevrimdışı MP1-... yedek koduyla cihazlar arası aktarım yapabilirsin.",
-      en: "Your progress, settings, and unlocks are stored on your device and, if Android backup is on, in your own Google account's backup. VoronLabs operates no user accounts or servers. In Magneto Press, you can also transfer saves offline using an MP1-... backup code under Settings > Save Backup.",
+      tr: "İlerlemen, ayarların ve açtığın içerikler kendi cihazında, Android yedeklemesi açıksa kendi Google hesabının yedeğinde saklanır; VoronLabs hesap veya kişisel veri tutmaz.",
+      en: "Your progress, settings, and unlocks are stored on your device and, if Android backup is on, in your own Google account's backup. VoronLabs operates no user accounts or servers.",
     },
   },
   {
@@ -371,8 +305,8 @@ export const FAQS = Object.freeze([
       en: "How do I update my ad & privacy consent preferences?",
     },
     a: {
-      tr: "Reklam gösteren oyunlarımızda (Turing Gate, Magneto Press, Batarya Savunucu ve Glitch Master), yasal olarak gerekli bölgelerde (AEA, Birleşik Krallık, İsviçre vb.) ilk açılışta Google UMP rıza ekranı gösterilir. Tercihlerini istediğin zaman oyun içindeki Ayarlar > Gizlilik / Gizlilik tercihleri menüsünden güncelleyebilirsin.",
-      en: "In our games that show ads (Turing Gate, Magneto Press, Battery Defender, and Glitch Master), Google UMP prompts for your consent where required, such as in the EEA, UK, and Switzerland. You can review or change your preferences at any time inside the game via Settings > Privacy / Privacy options.",
+      tr: "Reklam gösteren oyunlarımızda (Turing Gate, Batarya Savunucu ve Glitch Master), yasal olarak gerekli bölgelerde (AEA, Birleşik Krallık, İsviçre vb.) ilk açılışta Google UMP rıza ekranı gösterilir. Tercihlerini istediğin zaman oyun içindeki Ayarlar > Gizlilik / Gizlilik tercihleri menüsünden güncelleyebilirsin.",
+      en: "In our games that show ads (Turing Gate, Battery Defender, and Glitch Master), Google UMP prompts for your consent where required, such as in the EEA, UK, and Switzerland. You can review or change your preferences at any time inside the game via Settings > Privacy / Privacy options.",
     },
   },
   {

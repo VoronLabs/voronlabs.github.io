@@ -87,31 +87,29 @@
   gap: 8px;
 }
 
-.lang-switch {
+.lang-picker {
+  position: relative;
   display: inline-flex;
   align-items: center;
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-pill);
-  padding: 3px;
-}
-
-.lang-btn {
-  border: 0;
-  background: transparent;
   color: var(--muted);
-  font-family: var(--font-mono);
-  font-size: 0.78rem;
-  font-weight: 650;
-  padding: 4px 10px;
-  border-radius: var(--radius-pill);
-  cursor: pointer;
-  transition: background var(--t-fast), color var(--t-fast);
 }
 
-.lang-btn[aria-pressed="true"] {
-  background: var(--cyan-soft);
-  color: var(--cyan-text);
+.lang-picker svg {
+  position: absolute;
+  left: 10px;
+  pointer-events: none;
+}
+
+.lang-picker select {
+  height: 36px;
+  padding: 0 8px 0 32px;
+  background: var(--surface-solid);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  color: var(--fg-soft);
+  font: inherit;
+  font-size: 0.86rem;
+  cursor: pointer;
 }
 
 .icon-btn {
@@ -575,7 +573,6 @@
 }
 
 .game-card--upcoming {
-  grid-column: 1 / -1;
   border-style: dashed;
   background: linear-gradient(180deg, var(--surface), transparent);
 }
@@ -952,5 +949,23 @@
 
   .hero-actions .btn {
     width: 100%;
+  }
+}
+
+/* Narrow phones: make room for the language menu beside the brand */
+@media (max-width: 420px) {
+  .brand-sub,
+  .lang-picker svg {
+    display: none;
+  }
+
+  .lang-picker select {
+    padding-left: 8px;
+  }
+}
+
+@media (max-width: 345px) {
+  .brand-text {
+    display: none;
   }
 }

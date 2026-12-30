@@ -1,0 +1,971 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Glitch Master — Gizlilik Politikası / Privacy Policy</title>
+<meta name="description" content="Glitch Master mobil oyununun gizlilik politikası. Privacy policy of the Glitch Master mobile game.">
+<style>
+  :root { color-scheme: light dark; --bg: #ffffff; --fg: #1b2330; --muted: #5a6577; --line: #dde3ec; --accent: #6d3bd1; --field: #f4f7fa; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0a0f1a; --fg: #e6edf6; --muted: #9aa8bd; --line: #233047; --accent: #b79bff; --field: #111a2c; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", Arial, sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 32px 16px 64px; }
+  /* Üst bölüm: marka + seçilen dilde başlık, yanında tek açılır dil listesi (21 dil) */
+  .top { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 12px 16px; padding-bottom: 16px; border-bottom: 1px solid var(--line); }
+  .heading { min-width: 0; }
+  .brand { color: var(--muted); font-size: 0.92rem; margin: 0 0 2px; }
+  h1 { font-size: 1.6rem; line-height: 1.25; margin: 0; }
+  .lang-picker { position: relative; display: flex; align-items: center; }
+  .lang-picker .globe { position: absolute; inset-inline-start: 11px; width: 18px; height: 18px; fill: none; stroke: var(--muted); stroke-width: 1.6; pointer-events: none; }
+  .lang-picker select { font: inherit; font-size: 0.95rem; color: var(--fg); background-color: var(--field); border: 1px solid var(--line); border-radius: 8px; padding: 7px 12px; padding-inline-start: 38px; min-width: 200px; max-width: 100%; cursor: pointer; }
+  .lang-picker select:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  html:not(.js) .lang-picker { display: none; }
+  .visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+  .nojs-langs { margin: 12px 0 0; font-size: 0.92rem; }
+  h2 { font-size: 1.25rem; margin: 40px 0 8px; padding-top: 16px; border-top: 1px solid var(--line); }
+  h3 { font-size: 1.02rem; margin: 22px 0 4px; }
+  p, li { margin: 0 0 10px; }
+  .meta { color: var(--muted); font-size: 0.92rem; margin: 0 0 16px; }
+  .note { color: var(--muted); font-size: 0.88rem; font-style: italic; margin: -8px 0 16px; }
+  a { color: var(--accent); }
+  .summary { border: 1px solid var(--line); border-radius: 10px; padding: 12px 16px; margin: 12px 0 0; }
+  .summary ul { margin: 0; padding-inline-start: 20px; }
+  /* Seçilen dil gösterilir, diğerleri gizlenir; başlığı üstteki h1 taşır. JavaScript kapalıysa bütün diller alt alta görünür */
+  html.js section[data-lang] { display: none; }
+  html.js section[data-lang].current { display: block; padding-top: 20px; }
+  html.js .policy-title { display: none; }
+</style>
+</head>
+<body>
+<main>
+  <header class="top">
+    <div class="heading">
+      <p class="brand">Glitch Master · VoronLabs</p>
+      <h1 id="page-title">Gizlilik Politikası / Privacy Policy</h1>
+    </div>
+    <div class="lang-picker">
+      <svg class="globe" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.2"/><path d="M2.8 12h18.4M12 2.8c2.6 2.6 3.9 5.6 3.9 9.2s-1.3 6.6-3.9 9.2M12 2.8C9.4 5.4 8.1 8.4 8.1 12s1.3 6.6 3.9 9.2"/></svg>
+      <label class="visually-hidden" for="lang-select" id="lang-label">Dil / Language</label>
+      <select id="lang-select">
+        <option value="id" lang="id">Bahasa Indonesia</option>
+        <option value="de" lang="de">Deutsch</option>
+        <option value="en" lang="en">English</option>
+        <option value="es" lang="es">Español</option>
+        <option value="fr" lang="fr">Français</option>
+        <option value="it" lang="it">Italiano</option>
+        <option value="pl" lang="pl">Polski</option>
+        <option value="pt" lang="pt-BR">Português (Brasil)</option>
+        <option value="vi" lang="vi">Tiếng Việt</option>
+        <option value="tr" lang="tr">Türkçe</option>
+        <option value="el" lang="el">Ελληνικά</option>
+        <option value="ru" lang="ru">Русский</option>
+        <option value="uk" lang="uk">Українська</option>
+        <option value="he" lang="he" dir="rtl">עברית</option>
+        <option value="ar" lang="ar" dir="rtl">العربية</option>
+        <option value="fa" lang="fa" dir="rtl">فارسی</option>
+        <option value="hi" lang="hi">हिन्दी</option>
+        <option value="th" lang="th">ไทย</option>
+        <option value="ko" lang="ko">한국어</option>
+        <option value="ja" lang="ja">日本語</option>
+        <option value="zh" lang="zh-Hans">简体中文</option>
+      </select>
+    </div>
+  </header>
+  <noscript><p class="nojs-langs"><a href="#id" hreflang="id" lang="id">Bahasa Indonesia</a> · <a href="#de" hreflang="de" lang="de">Deutsch</a> · <a href="#en" hreflang="en" lang="en">English</a> · <a href="#es" hreflang="es" lang="es">Español</a> · <a href="#fr" hreflang="fr" lang="fr">Français</a> · <a href="#it" hreflang="it" lang="it">Italiano</a> · <a href="#pl" hreflang="pl" lang="pl">Polski</a> · <a href="#pt" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a> · <a href="#vi" hreflang="vi" lang="vi">Tiếng Việt</a> · <a href="#tr" hreflang="tr" lang="tr">Türkçe</a> · <a href="#el" hreflang="el" lang="el">Ελληνικά</a> · <a href="#ru" hreflang="ru" lang="ru">Русский</a> · <a href="#uk" hreflang="uk" lang="uk">Українська</a> · <a href="#he" hreflang="he" lang="he">עברית</a> · <a href="#ar" hreflang="ar" lang="ar">العربية</a> · <a href="#fa" hreflang="fa" lang="fa">فارسی</a> · <a href="#hi" hreflang="hi" lang="hi">हिन्दी</a> · <a href="#th" hreflang="th" lang="th">ไทย</a> · <a href="#ko" hreflang="ko" lang="ko">한국어</a> · <a href="#ja" hreflang="ja" lang="ja">日本語</a> · <a href="#zh" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></p></noscript>
+  <section id="tr" data-lang="tr" data-label="Dil" lang="tr">
+    <h2 class="policy-title">Gizlilik Politikası</h2>
+    <p class="meta">Yürürlük tarihi: 26 Aralık 2026</p>
+    <p>Bu politika, VoronLabs tarafından geliştirilen Glitch Master mobil oyunu ("Oyun") için geçerlidir.</p>
+    <div class="summary">
+      <ul>
+        <li>VoronLabs kişisel verilerini doğrudan toplamaz, saklamaz, paylaşmaz ve satmaz; hesabın veya sunucumuz yoktur.</li>
+        <li>Oyun çevrimdışı oynanabilir. Çevrimiçiyken Google AdMob aracılığıyla gönüllü ödüllü reklamlar (2× Bit) ve seyrek bölüm geçişi reklamları gösterebilir.</li>
+        <li>İlerlemen, uygulamanın telefonundaki kendi alanında durur.</li>
+      </ul>
+    </div>
+
+    <h3>Topladığımız veriler</h3>
+    <p>VoronLabs doğrudan hiçbir kişisel veri toplamaz; adına, e-postana, kişilerine, fotoğraflarına ya da dosyalarına erişmeyiz ve bu oyun için bir sunucumuz yoktur. Çevrimiçi reklam gösterimi sırasında Google AdMob (Google Mobile Ads SDK ve Google UMP), reklam sunumu, ölçümü ve dolandırıcılık önleme amacıyla cihaz/reklam kimliği, yaklaşık konum, uygulama etkileşimleri ve tanılama verilerini Google'ın kendi gizlilik politikasına göre işleyebilir. AÇA/Birleşik Krallık bölgelerinde reklam tercihlerini oyundaki <strong>Ayarlar &gt; Hakkında &gt; Reklam Tercihleri</strong> bölümünden değiştirebilirsin.</p>
+
+    <h3>Cihazında saklananlar</h3>
+    <p>İlerlemen ve ayarların (yıldızlar, bitler, geliştirmeler, görülen dersler, Hata Defteri, maraton rekoru, günlük görevler, art arda oynama serisi, kostümler, son oyunlar ve oynanış istatistikleri; dil, ses, titreşim, hatırlatma, ekran efekti ve kare hızı tercihleri) yalnızca uygulamanın kendi alanında saklanır. Bu veriler kişisel bilgi içermez. İlerlemeni oyundaki <strong>Ayarlar &gt; İlerlemeyi Sıfırla</strong> düğmesiyle, hepsini de oyunu kaldırarak ya da Android ayarlarından uygulama verilerini temizleyerek silebilirsin.</p>
+
+    <h3>Android yedeklemesi</h3>
+    <p>Telefonunda Google yedeklemesi açıksa Android, oyunun kayıt dosyasını senin Google hesabına yedekleyebilir ve oyunu yeniden kurduğunda geri yükleyebilir. Bu yedeği Google, kendi gizlilik politikasına göre yapar; geliştirici ona erişemez. Yedeklemeyi telefonunun ayarlarından kapatabilirsin.</p>
+
+    <h3>İzinler</h3>
+    <p>Oyun titreşim iznini ve yalnızca sen istersen bildirim iznini kullanır. Günlük hatırlatmalar telefonunda hazırlanır, telefon yeniden başlayınca kaybolmasın diye açılışta yeniden kurulur; sunucudan bildirim gönderilmez. İkisini de oyunun ayarlarından kapatabilirsin.</p>
+
+    <h3>Üçüncü taraflar</h3>
+    <p>Oyun, Unity oyun motoruyla yapılmıştır; Unity'nin analitik, çökme raporu ve teşhis servisleri kapalıdır. Oyunun puan penceresini ve güncelleme uyarısını telefonundaki Google Play uygulaması açar; yazdığın puan ve yorum Google Play'e gider. Oyunu Google Play'den indirirken, güncellerken ya da puanlarken Google, kendi gizlilik politikasına göre bilgi toplayabilir. Telefonunda Google ile kullanım ve teşhis verisi paylaşımı açıksa Google Play bize çökme raporlarını ve toplu istatistikleri gösterir; bunlar kimliğini belirtmez. Ayrıntılar: <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Gizlilik Politikası</a>.</p>
+
+    <h3>Çocuklar</h3>
+    <p>Oyun 13 yaşından (ya da ülkendeki dijital rıza yaşından) küçük çocuklara yönelik değildir. Çocuklar dahil hiç kimseden kişisel veri toplamaz.</p>
+
+    <h3>Değişiklikler</h3>
+    <p>Bu politika değişirse güncel hâli bu sayfada yayınlanır ve yukarıdaki tarih yenilenir.</p>
+
+    <h3>İletişim</h3>
+    <p>Soruların için: <a href="mailto:voronlabs1@gmail.com">voronlabs1@gmail.com</a>. Bize e-posta gönderirsen adresini ve iletini yalnızca sana yanıt vermek için kullanırız, üçüncü taraflarla paylaşmayız ve işin bitince makul bir süre içinde sileriz.</p>
+  </section>
+
+  <section id="en" data-lang="en" data-label="Language" lang="en">
+    <h2 class="policy-title">Privacy Policy</h2>
+    <p class="meta">Effective date: December 26, 2026</p>
+    <p>This policy applies to the Glitch Master mobile game (the "Game") developed by VoronLabs.</p>
+    <div class="summary">
+      <ul>
+        <li>VoronLabs does not directly collect, store, share, or sell your personal data; there are no accounts or VoronLabs servers.</li>
+        <li>The Game can be played offline. When online, it may show optional rewarded ads (2× Bits) and infrequent level-transition ads via Google AdMob.</li>
+        <li>Your progress stays in the app's own storage on your phone.</li>
+      </ul>
+    </div>
+
+    <h3>Data we collect</h3>
+    <p>VoronLabs directly collects no personal data; we do not access your name, email, contacts, photos, or files, and operate no server for this game. When serving ads online, Google AdMob (Google Mobile Ads SDK and Google UMP) may process advertising/device identifiers, approximate location, app interactions, and diagnostics under Google's privacy policy for ad delivery, measurement, and fraud prevention. In EEA/UK regions, you can update your ad consent anytime under <strong>Settings &gt; About &gt; Ad Privacy</strong>.</p>
+
+    <h3>Data stored on your device</h3>
+    <p>Your progress and settings (stars, bits, upgrades, lessons you have seen, Bug Log, marathon record, daily tasks, daily streak, outfits, recent runs, and play statistics; language, sound, vibration, reminder, screen effect, and frame rate preferences) are stored only in the app's own storage. This data contains no personal information. You can delete your progress with <strong>Settings &gt; Reset Progress</strong> in the Game, and everything by uninstalling the Game or clearing its data in Android settings.</p>
+
+    <h3>Android backup</h3>
+    <p>If Google backup is turned on for your phone, Android may back up the Game's save file to your own Google account and restore it when you reinstall the Game. This backup is performed by Google under Google's privacy policy; the developer cannot access it. You can turn it off in your phone's settings.</p>
+
+    <h3>Permissions</h3>
+    <p>The Game uses the vibration permission and, only if you want reminders, the notification permission. Daily reminders are scheduled on your phone and set again when the phone restarts; nothing is sent from a server. You can turn both off in the Game's settings.</p>
+
+    <h3>Third parties</h3>
+    <p>The Game is built with the Unity game engine; Unity's analytics, crash reporting, and diagnostics services are turned off. The rating window and the update prompt are opened by the Google Play app on your phone; a rating or review you write goes to Google Play. When you download, update, or rate the Game on Google Play, Google may collect information under its own privacy policy. If you share usage and diagnostics data with Google on your phone, Google Play shows us crash reports and aggregate statistics; these do not identify you. Details: <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a>.</p>
+
+    <h3>Children</h3>
+    <p>The Game is not directed at children under 13 (or the age of digital consent in your country). It does not collect personal data from anyone, including children.</p>
+
+    <h3>Changes</h3>
+    <p>If this policy changes, the updated version will be posted on this page and the date above will be updated.</p>
+
+    <h3>Contact</h3>
+    <p>Questions: <a href="mailto:voronlabs1@gmail.com">voronlabs1@gmail.com</a>. If you email us, we use your address and message only to reply to you, do not share them with third parties, and delete them within a reasonable period after your request is resolved.</p>
+  </section>
+
+  <section id="es" data-lang="es" data-label="Idioma" lang="es">
+    <h2 class="policy-title">Política de privacidad</h2>
+    <p class="meta">Fecha de entrada en vigor: 25 de diciembre de 2026</p>
+    <p class="note">Esta traducción se ofrece para tu comodidad. Si difiere de la versión en inglés, prevalece la versión en inglés.</p>
+    <p>Esta política se aplica al juego móvil Glitch Master (el "Juego"), desarrollado por VoronLabs.</p>
+    <div class="summary">
+      <ul>
+        <li>No recopilamos, guardamos ni compartimos tus datos personales.</li>
+        <li>El juego funciona sin conexión. Con conexión puede mostrar anuncios opcionales con recompensa (2× Bits) y anuncios poco frecuentes entre niveles mediante Google AdMob (con consentimiento Google UMP).</li>
+        <li>Tus estrellas, bits, estadísticas y ajustes se guardan en tu teléfono. Al desinstalar el juego se borran.</li>
+      </ul>
+    </div>
+
+    <h3>Datos que recopilamos</h3>
+    <p>VoronLabs no recopila datos personales ni opera servidores propios. No accedemos a tu nombre, correo, contactos ni archivos.</p>
+
+    <h3>Datos guardados en tu dispositivo</h3>
+    <p>Tus estrellas, bits, estadísticas y ajustes se guardan en tu teléfono. Al desinstalar el juego se borran.</p>
+
+    <h3>Copia de seguridad de Android</h3>
+    <p>Si la copia de seguridad de Google está activada, Android guarda tu partida en tu propia cuenta de Google. Nosotros no podemos acceder a esa copia.</p>
+
+    <h3>Permisos</h3>
+    <p>El juego solo usa la vibración y, si quieres, las notificaciones de recordatorio. Las notificaciones se preparan en tu teléfono. Puedes desactivar ambas en Ajustes.</p>
+
+    <h3>Terceros</h3>
+    <p>Desarrollado con Unity con servicios de analítica y diagnóstico desactivados. Al descargar, actualizar o puntuar el juego en Google Play, Google puede recopilar información según su propia política de privacidad. <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a>.</p>
+
+    <h3>Menores</h3>
+    <p>El Juego no está dirigido a menores de 13 años (o la edad digital aplicable en tu país) y no recopila intencionadamente sus datos personales.</p>
+
+    <h3>Cambios</h3>
+    <p>Cualquier cambio se publicará en esta página con la fecha actualizada.</p>
+
+    <h3>Contacto</h3>
+    <p>Consultas: <a href="mailto:voronlabs1@gmail.com" dir="ltr">voronlabs1@gmail.com</a>. Tu correo y mensaje solo se usan para responderte y se eliminan tras resolver la consulta.</p>
+  </section>
+
+  <section id="pt" data-lang="pt" data-label="Idioma" lang="pt-BR">
+    <h2 class="policy-title">Política de Privacidade</h2>
+    <p class="meta">Data de vigência: 25 de dezembro de 2026</p>
+    <p class="note">Esta tradução é oferecida por conveniência. Se houver diferença em relação à versão em inglês, prevalece a versão em inglês.</p>
+    <p>Esta política aplica-se ao jogo móvel Glitch Master (o "Jogo"), desenvolvido pela VoronLabs.</p>
+    <div class="summary">
+      <ul>
+        <li>Não coletamos, guardamos nem compartilhamos seus dados pessoais.</li>
+        <li>O jogo funciona offline. Online, pode exibir anúncios opcionais premiados (2× Bits) e anúncios ocasionais entre fases via Google AdMob (com consentimento Google UMP).</li>
+        <li>Suas estrelas, bits, estatísticas e configurações ficam no seu celular. Ao desinstalar o jogo, são apagados.</li>
+      </ul>
+    </div>
+
+    <h3>Dados coletados</h3>
+    <p>A VoronLabs não coleta dados pessoais nem opera servidores próprios. Não acessamos seu nome, e-mail, contatos ou arquivos.</p>
+
+    <h3>Dados no dispositivo</h3>
+    <p>Suas estrelas, bits, estatísticas e configurações ficam no seu celular. Ao desinstalar o jogo, são apagados.</p>
+
+    <h3>Backup do Android</h3>
+    <p>Se o backup do Google estiver ativado, o Android salva seu progresso na sua própria conta Google. Nós não temos acesso a esse backup.</p>
+
+    <h3>Permissões</h3>
+    <p>O jogo usa apenas vibração e, se você quiser, notificações de lembrete. As notificações são preparadas no seu celular. Você pode desativar ambas nas Configurações.</p>
+
+    <h3>Terceiros</h3>
+    <p>Criado com Unity (análise e diagnóstico do Unity desativados). Quando você baixa, atualiza ou avalia o jogo no Google Play, o Google pode coletar informações segundo a própria política de privacidade. <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a>.</p>
+
+    <h3>Crianças</h3>
+    <p>O Jogo não é direcionado a menores de 13 anos (ou idade mínima aplicável no seu país) e não coleta intencionalmente dados pessoais de crianças.</p>
+
+    <h3>Alterações</h3>
+    <p>Alterações serão publicadas nesta página com a nova data.</p>
+
+    <h3>Contato</h3>
+    <p>Dúvidas: <a href="mailto:voronlabs1@gmail.com" dir="ltr">voronlabs1@gmail.com</a>. Seu e-mail e mensagem são usados apenas para responder e excluídos após o atendimento.</p>
+  </section>
+
+  <section id="de" data-lang="de" data-label="Sprache" lang="de">
+    <h2 class="policy-title">Datenschutzerklärung</h2>
+    <p class="meta">Gültig ab: 25. Dezember 2026</p>
+    <p class="note">Diese Übersetzung dient nur der Information. Bei Abweichungen gilt die englische Fassung.</p>
+    <p>Diese Richtlinie gilt für das Mobile-Game Glitch Master („Spiel“), entwickelt von VoronLabs.</p>
+    <div class="summary">
+      <ul>
+        <li>Wir erheben, speichern und teilen keine personenbezogenen Daten.</li>
+        <li>Das Spiel läuft auch offline. Online können freiwillige Belohnungsanzeigen (2× Bits) und seltene Übergangsanzeigen über Google AdMob (mit Google UMP) erscheinen.</li>
+        <li>Deine Sterne, Bits, Statistiken und Einstellungen liegen auf deinem Handy. Beim Deinstallieren werden sie gelöscht.</li>
+      </ul>
+    </div>
+
+    <h3>Erhobene Daten</h3>
+    <p>VoronLabs erhebt keine personenbezogenen Daten und betreibt keine eigenen Server.</p>
+
+    <h3>Lokal gespeicherte Daten</h3>
+    <p>Deine Sterne, Bits, Statistiken und Einstellungen liegen auf deinem Handy. Beim Deinstallieren werden sie gelöscht.</p>
+
+    <h3>Android-Backup</h3>
+    <p>Ist die Google-Sicherung aktiv, speichert Android deinen Spielstand in deinem eigenen Google-Konto. Wir haben darauf keinen Zugriff.</p>
+
+    <h3>Berechtigungen</h3>
+    <p>Das Spiel nutzt nur die Vibration und, wenn du möchtest, Erinnerungsbenachrichtigungen. Die Benachrichtigungen werden auf deinem Handy erstellt. Du kannst beides in den Einstellungen ausschalten.</p>
+
+    <h3>Drittanbieter</h3>
+    <p>Erstellt mit Unity (Unity Analytics/Diagnose deaktiviert). Wenn du das Spiel bei Google Play herunterlädst, aktualisierst oder bewertest, kann Google nach seiner eigenen Datenschutzerklärung Informationen erheben. <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a>.</p>
+
+    <h3>Kinder</h3>
+    <p>Das Spiel richtet sich nicht an Kinder unter 13 Jahren (bzw. dem geltenden Mindestalter) und erhebt nicht wissentlich Daten von Kindern.</p>
+
+    <h3>Änderungen</h3>
+    <p>Aktualisierungen erscheinen auf dieser Seite mit neuem Datum.</p>
+
+    <h3>Kontakt</h3>
+    <p>Fragen: <a href="mailto:voronlabs1@gmail.com" dir="ltr">voronlabs1@gmail.com</a>. Ihre E-Mail wird nur zur Beantwortung verwendet und anschließend gelöscht.</p>
+  </section>
+
+  <section id="fr" data-lang="fr" data-label="Langue" lang="fr">
+    <h2 class="policy-title">Politique de confidentialité</h2>
+    <p class="meta">Date d'entrée en vigueur : 25 décembre 2026</p>
+    <p class="note">Cette traduction est fournie à titre indicatif. En cas de divergence, la version anglaise fait foi.</p>
+    <p>Cette politique s'applique au jeu mobile Glitch Master (« le Jeu ») développé par VoronLabs.</p>
+    <div class="summary">
+      <ul>
+        <li>Nous ne collectons, ne conservons et ne partageons aucune donnée personnelle.</li>
+        <li>Le jeu fonctionne hors ligne. En ligne, il peut afficher des pubs récompensées optionnelles (2× Bits) et de rares transitions via Google AdMob (avec consentement Google UMP).</li>
+        <li>Tes étoiles, bits, statistiques et réglages sont enregistrés sur ton téléphone. Désinstaller le jeu les efface.</li>
+      </ul>
+    </div>
+
+    <h3>Données collectées</h3>
+    <p>VoronLabs ne collecte aucune donnée personnelle et n'exploite aucun serveur.</p>
+
+    <h3>Données sur l'appareil</h3>
+    <p>Tes étoiles, bits, statistiques et réglages sont enregistrés sur ton téléphone. Désinstaller le jeu les efface.</p>
+
+    <h3>Sauvegarde Android</h3>
+    <p>Si la sauvegarde Google est activée, Android copie ta partie sur ton propre compte Google. Nous n'y avons pas accès.</p>
+
+    <h3>Autorisations</h3>
+    <p>Le jeu utilise uniquement la vibration et, si tu le veux, les notifications de rappel. Les notifications sont préparées sur ton téléphone. Tu peux désactiver les deux dans les Réglages.</p>
+
+    <h3>Tiers</h3>
+    <p>Développé avec Unity (télémétrie et diagnostics Unity désactivés). Quand tu télécharges, mets à jour ou notes le jeu sur Google Play, Google peut collecter des informations selon sa propre politique de confidentialité. <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a>.</p>
+
+    <h3>Enfants</h3>
+    <p>Le Jeu ne s'adresse pas aux enfants de moins de 13 ans (ou l'âge légal applicable) et ne collecte pas sciemment leurs données.</p>
+
+    <h3>Modifications</h3>
+    <p>Toute mise à jour est publiée sur cette page avec sa nouvelle date.</p>
+
+    <h3>Contact</h3>
+    <p>Questions : <a href="mailto:voronlabs1@gmail.com" dir="ltr">voronlabs1@gmail.com</a>. Votre message sert uniquement à vous répondre puis est supprimé.</p>
+  </section>
+
+  <section id="it" data-lang="it" data-label="Lingua" lang="it">
+    <h2 class="policy-title">Informativa sulla privacy</h2>
+    <p class="meta">Data di entrata in vigore: 25 dicembre 2026</p>
+    <p class="note">Questa traduzione è fornita per comodità. In caso di differenze, prevale la versione inglese.</p>
+    <p>Questa informativa riguarda il gioco mobile Glitch Master (il "Gioco") sviluppato da VoronLabs.</p>
+    <div class="summary">
+      <ul>
+        <li>Non raccogliamo, conserviamo o condividiamo i tuoi dati personali.</li>
+        <li>Il gioco funziona offline. Online può mostrare annunci premiati facoltativi (2× Bit) e rari annunci tra i livelli tramite Google AdMob (con consenso Google UMP).</li>
+        <li>Stelle, bit, statistiche e impostazioni sono salvati sul tuo telefono. Disinstallando il gioco vengono cancellati.</li>
+      </ul>
+    </div>
+
+    <h3>Dati raccolti</h3>
+    <p>VoronLabs non raccoglie dati personali e non gestisce server propri.</p>
+
+    <h3>Dati sul dispositivo</h3>
+    <p>Stelle, bit, statistiche e impostazioni sono salvati sul tuo telefono. Disinstallando il gioco vengono cancellati.</p>
+
+    <h3>Backup Android</h3>
+    <p>Se il backup di Google è attivo, Android salva i tuoi progressi nel tuo account Google. Noi non possiamo accedervi.</p>
+
+    <h3>Autorizzazioni</h3>
+    <p>Il gioco usa solo la vibrazione e, se le vuoi, le notifiche di promemoria. Le notifiche vengono preparate sul tuo telefono. Puoi disattivarle entrambe nelle Impostazioni.</p>
+
+    <h3>Terze parti</h3>
+    <p>Realizzato con Unity (analisi e diagnostica Unity disattivate). Quando scarichi, aggiorni o valuti il gioco su Google Play, Google può raccogliere informazioni secondo la propria informativa sulla privacy. <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a>.</p>
+
+    <h3>Minori</h3>
+    <p>Il Gioco non è rivolto a minori di 13 anni (o all'età del consenso digitale locale) e non raccoglie consapevolmente i loro dati.</p>
+
+    <h3>Modifiche</h3>
+    <p>Eventuali aggiornamenti saranno pubblicati su questa pagina con la data aggiornata.</p>
+
+    <h3>Contatti</h3>
+    <p>Domande: <a href="mailto:voronlabs1@gmail.com" dir="ltr">voronlabs1@gmail.com</a>. Email e messaggio sono usati solo per rispondere e poi eliminati.</p>
+  </section>
+
+  <section id="pl" data-lang="pl" data-label="Język" lang="pl">
+    <h2 class="policy-title">Polityka prywatności</h2>
+    <p class="meta">Data wejścia w życie: 25 grudnia 2026 r.</p>
+    <p class="note">To tłumaczenie ma charakter pomocniczy. W razie rozbieżności obowiązuje wersja angielska.</p>
+    <p>Niniejsza polityka dotyczy gry mobilnej Glitch Master („Gra”) stworzonej przez VoronLabs.</p>
+    <div class="summary">
+      <ul>
+        <li>Nie zbieramy, nie przechowujemy i nie udostępniamy twoich danych osobowych.</li>
+        <li>Gra działa offline. Online może wyświetlać dobrowolne reklamy z nagrodą (2× Bity) i rzadkie reklamy między poziomami przez Google AdMob (ze zgodą Google UMP).</li>
+        <li>Twoje gwiazdki, bity, statystyki i ustawienia są w telefonie. Odinstalowanie gry je usuwa.</li>
+      </ul>
+    </div>
+
+    <h3>Zbierane dane</h3>
+    <p>VoronLabs nie zbiera danych osobowych ani nie prowadzi serwerów.</p>
+
+    <h3>Dane na urządzeniu</h3>
+    <p>Twoje gwiazdki, bity, statystyki i ustawienia są w telefonie. Odinstalowanie gry je usuwa.</p>
+
+    <h3>Kopia zapasowa Androida</h3>
+    <p>Jeśli kopia zapasowa Google jest włączona, Android zapisuje twój postęp na twoim koncie Google. My nie mamy do niej dostępu.</p>
+
+    <h3>Uprawnienia</h3>
+    <p>Gra używa wyłącznie wibracji oraz, jeśli chcesz, powiadomień przypominających. Powiadomienia są przygotowywane na twoim telefonie. Obie funkcje możesz wyłączyć w Ustawieniach.</p>
+
+    <h3>Podmioty trzecie</h3>
+    <p>Silnik Unity z wyłączoną analityką i diagnostyką Unity. Gdy pobierasz, aktualizujesz lub oceniasz grę w Google Play, Google może zbierać informacje zgodnie z własną polityką prywatności. <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a>.</p>
+
+    <h3>Dzieci</h3>
+    <p>Gra nie jest przeznaczona dla dzieci poniżej 13 roku życia (lub minimalnego wieku w danym kraju) i nie zbiera świadomie ich danych.</p>
+
+    <h3>Zmiany</h3>
+    <p>Aktualizacje będą publikowane na tej stronie wraz z nową datą.</p>
+
+    <h3>Kontakt</h3>
+    <p>Pytania: <a href="mailto:voronlabs1@gmail.com" dir="ltr">voronlabs1@gmail.com</a>. Wiadomości służą wyłącznie do udzielenia odpowiedzi, po czym są usuwane.</p>
+  </section>
+
+  <section id="id" data-lang="id" data-label="Bahasa" lang="id">
+    <h2 class="policy-title">Kebijakan Privasi</h2>
+    <p class="meta">Tanggal berlaku: 25 Desember 2026</p>
+    <p class="note">Terjemahan ini disediakan untuk kemudahan. Jika terdapat perbedaan, versi bahasa Inggris yang berlaku.</p>
+    <p>Kebijakan ini berlaku untuk gim seluler Glitch Master ("Gim") yang dikembangkan oleh VoronLabs.</p>
+    <div class="summary">
+      <ul>
+        <li>Kami tidak mengumpulkan, menyimpan, atau membagikan data pribadimu.</li>
+        <li>Game dapat dimainkan offline. Saat online, game dapat menampilkan iklan berhadiah opsional (2× Bit) dan iklan jeda sesekali melalui Google AdMob (dengan persetujuan Google UMP).</li>
+        <li>Bintang, bit, statistik, dan pengaturanmu disimpan di ponselmu. Semuanya terhapus saat game dihapus.</li>
+      </ul>
+    </div>
+
+    <h3>Data yang kami kumpulkan</h3>
+    <p>VoronLabs tidak mengumpulkan data pribadi dan tidak mengoperasikan server sendiri.</p>
+
+    <h3>Data di perangkat Anda</h3>
+    <p>Bintang, bit, statistik, dan pengaturanmu disimpan di ponselmu. Semuanya terhapus saat game dihapus.</p>
+
+    <h3>Cadangan Android</h3>
+    <p>Jika pencadangan Google aktif, Android mencadangkan kemajuanmu ke akun Google milikmu. Kami tidak bisa mengakses cadangan itu.</p>
+
+    <h3>Izin</h3>
+    <p>Game ini hanya memakai getaran dan, jika kamu mau, notifikasi pengingat. Notifikasi disiapkan di ponselmu. Kamu bisa mematikan keduanya di Pengaturan.</p>
+
+    <h3>Pihak ketiga</h3>
+    <p>Dibangun dengan Unity (analitik dan diagnostik Unity dimatikan). Saat kamu mengunduh, memperbarui, atau menilai game di Google Play, Google dapat mengumpulkan informasi sesuai kebijakan privasinya sendiri. <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a>.</p>
+
+    <h3>Anak-anak</h3>
+    <p>Gim tidak ditujukan untuk anak di bawah 13 tahun (atau usia persetujuan digital yang berlaku) dan tidak dengan sengaja mengumpulkan data anak-anak.</p>
+
+    <h3>Perubahan</h3>
+    <p>Pembaruan akan ditampilkan di halaman ini dengan tanggal terbaru.</p>
+
+    <h3>Kontak</h3>
+    <p>Pertanyaan: <a href="mailto:voronlabs1@gmail.com" dir="ltr">voronlabs1@gmail.com</a>. Alamat email dan pesan Anda hanya digunakan untuk membalas lalu dihapus.</p>
+  </section>
+
+  <section id="vi" data-lang="vi" data-label="Ngôn ngữ" lang="vi">
+    <h2 class="policy-title">Chính sách quyền riêng tư</h2>
+    <p class="meta">Ngày có hiệu lực: 25 tháng 12 năm 2026</p>
+    <p class="note">Bản dịch này chỉ nhằm mục đích tham khảo. Nếu có khác biệt, bản tiếng Anh sẽ được áp dụng.</p>
+    <p>Chính sách này áp dụng cho trò chơi di động Glitch Master ("Trò chơi") do VoronLabs phát triển.</p>
+    <div class="summary">
+      <ul>
+        <li>Chúng tôi không thu thập, lưu trữ hay chia sẻ dữ liệu cá nhân của bạn.</li>
+        <li>Trò chơi chạy được ngoại tuyến. Khi trực tuyến có thể hiển thị quảng cáo thưởng tùy chọn (×2 Bit) và quảng cáo chuyển màn thưa thớt qua Google AdMob (với Google UMP).</li>
+        <li>Sao, bit, thống kê và cài đặt được lưu trên điện thoại. Gỡ trò chơi sẽ xóa chúng.</li>
+      </ul>
+    </div>
+
+    <h3>Dữ liệu chúng tôi thu thập</h3>
+    <p>VoronLabs không thu thập dữ liệu cá nhân và không vận hành máy chủ riêng.</p>
+
+    <h3>Dữ liệu trên thiết bị</h3>
+    <p>Sao, bit, thống kê và cài đặt được lưu trên điện thoại. Gỡ trò chơi sẽ xóa chúng.</p>
+
+    <h3>Sao lưu Android</h3>
+    <p>Nếu bật sao lưu của Google, Android lưu tiến trình vào tài khoản Google của chính bạn. Chúng tôi không truy cập được bản sao đó.</p>
+
+    <h3>Quyền truy cập</h3>
+    <p>Trò chơi chỉ dùng rung và, nếu bạn muốn, thông báo nhắc nhở. Thông báo được tạo trên điện thoại của bạn. Bạn có thể tắt cả hai trong Cài đặt.</p>
+
+    <h3>Bên thứ ba</h3>
+    <p>Phát triển bằng Unity (đã tắt phân tích và chẩn đoán của Unity). Khi bạn tải, cập nhật hoặc đánh giá trò chơi trên Google Play, Google có thể thu thập thông tin theo chính sách quyền riêng tư của họ. <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a>.</p>
+
+    <h3>Trẻ em</h3>
+    <p>Trò chơi không dành cho trẻ dưới 13 tuổi (hoặc độ tuổi đồng ý kỹ thuật số tại quốc gia bạn) và không cố ý thu thập dữ liệu của trẻ em.</p>
+
+    <h3>Thay đổi</h3>
+    <p>Mọi cập nhật sẽ được đăng trên trang này cùng ngày hiệu lực mới.</p>
+
+    <h3>Liên hệ</h3>
+    <p>Thắc mắc: <a href="mailto:voronlabs1@gmail.com" dir="ltr">voronlabs1@gmail.com</a>. Email và nội dung chỉ dùng để phản hồi rồi sẽ được xóa.</p>
+  </section>
+
+  <section id="ru" data-lang="ru" data-label="Язык" lang="ru">
+    <h2 class="policy-title">Политика конфиденциальности</h2>
+    <p class="meta">Дата вступления в силу: 25 декабря 2026 г.</p>
+    <p class="note">Этот перевод предоставлен для удобства. В случае расхождений действует английская версия.</p>
+    <p>Настоящая политика относится к мобильной игре Glitch Master («Игра»), разработанной VoronLabs.</p>
+    <div class="summary">
+      <ul>
+        <li>Мы не собираем, не храним и не передаём твои личные данные.</li>
+        <li>В игру можно играть офлайн. В сети может показываться добровольная реклама за награду (×2 Бита) и редкая реклама между уровнями через Google AdMob (с согласием Google UMP).</li>
+        <li>Звёзды, биты, статистика и настройки хранятся на твоём телефоне. При удалении игры они стираются.</li>
+      </ul>
+    </div>
+
+    <h3>Собираемые данные</h3>
+    <p>VoronLabs не собирает личные данные и не использует собственные серверы.</p>
+
+    <h3>Данные на устройстве</h3>
+    <p>Звёзды, биты, статистика и настройки хранятся на твоём телефоне. При удалении игры они стираются.</p>
+
+    <h3>Резервное копирование Android</h3>
+    <p>Если включено резервное копирование Google, Android сохраняет прогресс в твоём аккаунте Google. У нас нет доступа к этой копии.</p>
+
+    <h3>Разрешения</h3>
+    <p>Игра использует только вибрацию и, по твоему желанию, уведомления-напоминания. Уведомления формируются на твоём телефоне. И то и другое можно выключить в настройках.</p>
+
+    <h3>Третьи стороны</h3>
+    <p>Создано на Unity (аналитика и диагностика Unity отключены). Когда ты скачиваешь игру из Google Play, обновляешь или оцениваешь её там, Google может собирать сведения по своей политике конфиденциальности. <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a>.</p>
+
+    <h3>Дети</h3>
+    <p>Игра не предназначена для детей младше 13 лет (или применимого возраста цифрового согласия) и не собирает их данные намеренно.</p>
+
+    <h3>Изменения</h3>
+    <p>Обновления публикуются на этой странице с новой датой.</p>
+
+    <h3>Контакты</h3>
+    <p>Вопросы: <a href="mailto:voronlabs1@gmail.com" dir="ltr">voronlabs1@gmail.com</a>. Адрес и письмо используются только для ответа, после чего удаляются.</p>
+  </section>
+
+  <section id="uk" data-lang="uk" data-label="Мова" lang="uk">
+    <h2 class="policy-title">Політика конфіденційності</h2>
+    <p class="meta">Дата набрання чинності: 25 грудня 2026 р.</p>
+    <p class="note">Цей переклад надано для зручності. У разі розбіжностей чинною є англійська версія.</p>
+    <p>Ця політика стосується мобільної гри Glitch Master («Гра»), розробленої VoronLabs.</p>
+    <div class="summary">
+      <ul>
+        <li>Ми не збираємо, не зберігаємо і не передаємо твої особисті дані.</li>
+        <li>У гру можна грати офлайн. Онлайн може показуватися добровільна реклама за нагороду (×2 Біти) і рідкісна реклама між рівнями через Google AdMob (зі згодою Google UMP).</li>
+        <li>Зірки, біти, статистика й налаштування зберігаються на твоєму телефоні. Після видалення гри вони стираються.</li>
+      </ul>
+    </div>
+
+    <h3>Дані, які ми збираємо</h3>
+    <p>VoronLabs не збирає особисті дані й не має власних серверів.</p>
+
+    <h3>Дані на пристрої</h3>
+    <p>Зірки, біти, статистика й налаштування зберігаються на твоєму телефоні. Після видалення гри вони стираються.</p>
+
+    <h3>Резервне копіювання Android</h3>
+    <p>Якщо ввімкнено резервне копіювання Google, Android зберігає прогрес у твоєму обліковому записі Google. Ми не маємо доступу до цієї копії.</p>
+
+    <h3>Дозволи</h3>
+    <p>Гра використовує лише вібрацію та, за твоїм бажанням, сповіщення-нагадування. Сповіщення створюються на твоєму телефоні. І те й інше можна вимкнути в налаштуваннях.</p>
+
+    <h3>Треті сторони</h3>
+    <p>Створено на Unity (аналітику та діагностику Unity вимкнено). Коли ти завантажуєш, оновлюєш або оцінюєш гру в Google Play, Google може збирати відомості за власною політикою конфіденційності. <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a>.</p>
+
+    <h3>Діти</h3>
+    <p>Гра не призначена для дітей віком до 13 років (або відповідного віку цифрової згоди) і не збирає їхні дані свідомо.</p>
+
+    <h3>Зміни</h3>
+    <p>Оновлення публікуються на цій сторінці з новою датою.</p>
+
+    <h3>Контакти</h3>
+    <p>Запитання: <a href="mailto:voronlabs1@gmail.com" dir="ltr">voronlabs1@gmail.com</a>. Ваш лист використовується лише для відповіді, після чого видаляється.</p>
+  </section>
+
+  <section id="el" data-lang="el" data-label="Γλώσσα" lang="el">
+    <h2 class="policy-title">Πολιτική απορρήτου</h2>
+    <p class="meta">Ημερομηνία έναρξης ισχύος: 25 Δεκεμβρίου 2026</p>
+    <p class="note">Η μετάφραση αυτή παρέχεται για διευκόλυνση. Σε περίπτωση απόκλισης, υπερισχύει η αγγλική έκδοση.</p>
+    <p>Η παρούσα πολιτική ισχύει για το παιχνίδι κινητού Glitch Master («Παιχνίδι») της VoronLabs.</p>
+    <div class="summary">
+      <ul>
+        <li>Δεν συλλέγουμε, δεν αποθηκεύουμε και δεν μοιραζόμαστε τα προσωπικά σου δεδομένα.</li>
+        <li>Το παιχνίδι παίζεται εκτός σύνδεσης. Με σύνδεση μπορεί να εμφανίζει προαιρετικές διαφημίσεις επιβράβευσης (×2 Bit) και σπάνιες μεταβάσεις μέσω Google AdMob (με συγκατάθεση Google UMP).</li>
+        <li>Τα αστέρια, τα bit, τα στατιστικά και οι ρυθμίσεις μένουν στο κινητό σου. Σβήνονται όταν απεγκαταστήσεις το παιχνίδι.</li>
+      </ul>
+    </div>
+
+    <h3>Δεδομένα που συλλέγουμε</h3>
+    <p>Η VoronLabs δεν συλλέγει προσωπικά δεδομένα και δεν διατηρεί δικούς της διακομιστές.</p>
+
+    <h3>Δεδομένα στη συσκευή</h3>
+    <p>Τα αστέρια, τα bit, τα στατιστικά και οι ρυθμίσεις μένουν στο κινητό σου. Σβήνονται όταν απεγκαταστήσεις το παιχνίδι.</p>
+
+    <h3>Αντίγραφα ασφαλείας Android</h3>
+    <p>Αν είναι ενεργή η δημιουργία αντιγράφων της Google, το Android αποθηκεύει την πρόοδό σου στον δικό σου λογαριασμό Google. Εμείς δεν έχουμε πρόσβαση.</p>
+
+    <h3>Δικαιώματα</h3>
+    <p>Το παιχνίδι χρησιμοποιεί μόνο τη δόνηση και, αν τις θέλεις, ειδοποιήσεις υπενθύμισης. Οι ειδοποιήσεις ετοιμάζονται στο κινητό σου. Μπορείς να κλείσεις και τα δύο στις Ρυθμίσεις.</p>
+
+    <h3>Τρίτοι</h3>
+    <p>Κατασκευάστηκε με Unity (αναλυτικά και διαγνωστικά Unity απενεργοποιημένα). Όταν κατεβάζεις, ενημερώνεις ή βαθμολογείς το παιχνίδι στο Google Play, η Google μπορεί να συλλέγει πληροφορίες σύμφωνα με τη δική της πολιτική απορρήτου. <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a>.</p>
+
+    <h3>Παιδιά</h3>
+    <p>Το Παιχνίδι δεν απευθύνεται σε παιδιά κάτω των 13 ετών (ή της ισχύουσας ηλικίας ψηφιακής συναίνεσης) και δεν συλλέγει εν γνώσει του δεδομένα τους.</p>
+
+    <h3>Αλλαγές</h3>
+    <p>Τυχόν ενημερώσεις δημοσιεύονται σε αυτή τη σελίδα με νέα ημερομηνία.</p>
+
+    <h3>Επικοινωνία</h3>
+    <p>Ερωτήσεις: <a href="mailto:voronlabs1@gmail.com" dir="ltr">voronlabs1@gmail.com</a>. Το μήνυμά σου χρησιμοποιείται μόνο για απάντηση και διαγράφεται στη συνέχεια.</p>
+  </section>
+
+  <section id="ja" data-lang="ja" data-label="言語" lang="ja">
+    <h2 class="policy-title">プライバシーポリシー</h2>
+    <p class="meta">発効日：2026年12月25日</p>
+    <p class="note">この翻訳は参考のために提供されています。英語版と内容が異なる場合は、英語版が優先されます。</p>
+    <p>本ポリシーは、VoronLabsが開発するモバイルゲーム『Glitch Master』（以下「本ゲーム」）に適用されます。</p>
+    <div class="summary">
+      <ul>
+        <li>個人データの収集、保存、共有は行いません。</li>
+        <li>オフラインでも遊べます。オンライン時はGoogle AdMob（Google UMP同意管理）による任意のリワード広告（2×ビット）および控えめな移行広告が表示される場合があります。</li>
+        <li>星、ビット、統計、設定はスマホに保存され、アンインストールすると消えます。</li>
+      </ul>
+    </div>
+
+    <h3>収集するデータ</h3>
+    <p>VoronLabsは個人データを収集せず、独自サーバーを運用していません。</p>
+
+    <h3>端末内に保存されるデータ</h3>
+    <p>星、ビット、統計、設定はスマホに保存され、アンインストールすると消えます。</p>
+
+    <h3>Androidバックアップ</h3>
+    <p>Googleのバックアップが有効な場合、Androidがセーブデータをあなた自身のGoogleアカウントに保存します。開発者はそのバックアップを見られません。</p>
+
+    <h3>権限</h3>
+    <p>このゲームが使用するのは振動と、希望する場合のリマインダー通知だけです。通知はスマホ内で作成されます。どちらも設定でオフにできます。</p>
+
+    <h3>第三者サービス</h3>
+    <p>Unity製（Unityの分析・診断機能は無効）。 Google Playでゲームをダウンロード、更新、または評価するとき、Googleが独自のプライバシーポリシーに従って情報を集めることがあります。 <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a>.</p>
+
+    <h3>お子様について</h3>
+    <p>本ゲームは13歳未満（または各国のデジタル同意年齢未満）のお子様を対象としておらず、意図的に個人データを収集しません。</p>
+
+    <h3>変更</h3>
+    <p>改定時は本ページに掲載し、発効日を更新します。</p>
+
+    <h3>お問い合わせ</h3>
+    <p>ご連絡先：<a href="mailto:voronlabs1@gmail.com" dir="ltr">voronlabs1@gmail.com</a>。いただいたメールは返信のみに使用し、対応後に削除します。</p>
+  </section>
+
+  <section id="ko" data-lang="ko" data-label="언어" lang="ko">
+    <h2 class="policy-title">개인정보 처리방침</h2>
+    <p class="meta">시행일: 2026년 12월 25일</p>
+    <p class="note">이 번역은 편의를 위해 제공됩니다. 영어 버전과 내용이 다를 경우 영어 버전이 우선합니다.</p>
+    <p>본 방침은 VoronLabs가 개발한 모바일 게임 Glitch Master("게임")에 적용됩니다.</p>
+    <div class="summary">
+      <ul>
+        <li>개인정보를 수집, 저장, 공유하지 않습니다.</li>
+        <li>오프라인에서도 플레이할 수 있습니다. 온라인 시 Google AdMob(Google UMP 동의 관리)을 통해 선택형 보상 광고(2× 비트) 및 가끔 전환 광고가 표시될 수 있습니다.</li>
+        <li>별, 비트, 통계, 설정은 휴대폰에 저장되며 게임을 삭제하면 지워집니다.</li>
+      </ul>
+    </div>
+
+    <h3>수집하는 데이터</h3>
+    <p>VoronLabs는 개인정보를 수집하지 않으며 자체 서버를 운영하지 않습니다.</p>
+
+    <h3>기기에 저장되는 데이터</h3>
+    <p>별, 비트, 통계, 설정은 휴대폰에 저장되며 게임을 삭제하면 지워집니다.</p>
+
+    <h3>Android 백업</h3>
+    <p>Google 백업이 켜져 있으면 Android가 저장 파일을 본인의 Google 계정에 백업합니다. 개발자는 이 백업을 볼 수 없습니다.</p>
+
+    <h3>권한</h3>
+    <p>게임은 진동과, 원하실 경우 알림 권한만 사용합니다. 알림은 휴대폰에서 생성됩니다. 두 항목 모두 설정에서 끌 수 있습니다.</p>
+
+    <h3>제3자 서비스</h3>
+    <p>Unity 엔진으로 제작(Unity 분석 및 진단 기능 비활성화). Google Play에서 게임을 내려받거나 업데이트 또는 평가할 때 Google이 자체 개인정보처리방침에 따라 정보를 수집할 수 있습니다. <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a>.</p>
+
+    <h3>아동 보호</h3>
+    <p>본 게임은 만 13세 미만(또는 해당 국가의 디지털 동의 연령 미만) 아동을 대상으로 하지 않으며 의도적으로 개인정보를 수집하지 않습니다.</p>
+
+    <h3>변경 사항</h3>
+    <p>정책이 변경되면 이 페이지에 게시하고 시행일을 업데이트합니다.</p>
+
+    <h3>문의</h3>
+    <p>문의: <a href="mailto:voronlabs1@gmail.com" dir="ltr">voronlabs1@gmail.com</a>. 이메일과 메시지는 답변 용도로만 사용 후 삭제됩니다.</p>
+  </section>
+
+  <section id="zh" data-lang="zh" data-label="语言" lang="zh-Hans">
+    <h2 class="policy-title">隐私政策</h2>
+    <p class="meta">生效日期：2026年12月25日</p>
+    <p class="note">本翻译仅供参考。如与英文版本存在差异，以英文版本为准。</p>
+    <p>本政策适用于由 VoronLabs 开发的移动游戏 Glitch Master（以下简称“本游戏”）。</p>
+    <div class="summary">
+      <ul>
+        <li>我们不收集、保存或分享你的个人数据。</li>
+        <li>本游戏支持离线游玩。联网时可能通过 Google AdMob（配合 Google UMP 隐私管理）展示可选激励广告（2× 比特）与少量关卡过渡广告。</li>
+        <li>星星、比特、统计和设置都保存在你的手机里，卸载游戏后即被删除。</li>
+      </ul>
+    </div>
+
+    <h3>我们收集的数据</h3>
+    <p>VoronLabs 不收集任何个人数据，也不运营自有服务器。</p>
+
+    <h3>设备本地数据</h3>
+    <p>星星、比特、统计和设置都保存在你的手机里，卸载游戏后即被删除。</p>
+
+    <h3>Android 备份</h3>
+    <p>如果开启了 Google 备份，Android 会把存档备份到你自己的 Google 账号。我们无法访问该备份。</p>
+
+    <h3>权限说明</h3>
+    <p>游戏仅使用振动，如果你需要，还会使用提醒通知。通知在你的手机上本地生成。这两项都可以在设置中关闭。</p>
+
+    <h3>第三方服务</h3>
+    <p>本游戏基于 Unity 引擎制作（已关闭 Unity 分析与诊断服务）。 在 Google Play 下载、更新或评价游戏时，Google 可能会按照其自己的隐私政策收集信息。 <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a>.</p>
+
+    <h3>儿童隐私</h3>
+    <p>本游戏不面向 13 周岁以下（或所在国家/地区适用数字同意年龄以下）儿童，不会有意收集儿童个人数据。</p>
+
+    <h3>政策变更</h3>
+    <p>本政策更新后将发布于本页面并更新生效日期。</p>
+
+    <h3>联系我们</h3>
+    <p>如有疑问请联系：<a href="mailto:voronlabs1@gmail.com" dir="ltr">voronlabs1@gmail.com</a>。您的邮件仅用于回复咨询，处理完毕后将在合理时间内删除。</p>
+  </section>
+
+  <section id="ar" data-lang="ar" data-label="اللغة" lang="ar" dir="rtl">
+    <h2 class="policy-title">سياسة الخصوصية</h2>
+    <p class="meta">تاريخ السريان: 25 ديسمبر 2026</p>
+    <p class="note">تُقدَّم هذه الترجمة للتسهيل. في حال وجود أي اختلاف، تُعتمد النسخة الإنجليزية.</p>
+    <p>تسري هذه السياسة على لعبة الهاتف المحمول Glitch Master ("اللعبة") التي طورتها VoronLabs.</p>
+    <div class="summary">
+      <ul>
+        <li>نحن لا نجمع بياناتك الشخصية ولا نخزنها ولا نشاركها.</li>
+        <li>يمكن اللعب دون إنترنت. عند الاتصال قد تظهر إعلانات مكافأة اختيارية (×2 بت) وإعلانات نادرة بين المراحل عبر Google AdMob (مع موافقة Google UMP).</li>
+        <li>نجومك وبتاتك وإحصاءاتك وإعداداتك محفوظة على هاتفك، وحذف اللعبة يمسحها.</li>
+      </ul>
+    </div>
+
+    <h3>البيانات التي نجمعها</h3>
+    <p>لا تجمع VoronLabs أي بيانات شخصية ولا تشغّل خوادم خاصة بها.</p>
+
+    <h3>البيانات المحفوظة على جهازك</h3>
+    <p>نجومك وبتاتك وإحصاءاتك وإعداداتك محفوظة على هاتفك، وحذف اللعبة يمسحها.</p>
+
+    <h3>النسخ الاحتياطي في Android</h3>
+    <p>إذا كان نسخ Google الاحتياطي مفعلا، يحفظ Android تقدمك في حسابك أنت على Google. نحن لا نستطيع الوصول إلى تلك النسخة.</p>
+
+    <h3>الأذونات</h3>
+    <p>تستخدم اللعبة الاهتزاز فقط، وإشعارات التذكير إن أردتها. يتم تجهيز الإشعارات على هاتفك. يمكنك إيقاف كليهما من الإعدادات.</p>
+
+    <h3>الأطراف الثالثة</h3>
+    <p>اللعبة مبنية بمحرك Unity مع تعطيل خدمات التحليلات والتشخيص في Unity. عند تنزيل اللعبة أو تحديثها أو تقييمها على Google Play قد تجمع Google معلومات وفق سياسة الخصوصية الخاصة بها. <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a>.</p>
+
+    <h3>الأطفال</h3>
+    <p>اللعبة غير موجهة للأطفال دون 13 عاماً (أو سن الموافقة الرقمية المعمول به في بلدك) ولا تجمع بياناتهم عمداً.</p>
+
+    <h3>التغييرات</h3>
+    <p>عند تحديث هذه السياسة يُنشر النص المحدّث في هذه الصفحة مع تاريخ جديد.</p>
+
+    <h3>التواصل</h3>
+    <p>للاستفسارات: <a href="mailto:voronlabs1@gmail.com" dir="ltr">voronlabs1@gmail.com</a>. يُستخدم بريدك ورسالتك للرد فقط ثم يُحذفان بعد ذلك.</p>
+  </section>
+
+  <section id="fa" data-lang="fa" data-label="زبان" lang="fa" dir="rtl">
+    <h2 class="policy-title">سیاست حفظ حریم خصوصی</h2>
+    <p class="meta">تاریخ اجرا: 25 دسامبر 2026</p>
+    <p class="note">این ترجمه صرفاً برای راحتی ارائه شده است. در صورت هرگونه تفاوت، نسخه انگلیسی ملاک است.</p>
+    <p>این سیاست برای بازی موبایل Glitch Master («بازی») ساخته‌شده توسط VoronLabs اعمال می‌شود.</p>
+    <div class="summary">
+      <ul>
+        <li>ما داده‌های شخصی تو را جمع نمی‌کنیم، نگه نمی‌داریم و به اشتراک نمی‌گذاریم.</li>
+        <li>بازی آفلاین هم کار می‌کند. در حالت آنلاین ممکن است تبلیغات جایزه‌دار اختیاری (×2 بیت) و تبلیغات کم‌تکرار بین مراحل از طریق Google AdMob (با مدیریت رضایت Google UMP) نمایش داده شود.</li>
+        <li>ستاره‌ها، بیت‌ها، آمار و تنظیماتت روی گوشی خودت می‌ماند و با حذف بازی پاک می‌شود.</li>
+      </ul>
+    </div>
+
+    <h3>داده‌هایی که جمع‌آوری می‌کنیم</h3>
+    <p>VoronLabs هیچ داده شخصی جمع‌آوری نمی‌کند و سرور اختصاصی ندارد.</p>
+
+    <h3>داده‌های ذخیره شده روی دستگاه</h3>
+    <p>ستاره‌ها، بیت‌ها، آمار و تنظیماتت روی گوشی خودت می‌ماند و با حذف بازی پاک می‌شود.</p>
+
+    <h3>پشتیبان‌گیری اندروید</h3>
+    <p>اگر پشتیبان‌گیری Google روشن باشد، Android پیشرفتت را در حساب Google خودت ذخیره می‌کند. ما به آن دسترسی نداریم.</p>
+
+    <h3>مجوزها</h3>
+    <p>این بازی فقط از لرزش و، اگر خودت بخواهی، اعلان‌های یادآوری استفاده می‌کند. اعلان‌ها روی گوشی خودت آماده می‌شوند. می‌توانی هر دو را در تنظیمات خاموش کنی.</p>
+
+    <h3>اشخاص ثالث</h3>
+    <p>ساخته‌شده با موتور Unity (تحلیل و عیب‌یابی Unity غیرفعال است). وقتی بازی را از Google Play دانلود یا به‌روزرسانی می‌کنی یا به آن امتیاز می‌دهی، ممکن است Google طبق سیاست حریم خصوصی خودش اطلاعاتی جمع کند. <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a>.</p>
+
+    <h3>کودکان</h3>
+    <p>این بازی برای کودکان زیر ۱۳ سال (یا سن قانونی رضایت دیجیتال کشور شما) طراحی نشده است و آگاهانه داده‌های آنان را جمع‌آوری نمی‌کند.</p>
+
+    <h3>تغییرات</h3>
+    <p>در صورت به‌روزرسانی، نسخه جدید با تاریخ تازه در این صفحه منتشر می‌شود.</p>
+
+    <h3>تماس</h3>
+    <p>سؤالات: <a href="mailto:voronlabs1@gmail.com" dir="ltr">voronlabs1@gmail.com</a>. ایمیل و پیام شما فقط برای پاسخگویی استفاده و سپس حذف می‌شود.</p>
+  </section>
+
+  <section id="he" data-lang="he" data-label="שפה" lang="he" dir="rtl">
+    <h2 class="policy-title">מדיניות פרטיות</h2>
+    <p class="meta">תאריך תחילה: 25 בדצמבר 2026</p>
+    <p class="note">תרגום זה מסופק לנוחיותך. בכל מקרה של סתירה, הגרסה באנגלית היא הקובעת.</p>
+    <p>מדיניות זו חלה על משחק המובייל Glitch Master ("המשחק") שפותח על ידי VoronLabs.</p>
+    <div class="summary">
+      <ul>
+        <li>איננו אוספים, שומרים או משתפים את הנתונים האישיים שלך.</li>
+        <li>ניתן לשחק ללא אינטרנט. בחיבור לרשת עשויות להופיע מודעות פרס אופציונליות (×2 ביט) ומודעות מעבר נדירות דרך Google AdMob (עם הסכמת Google UMP).</li>
+        <li>הכוכבים, הביטים, הסטטיסטיקות וההגדרות נשמרים בטלפון שלך. מחיקת המשחק מוחקת אותם.</li>
+      </ul>
+    </div>
+
+    <h3>המידע שאנו אוספים</h3>
+    <p>VoronLabs אינה אוספת מידע אישי ואינה מפעילה שרתים משלה.</p>
+
+    <h3>נתונים השמורים במכשיר</h3>
+    <p>הכוכבים, הביטים, הסטטיסטיקות וההגדרות נשמרים בטלפון שלך. מחיקת המשחק מוחקת אותם.</p>
+
+    <h3>גיבוי Android</h3>
+    <p>אם הגיבוי של Google פעיל, Android שומר את ההתקדמות בחשבון Google שלך. לנו אין גישה לגיבוי הזה.</p>
+
+    <h3>הרשאות</h3>
+    <p>המשחק משתמש רק ברטט, ואם תרצה, גם בהתראות תזכורת. ההתראות נוצרות בטלפון שלך. אפשר לכבות את שניהם בהגדרות.</p>
+
+    <h3>צדדים שלישיים</h3>
+    <p>נבנה במנוע Unity (שירותי האנליטיקה והאבחון של Unity כבויים). כשאתה מוריד, מעדכן או מדרג את המשחק ב־Google Play, ייתכן ש־Google תאסוף מידע לפי מדיניות הפרטיות שלה. <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a>.</p>
+
+    <h3>ילדים</h3>
+    <p>המשחק אינו מיועד לילדים מתחת לגיל 13 (או גיל ההסכמה הדיגיטלית במדינתך) ואינו אוסף ביודעין מידע אישי מילדים.</p>
+
+    <h3>שינויים</h3>
+    <p>עדכונים יפורסמו בדף זה עם תאריך מעודכן.</p>
+
+    <h3>יצירת קשר</h3>
+    <p>שאלות: <a href="mailto:voronlabs1@gmail.com" dir="ltr">voronlabs1@gmail.com</a>. הודעתך משמשת למתן מענה בלבד ונמחקת לאחר הטיפול.</p>
+  </section>
+
+  <section id="hi" data-lang="hi" data-label="भाषा" lang="hi">
+    <h2 class="policy-title">गोपनीयता नीति</h2>
+    <p class="meta">प्रभावी तिथि: 25 दिसंबर 2026</p>
+    <p class="note">यह अनुवाद आपकी सुविधा के लिए दिया गया है। किसी भी अंतर की स्थिति में अंग्रेज़ी संस्करण मान्य होगा।</p>
+    <p>यह नीति VoronLabs द्वारा विकसित मोबाइल गेम Glitch Master ("गेम") पर लागू होती है।</p>
+    <div class="summary">
+      <ul>
+        <li>हम तुम्हारा निजी डेटा न इकट्ठा करते हैं, न रखते हैं, न साझा करते हैं।</li>
+        <li>गेम ऑफ़लाइन भी खेला जा सकता है। ऑनलाइन होने पर Google AdMob (Google UMP सहमति के साथ) के माध्यम से वैकल्पिक इनामी विज्ञापन (2× बिट) और कभी-कभी लेवल के बीच विज्ञापन दिख सकते हैं।</li>
+        <li>तुम्हारे सितारे, बिट, आँकड़े और सेटिंग्स तुम्हारे फ़ोन में रहते हैं। गेम हटाने पर वे मिट जाते हैं।</li>
+      </ul>
+    </div>
+
+    <h3>हम जो डेटा एकत्र करते हैं</h3>
+    <p>VoronLabs कोई व्यक्तिगत डेटा एकत्र नहीं करता और न ही कोई सर्वर चलाता है।</p>
+
+    <h3>डिवाइस पर संग्रहीत डेटा</h3>
+    <p>तुम्हारे सितारे, बिट, आँकड़े और सेटिंग्स तुम्हारे फ़ोन में रहते हैं। गेम हटाने पर वे मिट जाते हैं।</p>
+
+    <h3>Android बैकअप</h3>
+    <p>अगर Google बैकअप चालू है, तो Android तुम्हारी प्रगति तुम्हारे अपने Google खाते में सहेजता है। हम उस बैकअप तक नहीं पहुँच सकते।</p>
+
+    <h3>अनुमतियाँ</h3>
+    <p>गेम सिर्फ़ कंपन और, अगर तुम चाहो तो, रिमाइंडर नोटिफ़िकेशन इस्तेमाल करता है। नोटिफ़िकेशन तुम्हारे फ़ोन पर तैयार होते हैं। तुम दोनों को सेटिंग्स में बंद कर सकते हो।</p>
+
+    <h3>तृतीय पक्ष</h3>
+    <p>Unity इंजन से निर्मित (Unity एनालिटिक्स और डायग्नोस्टिक्स बंद हैं)। Google Play से गेम डाउनलोड करने, अपडेट करने या रेटिंग देने पर Google अपनी गोपनीयता नीति के अनुसार जानकारी इकट्ठा कर सकता है। <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a>.</p>
+
+    <h3>बच्चे</h3>
+    <p>यह गेम 13 वर्ष से कम (या आपके देश में लागू डिजिटल सहमति आयु से कम) के बच्चों के लिए नहीं है और जानबूझकर बच्चों का व्यक्तिगत डेटा एकत्र नहीं करता।</p>
+
+    <h3>परिवर्तन</h3>
+    <p>नीति में बदलाव होने पर अद्यतन संस्करण इस पृष्ठ पर नई तिथि के साथ प्रकाशित होगा।</p>
+
+    <h3>संपर्क</h3>
+    <p>प्रश्न: <a href="mailto:voronlabs1@gmail.com" dir="ltr">voronlabs1@gmail.com</a>। आपका ईमेल और संदेश केवल उत्तर देने के लिए उपयोग होता है और बाद में हटा दिया जाता है।</p>
+  </section>
+
+  <section id="th" data-lang="th" data-label="ภาษา" lang="th">
+    <h2 class="policy-title">นโยบายความเป็นส่วนตัว</h2>
+    <p class="meta">วันที่มีผลบังคับใช้: 25 ธันวาคม 2026</p>
+    <p class="note">คำแปลนี้จัดทำขึ้นเพื่อความสะดวก หากมีความแตกต่างให้ยึดตามฉบับภาษาอังกฤษเป็นหลัก</p>
+    <p>นโยบายนี้ใช้กับเกมมือถือ Glitch Master ("เกม") ที่พัฒนาโดย VoronLabs</p>
+    <div class="summary">
+      <ul>
+        <li>เราไม่เก็บ ไม่บันทึก และไม่แบ่งปันข้อมูลส่วนตัวของคุณ</li>
+        <li>เกมเล่นแบบออฟไลน์ได้ เมื่อออนไลน์อาจแสดงโฆษณารับรางวัลแบบสมัครใจ (×2 บิต) และโฆษณาคั่นด่านเป็นครั้งคราวผ่าน Google AdMob (พร้อมการจัดการความยินยอม Google UMP)</li>
+        <li>ดาว บิต สถิติ และการตั้งค่าบันทึกอยู่ในโทรศัพท์ของคุณ เมื่อลบเกมข้อมูลจะหายไป</li>
+      </ul>
+    </div>
+
+    <h3>ข้อมูลที่เราเก็บรวบรวม</h3>
+    <p>VoronLabs ไม่เก็บรวบรวมข้อมูลส่วนบุคคลและไม่มีเซิร์ฟเวอร์ของตนเอง</p>
+
+    <h3>ข้อมูลที่จัดเก็บบนอุปกรณ์</h3>
+    <p>ดาว บิต สถิติ และการตั้งค่าบันทึกอยู่ในโทรศัพท์ของคุณ เมื่อลบเกมข้อมูลจะหายไป</p>
+
+    <h3>การสำรองข้อมูล Android</h3>
+    <p>หากเปิดการสำรองข้อมูลของ Google ไว้ Android จะสำรองความคืบหน้าไปยังบัญชี Google ของคุณเอง เราเข้าถึงข้อมูลสำรองนั้นไม่ได้</p>
+
+    <h3>สิทธิ์การใช้งาน</h3>
+    <p>เกมใช้เพียงการสั่น และหากคุณต้องการ จะใช้การแจ้งเตือนเพื่อเตือนความจำ การแจ้งเตือนถูกเตรียมไว้ในโทรศัพท์ของคุณ คุณปิดทั้งสองอย่างได้ในตั้งค่า</p>
+
+    <h3>บุคคลที่สาม</h3>
+    <p>สร้างด้วย Unity (ปิดบริการวิเคราะห์และวินิจฉัยของ Unity แล้ว) เมื่อคุณดาวน์โหลด อัปเดต หรือให้คะแนนเกมบน Google Play ทาง Google อาจเก็บข้อมูลตามนโยบายความเป็นส่วนตัวของตนเอง <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a>.</p>
+
+    <h3>เด็ก</h3>
+    <p>เกมไม่ได้มุ่งเป้าไปยังเด็กอายุต่ำกว่า 13 ปี (หรืออายุความยินยอมดิจิทัลในประเทศของคุณ) และไม่เจตนาเก็บข้อมูลส่วนบุคคลของเด็ก</p>
+
+    <h3>การเปลี่ยนแปลง</h3>
+    <p>หากมีการเปลี่ยนแปลง จะเผยแพร่ฉบับปรับปรุงพร้อมวันที่ใหม่ในหน้านี้</p>
+
+    <h3>ติดต่อ</h3>
+    <p>สอบถามข้อมูล: <a href="mailto:voronlabs1@gmail.com" dir="ltr">voronlabs1@gmail.com</a> อีเมลและข้อความของคุณจะใช้เพื่อตอบกลับเท่านั้นและจะถูกลบภายหลัง</p>
+  </section>
+</main>
+<script>
+  // Açılış dili: varsa ?lang= / #kod, yoksa cihaz/tarayıcı dil listesinden desteklenen ilk dil, o da yoksa İngilizce.
+  // Algılanan cihaz dili açılır listede en üstte yer alır; diğer tüm diller alfabetik olarak sıralanır.
+  (function () {
+    var root = document.documentElement;
+    var sections = document.querySelectorAll("section[data-lang]");
+    var select = document.getElementById("lang-select");
+    var title = document.getElementById("page-title");
+    var label = document.getElementById("lang-label");
+    var codes = [];
+    for (var i = 0; i < sections.length; i++) codes.push(sections[i].getAttribute("data-lang"));
+
+    function normalize(raw) {
+      if (!raw) return "";
+      var code = String(raw).trim().toLowerCase().replace("_", "-").split("-")[0];
+      if (code === "iw") return "he";
+      if (code === "in") return "id";
+      return code;
+    }
+
+    function supported(code) { return codes.indexOf(code) >= 0; }
+
+    function fromQuery() {
+      try {
+        var params = new URLSearchParams(location.search);
+        var code = normalize(params.get("lang"));
+        return supported(code) ? code : null;
+      } catch (e) { return null; }
+    }
+
+    function fromHash() {
+      var code = normalize(location.hash.replace(/^#/, ""));
+      return supported(code) ? code : null;
+    }
+
+    function fromBrowser() {
+      var list = (navigator.languages && navigator.languages.length)
+        ? navigator.languages
+        : [navigator.language || navigator.userLanguage || "en"];
+      for (var i = 0; i < list.length; i++) {
+        var code = normalize(list[i]);
+        if (supported(code)) return code;
+      }
+      return "en";
+    }
+
+    // Algılanan cihaz dilini en üste al, diğer dilleri alfabetik sırala
+    function orderOptions(primaryLang) {
+      var opts = Array.prototype.slice.call(select.options);
+      var primary = null;
+      var others = [];
+      for (var i = 0; i < opts.length; i++) {
+        if (opts[i].value === primaryLang) primary = opts[i];
+        else others.push(opts[i]);
+      }
+      others.sort(function (a, b) {
+        return a.textContent.localeCompare(b.textContent, primaryLang || undefined, { sensitivity: "base" });
+      });
+      while (select.firstChild) select.removeChild(select.firstChild);
+      if (primary) select.appendChild(primary);
+      for (var j = 0; j < others.length; j++) select.appendChild(others[j]);
+    }
+
+    function show(lang, updateUrl) {
+      for (var i = 0; i < sections.length; i++) {
+        var s = sections[i];
+        var on = s.getAttribute("data-lang") === lang;
+        s.classList.toggle("current", on);
+        if (!on) continue;
+        var heading = s.querySelector(".policy-title").textContent;
+        root.lang = s.getAttribute("lang");
+        root.dir = s.getAttribute("dir") || "ltr";
+        title.textContent = heading;
+        document.title = "Glitch Master — " + heading;
+        label.textContent = s.getAttribute("data-label");
+      }
+      select.value = lang;
+      if (updateUrl && history.replaceState) history.replaceState(null, "", "#" + lang);
+    }
+
+    var detected = fromBrowser();
+    var initial = fromQuery() || fromHash() || detected;
+    orderOptions(detected);
+    root.classList.add("js");
+    show(initial, false);
+
+    window.addEventListener("hashchange", function () {
+      var hash = fromHash();
+      if (hash) show(hash, false);
+    });
+    select.addEventListener("change", function () {
+      show(select.value, true);
+      window.scrollTo(0, 0);
+    });
+  })();
+</script>
+</body>
+</html>

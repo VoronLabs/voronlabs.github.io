@@ -1,0 +1,1098 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Battery Defender — Gizlilik Politikası / Privacy Policy</title>
+<meta name="description" content="Battery Defender mobil oyununun gizlilik politikası. Privacy policy of the Battery Defender mobile game.">
+<style>
+  :root { color-scheme: light dark; --bg: #ffffff; --fg: #1b2330; --muted: #5a6577; --line: #dde3ec; --accent: #16803a; --field: #f4f7fa; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0a0f1a; --fg: #e6edf6; --muted: #9aa8bd; --line: #233047; --accent: #5ae07a; --field: #111a2c; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", Arial, sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 32px 16px 64px; }
+  /* Üst bölüm: marka + seçilen dilde başlık, yanında tek açılır dil listesi (21 dil) */
+  .top { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 12px 16px; padding-bottom: 16px; border-bottom: 1px solid var(--line); }
+  .heading { min-width: 0; }
+  .brand { color: var(--muted); font-size: 0.92rem; margin: 0 0 2px; }
+  h1 { font-size: 1.6rem; line-height: 1.25; margin: 0; }
+  .lang-picker { position: relative; display: flex; align-items: center; }
+  .lang-picker .globe { position: absolute; inset-inline-start: 11px; width: 18px; height: 18px; fill: none; stroke: var(--muted); stroke-width: 1.6; pointer-events: none; }
+  .lang-picker select { font: inherit; font-size: 0.95rem; color: var(--fg); background-color: var(--field); border: 1px solid var(--line); border-radius: 8px; padding: 7px 12px; padding-inline-start: 38px; min-width: 200px; max-width: 100%; cursor: pointer; }
+  .lang-picker select:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  html:not(.js) .lang-picker { display: none; }
+  .visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+  .nojs-langs { margin: 12px 0 0; font-size: 0.92rem; }
+  h2 { font-size: 1.25rem; margin: 40px 0 8px; padding-top: 16px; border-top: 1px solid var(--line); }
+  h3 { font-size: 1.02rem; margin: 22px 0 4px; }
+  p, li { margin: 0 0 10px; }
+  .meta { color: var(--muted); font-size: 0.92rem; margin: 0 0 16px; }
+  .note { color: var(--muted); font-size: 0.88rem; font-style: italic; margin: -8px 0 16px; }
+  a { color: var(--accent); }
+  .summary { border: 1px solid var(--line); border-radius: 10px; padding: 12px 16px; margin: 12px 0 0; }
+  .summary ul { margin: 0; padding-inline-start: 20px; }
+  /* Seçilen dil gösterilir, diğerleri gizlenir; başlığı üstteki h1 taşır. JavaScript kapalıysa bütün diller alt alta görünür */
+  html.js section[data-lang] { display: none; }
+  html.js section[data-lang].current { display: block; padding-top: 20px; }
+  html.js .policy-title { display: none; }
+</style>
+</head>
+<body>
+<main>
+  <header class="top">
+    <div class="heading">
+      <p class="brand">Battery Defender · VoronLabs</p>
+      <h1 id="page-title">Gizlilik Politikası / Privacy Policy</h1>
+    </div>
+    <div class="lang-picker">
+      <svg class="globe" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.2"/><path d="M2.8 12h18.4M12 2.8c2.6 2.6 3.9 5.6 3.9 9.2s-1.3 6.6-3.9 9.2M12 2.8C9.4 5.4 8.1 8.4 8.1 12s1.3 6.6 3.9 9.2"/></svg>
+      <label class="visually-hidden" for="lang-select" id="lang-label">Dil / Language</label>
+      <select id="lang-select">
+        <option value="id" lang="id">Bahasa Indonesia</option>
+        <option value="de" lang="de">Deutsch</option>
+        <option value="en" lang="en">English</option>
+        <option value="es" lang="es">Español</option>
+        <option value="fr" lang="fr">Français</option>
+        <option value="it" lang="it">Italiano</option>
+        <option value="pl" lang="pl">Polski</option>
+        <option value="pt" lang="pt-BR">Português (Brasil)</option>
+        <option value="vi" lang="vi">Tiếng Việt</option>
+        <option value="tr" lang="tr">Türkçe</option>
+        <option value="el" lang="el">Ελληνικά</option>
+        <option value="ru" lang="ru">Русский</option>
+        <option value="uk" lang="uk">Українська</option>
+        <option value="he" lang="he" dir="rtl">עברית</option>
+        <option value="ar" lang="ar" dir="rtl">العربية</option>
+        <option value="fa" lang="fa" dir="rtl">فارسی</option>
+        <option value="hi" lang="hi">हिन्दी</option>
+        <option value="th" lang="th">ไทย</option>
+        <option value="ko" lang="ko">한국어</option>
+        <option value="ja" lang="ja">日本語</option>
+        <option value="zh" lang="zh-Hans">简体中文</option>
+      </select>
+    </div>
+  </header>
+  <noscript><p class="nojs-langs"><a href="#id" hreflang="id" lang="id">Bahasa Indonesia</a> · <a href="#de" hreflang="de" lang="de">Deutsch</a> · <a href="#en" hreflang="en" lang="en">English</a> · <a href="#es" hreflang="es" lang="es">Español</a> · <a href="#fr" hreflang="fr" lang="fr">Français</a> · <a href="#it" hreflang="it" lang="it">Italiano</a> · <a href="#pl" hreflang="pl" lang="pl">Polski</a> · <a href="#pt" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a> · <a href="#vi" hreflang="vi" lang="vi">Tiếng Việt</a> · <a href="#tr" hreflang="tr" lang="tr">Türkçe</a> · <a href="#el" hreflang="el" lang="el">Ελληνικά</a> · <a href="#ru" hreflang="ru" lang="ru">Русский</a> · <a href="#uk" hreflang="uk" lang="uk">Українська</a> · <a href="#he" hreflang="he" lang="he">עברית</a> · <a href="#ar" hreflang="ar" lang="ar">العربية</a> · <a href="#fa" hreflang="fa" lang="fa">فارسی</a> · <a href="#hi" hreflang="hi" lang="hi">हिन्दी</a> · <a href="#th" hreflang="th" lang="th">ไทย</a> · <a href="#ko" hreflang="ko" lang="ko">한국어</a> · <a href="#ja" hreflang="ja" lang="ja">日本語</a> · <a href="#zh" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></p></noscript>
+
+  <section id="tr" data-lang="tr" data-label="Dil" lang="tr">
+    <h2 class="policy-title">Gizlilik Politikası</h2>
+    <p class="meta">Yürürlük tarihi: 25 Aralık 2026</p>
+    <p>Bu politika, VoronLabs tarafından geliştirilen Battery Defender mobil oyunu ("Oyun") için geçerlidir.</p>
+    <div class="summary">
+      <ul>
+        <li>VoronLabs kişisel verilerini kendi sunucularında toplamaz, saklamaz ya da satmaz; hesap, oturum açma ve uygulama içi satın alma yoktur.</li>
+        <li>Oyun çevrimdışı oynanabilir; internet bağlantısı olduğunda Google AdMob üzerinden geçiş ve isteğe bağlı ödüllü reklamlar gösterilir.</li>
+        <li>Reklam sunumu ve ölçümü için gerekli veriler (reklam kimliği, yaklaşık konum, uygulama etkileşimleri ve tanılama) Google AdMob tarafından, Google'ın gizlilik politikası ve rıza tercihlerine göre işlenir.</li>
+      </ul>
+    </div>
+
+    <h3>Topladığımız veriler</h3>
+    <p>VoronLabs hiçbir kişisel veri toplamaz ve kendi sunucusunu işletmez. Adın, e-postan, kişilerin ya da dosyaların gibi bilgilere erişmeyiz. İnternet bağlantısı mevcut olduğunda reklam göstermek için Google AdMob kullanılır; Google tarafından işlenen veriler aşağıda açıklanmıştır.</p>
+
+    <h3>Reklamlar ve rıza tercihleri (Google AdMob & UMP)</h3>
+    <p>İnternet bağlantısı olduğunda Oyun, Google LLC tarafından sağlanan Google AdMob hizmetiyle oyun sonlarında geçiş reklamları ve oyuncunun isteğiyle ödüllü reklamlar gösterebilir. Google Mobile Ads SDK'sı reklam sunumu, sıklık sınırlaması, ölçüm ve dolandırıcılık önleme amacıyla cihaz/reklam kimliği (Android Reklam Kimliği), IP adresinden türetilen yaklaşık konum, reklam etkileşimleri ve çökme/tanılama verilerini işleyebilir. Yasal olarak gerekli bölgelerde (ör. Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre) Google Kullanıcı Mesajlaşma Platformu (UMP) üzerinden reklam rızası sorulur. Tercihlerini dilediğin zaman oyundaki <strong>Ayarlar &gt; Reklam gizlilik tercihleri</strong> bölümünden değiştirebilir veya Android ayarlarından reklam kimliğini sıfırlayabilirsin. Ayrıntılar: <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a> · <a href="https://policies.google.com/technologies/ads" rel="noopener noreferrer" target="_blank">Google Advertising Policy</a>.</p>
+
+    <h3>Çevrimdışı oynanış ve internet bağlantısı</h3>
+    <p>Oyun internet bağlantısı olmadan da oynanabilir. Çevrimdışı olduğunda reklam istenmez ve cihazından dışarıya veri gönderilmez. İnternet bağlantısı yalnızca reklam sunumu ve gizlilik rızası yönetimi için kullanılır.</p>
+
+    <h3>Cihazında saklanan veriler</h3>
+    <p>Oyun ilerlemen ve ayarların (mAh, yükseltmeler, temalar, tarihleriyle skorlar, istatistikler, başarımlar, günlük görev ve seri durumu; dil, ses, titreşim, grafik ve hatırlatma tercihleri) yalnızca senin cihazında, uygulamanın kendi depolama alanında tutulur. Bu veriler kişisel bilgi içermez. Uygulamayı silmek ya da Android ayarlarından verileri temizlemek bu verileri tamamen siler.</p>
+
+    <h3>Android yedeklemesi</h3>
+    <p>Cihazında Google yedeklemesi açıksa Android, uygulamanın cihazdaki verilerini Google hesabına yedekleyebilir ve uygulamayı yeniden yüklediğinde geri getirebilir. Bu yedekleme Google tarafından kendi gizlilik politikasına göre yapılır; geliştirici bu verilere erişemez. Yedeklemeyi cihaz ayarlarından kapatabilirsin.</p>
+
+    <h3>İzinler</h3>
+    <p>Oyun şu Android izinlerini kullanır: dokunsal geri bildirim için titreşim; yerel hatırlatmalar için bildirim izni (Android 13 ve sonrası) ve açılışta çalışma izni; internet varken Google AdMob reklamlarını göstermek için internet erişimi, ağ durumu, reklam kimliği (AD_ID), AdServices izinleri (ACCESS_ADSERVICES_AD_ID, ACCESS_ADSERVICES_ATTRIBUTION, ACCESS_ADSERVICES_TOPICS) ve arka plan SDK görevleri için WAKE_LOCK. Hatırlatmalar yalnızca cihazında planlanır. Titreşimi ve bildirimleri oyunun ayarlarından kapatabilirsin. Bu bir oyun: gerçek telefonun ve bataryan güvende.</p>
+
+    <h3>Üçüncü taraflar</h3>
+    <p>Oyun Unity oyun motoruyla geliştirilmiştir; Unity'nin analitik, çökme raporu ve teşhis hizmetleri oyunda kapalıdır. Reklam ve rıza yönetimi Google AdMob ve Google UMP tarafından sağlanır (<a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a>). Oyunu Google Play'den indirdiğinde Google, mağaza hizmetleri için kendi gizlilik politikasına göre bilgi toplayabilir.</p>
+
+    <h3>Çocuklar</h3>
+    <p>Oyun 13 yaşın altındaki (veya ülkenizdeki geçerli dijital rıza yaşının altındaki) çocuklara yönelik değildir ve bu yaş grubundan bilerek kişisel veri toplamaz.</p>
+
+    <h3>Değişiklikler</h3>
+    <p>Bu politika değişirse güncel hâli bu sayfada yayınlanır ve yukarıdaki tarih güncellenir.</p>
+
+    <h3>İletişim</h3>
+    <p>Sorular için: <a href="mailto:voronlabs1@gmail.com" dir="ltr">voronlabs1@gmail.com</a>. Bize e-posta gönderirseniz e-posta adresiniz ve mesajınız yalnızca talebinizi yanıtlamak için kullanılır; üçüncü taraflarla paylaşılmaz ve yanıtlandıktan sonra makul süre içinde silinir.</p>
+  </section>
+
+  <section id="en" data-lang="en" data-label="Language" lang="en">
+    <h2 class="policy-title">Privacy Policy</h2>
+    <p class="meta">Effective date: December 25, 2026</p>
+    <p>This policy applies to the Battery Defender mobile game (the "Game") developed by VoronLabs.</p>
+    <div class="summary">
+      <ul>
+        <li>VoronLabs does not collect, store on its own servers, or sell your personal data; there are no accounts, sign-in, or in-app purchases.</li>
+        <li>The Game is playable offline; when an internet connection is available, Google AdMob displays interstitial and optional rewarded ads.</li>
+        <li>Advertising data (such as Advertising ID, approximate location, app interactions, and diagnostics) is processed by Google AdMob under Google's privacy policy and your consent choices.</li>
+      </ul>
+    </div>
+
+    <h3>Data we collect</h3>
+    <p>VoronLabs collects no personal data and operates no backend servers. We do not access your name, email, contacts, or files. When an internet connection is available, the Game uses Google AdMob to display ads; data processed by Google is described below.</p>
+
+    <h3>Advertising and consent choices (Google AdMob & UMP)</h3>
+    <p>When connected to the internet, the Game uses Google AdMob (Google LLC) to show interstitial ads after a run has ended and optional rewarded ads chosen by the player. The Google Mobile Ads SDK may process device or other identifiers (Android Advertising ID), approximate location derived from IP address, app interactions (ad impressions and clicks), and crash/diagnostic data for ad delivery, frequency capping, measurement, and fraud prevention. Where legally required (such as in the EEA, UK, and Switzerland), the Game requests your consent using Google's User Messaging Platform (UMP). You can update your preferences at any time via <strong>Settings &gt; Ad privacy choices</strong> in the Game, or reset your Advertising ID and opt out of personalized ads in Android settings. Details: <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a> · <a href="https://policies.google.com/technologies/ads" rel="noopener noreferrer" target="_blank">Google Advertising Policy</a>.</p>
+
+    <h3>Offline play and internet connection</h3>
+    <p>The Game can be played without an internet connection. While offline, no ads are requested and no data leaves your device. Internet access is used solely to load ads and manage privacy consent when connected.</p>
+
+    <h3>Data stored on your device</h3>
+    <p>Your game progress and settings (mAh, upgrades, themes, scores with their dates, statistics, achievements, daily quest and streak status; language, sound, vibration, graphics, and reminder preferences) are stored only on your device, in the app's own storage. This data contains no personal information. Uninstalling the app, or clearing its data in Android settings, deletes it completely.</p>
+
+    <h3>Android backup</h3>
+    <p>If Google backup is turned on for your device, Android may back up the app's on-device data to your Google account and restore it when you reinstall the app. This backup is performed by Google under Google's privacy policy; the developer cannot access it. You can turn it off in your device settings.</p>
+
+    <h3>Permissions</h3>
+    <p>The Game uses the following Android permissions: vibration for haptic feedback; notifications (asked on Android 13+) and run at startup to schedule and restore local reminders on your device; and internet access, network state, Advertising ID (AD_ID), AdServices permissions (ACCESS_ADSERVICES_AD_ID, ACCESS_ADSERVICES_ATTRIBUTION, ACCESS_ADSERVICES_TOPICS), and WAKE_LOCK (for background Android/AdMob SDK tasks) solely to load and display Google AdMob ads when online. Reminders are scheduled only on your device. You can turn vibration and notifications off in the Game's settings. This is a game: your real phone and battery are safe.</p>
+
+    <h3>Third parties</h3>
+    <p>The Game is built with the Unity game engine; Unity's analytics, crash reporting, and diagnostics services are turned off in the Game. Advertising and consent management are provided by Google AdMob and Google UMP (<a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a>). When you download the Game from Google Play, Google may collect information for its store services under its own privacy policy.</p>
+
+    <h3>Children</h3>
+    <p>The Game is not directed at children under 13 (or the applicable age of digital consent in your country) and does not knowingly collect personal data from children.</p>
+
+    <h3>Changes</h3>
+    <p>If this policy changes, the updated version will be posted on this page and the date above will be updated.</p>
+
+    <h3>Contact</h3>
+    <p>Questions: <a href="mailto:voronlabs1@gmail.com" dir="ltr">voronlabs1@gmail.com</a>. If you email us, your email address and message are used only to respond to your inquiry, are not shared with third parties, and are deleted within a reasonable period after your request is resolved.</p>
+  </section>
+
+  <section id="es" data-lang="es" data-label="Idioma" lang="es">
+    <h2 class="policy-title">Política de privacidad</h2>
+    <p class="meta">Fecha de entrada en vigor: 25 de diciembre de 2026</p>
+    <p class="note">Esta traducción se ofrece para tu comodidad. Si difiere de la versión en inglés, prevalece la versión en inglés.</p>
+    <p>Esta política se aplica al juego móvil Battery Defender (el "Juego"), desarrollado por VoronLabs.</p>
+    <div class="summary">
+      <ul>
+        <li>VoronLabs no recopila, almacena en servidores propios ni vende tus datos personales; no hay cuentas, inicio de sesión ni compras integradas.</li>
+        <li>El Juego se puede jugar sin conexión; cuando hay internet, Google AdMob muestra anuncios intersticiales y anuncios con recompensa opcionales.</li>
+        <li>Los datos publicitarios (ID de publicidad, ubicación aproximada, interacciones y diagnósticos) los procesa Google AdMob según la política de Google y tus preferencias de consentimiento.</li>
+      </ul>
+    </div>
+
+    <h3>Datos que recopilamos</h3>
+    <p>VoronLabs no recopila datos personales ni opera servidores propios. No accedemos a tu nombre, correo, contactos ni archivos. Cuando hay conexión a internet, el Juego usa Google AdMob para mostrar anuncios.</p>
+
+    <h3>Publicidad y consentimiento (Google AdMob y UMP)</h3>
+    <p>Con conexión a internet, el Juego utiliza Google AdMob (Google LLC) para mostrar anuncios intersticiales al terminar una partida y anuncios con recompensa opcionales. El SDK de Google Mobile Ads puede procesar identificadores de dispositivo (ID de publicidad de Android), ubicación aproximada por IP, interacciones con anuncios y datos de diagnóstico para mostrar anuncios, limitar frecuencia, medir rendimiento y prevenir fraudes. Donde la ley lo exige (EEE, Reino Unido y Suiza), se solicita tu consentimiento mediante Google UMP. Puedes cambiar tus preferencias en <strong>Ajustes &gt; Privacidad de anuncios</strong> o restablecer el ID de publicidad en Android. Más información: <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a> · <a href="https://policies.google.com/technologies/ads" rel="noopener noreferrer" target="_blank">Google Advertising Policy</a>.</p>
+
+    <h3>Juego sin conexión e internet</h3>
+    <p>El Juego funciona sin conexión a internet. Sin conexión no se solicitan anuncios ni sale ningún dato del dispositivo. Internet solo se usa para cargar anuncios y gestionar el consentimiento.</p>
+
+    <h3>Datos guardados en tu dispositivo</h3>
+    <p>Tu progreso y ajustes (mAh, mejoras, temas, puntuaciones con fecha, estadísticas, logros, misiones y racha; idioma, sonido, vibración, gráficos y recordatorios) se guardan únicamente en tu dispositivo y se eliminan al desinstalar la app o borrar sus datos.</p>
+
+    <h3>Copia de seguridad de Android</h3>
+    <p>Si la copia de seguridad de Google está activada, Android puede respaldar los datos locales en tu cuenta de Google según la política de Google; el desarrollador no tiene acceso.</p>
+
+    <h3>Permisos</h3>
+    <p>El Juego usa vibración, notificaciones locales y ejecución al inicio (para restaurar recordatorios locales), además de acceso a internet, estado de red e ID de publicidad (AD_ID) exclusivamente para anuncios de Google AdMob. Esto es un juego: tu teléfono y tu batería reales están a salvo.</p>
+
+    <h3>Terceros</h3>
+    <p>Desarrollado con Unity con servicios de analítica y diagnóstico desactivados. La publicidad y el consentimiento los gestionan Google AdMob y Google UMP (<a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a>). Google Play aplica su propia política.</p>
+
+    <h3>Menores</h3>
+    <p>El Juego no está dirigido a menores de 13 años (o la edad digital aplicable en tu país) y no recopila intencionadamente sus datos personales.</p>
+
+    <h3>Cambios</h3>
+    <p>Cualquier cambio se publicará en esta página con la fecha actualizada.</p>
+
+    <h3>Contacto</h3>
+    <p>Consultas: <a href="mailto:voronlabs1@gmail.com" dir="ltr">voronlabs1@gmail.com</a>. Tu correo y mensaje solo se usan para responderte y se eliminan tras resolver la consulta.</p>
+  </section>
+
+  <section id="pt" data-lang="pt" data-label="Idioma" lang="pt-BR">
+    <h2 class="policy-title">Política de Privacidade</h2>
+    <p class="meta">Data de vigência: 25 de dezembro de 2026</p>
+    <p class="note">Esta tradução é oferecida por conveniência. Se houver diferença em relação à versão em inglês, prevalece a versão em inglês.</p>
+    <p>Esta política aplica-se ao jogo móvel Battery Defender (o "Jogo"), desenvolvido pela VoronLabs.</p>
+    <div class="summary">
+      <ul>
+        <li>A VoronLabs não coleta, armazena em servidores próprios nem vende dados pessoais; não há contas, login ou compras no aplicativo.</li>
+        <li>O Jogo pode ser jogado offline; quando há internet, o Google AdMob exibe anúncios intersticiais e premiados opcionais.</li>
+        <li>Dados publicitários (ID de publicidade, localização aproximada, interações e diagnósticos) são processados pelo Google AdMob conforme a política do Google e seu consentimento.</li>
+      </ul>
+    </div>
+
+    <h3>Dados coletados</h3>
+    <p>A VoronLabs não coleta dados pessoais nem opera servidores próprios. Não acessamos seu nome, e-mail, contatos ou arquivos. Quando conectado à internet, o Jogo usa o Google AdMob para exibir anúncios.</p>
+
+    <h3>Anúncios e consentimento (Google AdMob e UMP)</h3>
+    <p>Quando conectado, o Jogo usa o Google AdMob (Google LLC) para exibir anúncios intersticiais ao fim de uma partida e anúncios premiados opcionais. O SDK do Google Mobile Ads pode processar o ID de publicidade do Android, localização aproximada por IP, interações com anúncios e diagnósticos para veiculação, medição e prevenção a fraudes. Onde exigido por lei (EEE, Reino Unido e Suíça), o consentimento é solicitado via Google UMP e pode ser alterado em <strong>Configurações &gt; Privacidade dos anúncios</strong> ou nas configurações de anúncios do Android. Detalhes: <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a> · <a href="https://policies.google.com/technologies/ads" rel="noopener noreferrer" target="_blank">Google Advertising Policy</a>.</p>
+
+    <h3>Jogo offline e internet</h3>
+    <p>O Jogo pode ser jogado sem internet. Offline, nenhum anúncio é solicitado e nenhum dado sai do dispositivo. A internet é usada apenas para anúncios e consentimento.</p>
+
+    <h3>Dados no dispositivo</h3>
+    <p>Seu progresso e preferências (mAh, melhorias, temas, pontuações com data, estatísticas, conquistas, missões e dias seguidos; idioma, som, vibração, gráficos e lembretes) ficam apenas no dispositivo e são apagados ao desinstalar o app.</p>
+
+    <h3>Backup do Android</h3>
+    <p>Se o backup do Google estiver ativado, o Android pode salvar os dados locais na sua conta Google; o desenvolvedor não tem acesso.</p>
+
+    <h3>Permissões</h3>
+    <p>Usa vibração, notificações locais e execução na inicialização (para lembretes locais), além de internet, estado de rede e ID de publicidade (AD_ID) exclusivamente para o Google AdMob. Isto é um jogo: seu celular e sua bateria reais estão seguros.</p>
+
+    <h3>Terceiros</h3>
+    <p>Criado com Unity (análise e diagnóstico do Unity desativados). Anúncios e consentimento via Google AdMob e UMP (<a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a>). O Google Play segue sua própria política.</p>
+
+    <h3>Crianças</h3>
+    <p>O Jogo não é direcionado a menores de 13 anos (ou idade mínima aplicável no seu país) e não coleta intencionalmente dados pessoais de crianças.</p>
+
+    <h3>Alterações</h3>
+    <p>Alterações serão publicadas nesta página com a nova data.</p>
+
+    <h3>Contato</h3>
+    <p>Dúvidas: <a href="mailto:voronlabs1@gmail.com" dir="ltr">voronlabs1@gmail.com</a>. Seu e-mail e mensagem são usados apenas para responder e excluídos após o atendimento.</p>
+  </section>
+
+  <section id="de" data-lang="de" data-label="Sprache" lang="de">
+    <h2 class="policy-title">Datenschutzerklärung</h2>
+    <p class="meta">Gültig ab: 25. Dezember 2026</p>
+    <p class="note">Diese Übersetzung dient nur der Information. Bei Abweichungen gilt die englische Fassung.</p>
+    <p>Diese Richtlinie gilt für das Mobile-Game Battery Defender („Spiel“), entwickelt von VoronLabs.</p>
+    <div class="summary">
+      <ul>
+        <li>VoronLabs erhebt, speichert auf eigenen Servern oder verkauft keine personenbezogenen Daten; es gibt keine Konten, keinen Login und keine In-App-Käufe.</li>
+        <li>Das Spiel ist offline spielbar; bei Internetverbindung zeigt Google AdMob Interstitial- und optionale belohnte Werbung.</li>
+        <li>Werbedaten (Werbe-ID, ungefährer Standort, App-Interaktionen und Diagnose) werden von Google AdMob gemäß Googles Richtlinien und Ihrer Einwilligung verarbeitet.</li>
+      </ul>
+    </div>
+
+    <h3>Erhobene Daten</h3>
+    <p>VoronLabs erhebt keine personenbezogenen Daten und betreibt keine eigenen Server. Bei bestehender Internetverbindung nutzt das Spiel Google AdMob zur Werbeauslieferung.</p>
+
+    <h3>Werbung und Einwilligung (Google AdMob & UMP)</h3>
+    <p>Bei Internetverbindung zeigt Google AdMob (Google LLC) Interstitial-Anzeigen nach einer Runde sowie freiwillige belohnte Anzeigen. Das Google Mobile Ads SDK kann Geräte-/Werbe-IDs (Android-Werbe-ID), den aus der IP abgeleiteten ungefähren Standort, Werbeinteraktionen und Diagnosedaten zur Auslieferung, Messung und Betrugsprävention verarbeiten. Im EWR, im Vereinigten Königreich und in der Schweiz wird Ihre Einwilligung über Google UMP eingeholt und kann jederzeit unter <strong>Einstellungen &gt; Werbung & datenschutz</strong> oder in den Android-Werbeeinstellungen geändert werden. Mehr Infos: <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a> · <a href="https://policies.google.com/technologies/ads" rel="noopener noreferrer" target="_blank">Google Advertising Policy</a>.</p>
+
+    <h3>Offline-Nutzung und Internet</h3>
+    <p>Das Spiel kann vollständig offline gespielt werden. Offline werden keine Anzeigen geladen und keine Daten übertragen.</p>
+
+    <h3>Lokal gespeicherte Daten</h3>
+    <p>Spielstand und Einstellungen (mAh, Upgrades, Designs, Punkte mit Datum, Statistiken, Erfolge, Tagesaufgaben und Serie; Sprache, Ton, Vibration, Grafik und Erinnerungen) werden nur lokal gespeichert und beim Deinstallieren gelöscht.</p>
+
+    <h3>Android-Backup</h3>
+    <p>Bei aktiviertem Google-Backup kann Android lokale App-Daten unter Googles Richtlinien sichern; der Entwickler hat keinen Zugriff.</p>
+
+    <h3>Berechtigungen</h3>
+    <p>Vibration, lokale Benachrichtigungen und Autostart (für lokale Erinnerungen) sowie Internet, Netzwerkstatus und Werbe-ID (AD_ID) ausschließlich für Google AdMob. Das ist ein Spiel: Dein echtes Handy und sein Akku sind sicher.</p>
+
+    <h3>Drittanbieter</h3>
+    <p>Erstellt mit Unity (Unity Analytics/Diagnose deaktiviert). Werbung und Einwilligung über Google AdMob und UMP (<a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a>). Google Play unterliegt Googles Richtlinien.</p>
+
+    <h3>Kinder</h3>
+    <p>Das Spiel richtet sich nicht an Kinder unter 13 Jahren (bzw. dem geltenden Mindestalter) und erhebt nicht wissentlich Daten von Kindern.</p>
+
+    <h3>Änderungen</h3>
+    <p>Aktualisierungen erscheinen auf dieser Seite mit neuem Datum.</p>
+
+    <h3>Kontakt</h3>
+    <p>Fragen: <a href="mailto:voronlabs1@gmail.com" dir="ltr">voronlabs1@gmail.com</a>. Ihre E-Mail wird nur zur Beantwortung verwendet und anschließend gelöscht.</p>
+  </section>
+
+  <section id="fr" data-lang="fr" data-label="Langue" lang="fr">
+    <h2 class="policy-title">Politique de confidentialité</h2>
+    <p class="meta">Date d'entrée en vigueur : 25 décembre 2026</p>
+    <p class="note">Cette traduction est fournie à titre indicatif. En cas de divergence, la version anglaise fait foi.</p>
+    <p>Cette politique s'applique au jeu mobile Battery Defender (« le Jeu ») développé par VoronLabs.</p>
+    <div class="summary">
+      <ul>
+        <li>VoronLabs ne collecte, ne stocke sur ses serveurs ni ne vend vos données personnelles ; aucun compte, connexion ou achat intégré.</li>
+        <li>Le Jeu est jouable hors ligne ; avec Internet, Google AdMob affiche des annonces interstitielles et des annonces avec récompense facultatives.</li>
+        <li>Les données publicitaires (identifiant publicitaire, localisation approximative, interactions et diagnostics) sont traitées par Google AdMob selon la politique de Google et votre consentement.</li>
+      </ul>
+    </div>
+
+    <h3>Données collectées</h3>
+    <p>VoronLabs ne collecte aucune donnée personnelle et n'exploite aucun serveur. Lorsqu'une connexion Internet est active, le Jeu utilise Google AdMob pour diffuser des publicités.</p>
+
+    <h3>Publicité et consentement (Google AdMob et UMP)</h3>
+    <p>En ligne, Google AdMob (Google LLC) affiche des annonces interstitielles à la fin d'une partie et des annonces avec récompense choisies par le joueur. Le SDK Google Mobile Ads peut traiter l'identifiant publicitaire Android, la localisation approximative dérivée de l'adresse IP, les interactions publicitaires et les diagnostics pour la diffusion, la mesure et la prévention de la fraude. Dans l'EEE, au Royaume-Uni et en Suisse, votre consentement est recueilli via Google UMP et modifiable à tout moment dans <strong>Paramètres &gt; Confidentialité des pubs</strong> ou dans les réglages Android. Détails : <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a> · <a href="https://policies.google.com/technologies/ads" rel="noopener noreferrer" target="_blank">Google Advertising Policy</a>.</p>
+
+    <h3>Jeu hors ligne et Internet</h3>
+    <p>Le Jeu reste jouable sans Internet. Hors ligne, aucune annonce n'est chargée et aucune donnée ne quitte l'appareil.</p>
+
+    <h3>Données sur l'appareil</h3>
+    <p>Votre progression et vos réglages (mAh, améliorations, thèmes, scores datés, statistiques, succès, missions et série ; langue, audio, vibration, graphismes et rappels) sont stockés localement et supprimés lors de la désinstallation.</p>
+
+    <h3>Sauvegarde Android</h3>
+    <p>Si la sauvegarde Google est activée, Android peut sauvegarder ces données locales selon la politique de Google ; le développeur n'y a pas accès.</p>
+
+    <h3>Autorisations</h3>
+    <p>Vibration, notifications locales et exécution au démarrage (rappels locaux), ainsi qu'accès Internet, état réseau et ID publicitaire (AD_ID) uniquement pour Google AdMob. C'est un jeu : votre vrai téléphone et sa batterie ne risquent rien.</p>
+
+    <h3>Tiers</h3>
+    <p>Développé avec Unity (télémétrie et diagnostics Unity désactivés). Publicités et consentement fournis par Google AdMob et UMP (<a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a>). Google Play applique sa propre politique.</p>
+
+    <h3>Enfants</h3>
+    <p>Le Jeu ne s'adresse pas aux enfants de moins de 13 ans (ou l'âge légal applicable) et ne collecte pas sciemment leurs données.</p>
+
+    <h3>Modifications</h3>
+    <p>Toute mise à jour est publiée sur cette page avec sa nouvelle date.</p>
+
+    <h3>Contact</h3>
+    <p>Questions : <a href="mailto:voronlabs1@gmail.com" dir="ltr">voronlabs1@gmail.com</a>. Votre message sert uniquement à vous répondre puis est supprimé.</p>
+  </section>
+
+  <section id="it" data-lang="it" data-label="Lingua" lang="it">
+    <h2 class="policy-title">Informativa sulla privacy</h2>
+    <p class="meta">Data di entrata in vigore: 25 dicembre 2026</p>
+    <p class="note">Questa traduzione è fornita per comodità. In caso di differenze, prevale la versione inglese.</p>
+    <p>Questa informativa riguarda il gioco mobile Battery Defender (il "Gioco") sviluppato da VoronLabs.</p>
+    <div class="summary">
+      <ul>
+        <li>VoronLabs non raccoglie, non archivia su propri server e non vende dati personali; nessun account, accesso o acquisto in-app.</li>
+        <li>Il Gioco è giocabile offline; con connessione Internet, Google AdMob mostra annunci interstitial e annunci con premio facoltativi.</li>
+        <li>I dati pubblicitari (ID pubblicitario, posizione approssimativa, interazioni e diagnostica) sono trattati da Google AdMob secondo le norme di Google e il tuo consenso.</li>
+      </ul>
+    </div>
+
+    <h3>Dati raccolti</h3>
+    <p>VoronLabs non raccoglie dati personali e non gestisce server propri. Quando sei online, il Gioco utilizza Google AdMob per mostrare annunci.</p>
+
+    <h3>Pubblicità e consenso (Google AdMob e UMP)</h3>
+    <p>Quando connesso, il Gioco usa Google AdMob (Google LLC) per annunci interstitial a fine partita e annunci con premio scelti dal giocatore. Google Mobile Ads SDK può trattare l'ID pubblicitario Android, la posizione approssimativa da IP, le interazioni con gli annunci e i dati diagnostici per erogazione, misurazione e prevenzione frodi. Nello SEE, Regno Unito e Svizzera viene richiesto il consenso tramite Google UMP, modificabile in <strong>Impostazioni &gt; Privacy annunci</strong> o nelle impostazioni Android. Dettagli: <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a> · <a href="https://policies.google.com/technologies/ads" rel="noopener noreferrer" target="_blank">Google Advertising Policy</a>.</p>
+
+    <h3>Gioco offline e Internet</h3>
+    <p>Puoi giocare anche senza connessione. Offline non viene richiesto alcun annuncio e nessun dato lascia il dispositivo.</p>
+
+    <h3>Dati sul dispositivo</h3>
+    <p>Progressi e preferenze (mAh, potenziamenti, temi, punteggi con data, statistiche, obiettivi, missioni e serie; lingua, audio, vibrazione, grafica e promemoria) restano solo sul dispositivo e vengono eliminati disinstallando l'app.</p>
+
+    <h3>Backup Android</h3>
+    <p>Se il backup di Google è attivo, Android può salvare i dati locali sul tuo account Google; lo sviluppatore non vi accede.</p>
+
+    <h3>Autorizzazioni</h3>
+    <p>Vibrazione, notifiche locali e avvio automatico (per i promemoria locali), oltre a Internet, stato della rete e ID pubblicitario (AD_ID) esclusivamente per Google AdMob. È un gioco: il tuo vero telefono e la batteria sono al sicuro.</p>
+
+    <h3>Terze parti</h3>
+    <p>Realizzato con Unity (analisi e diagnostica Unity disattivate). Pubblicità e consenso forniti da Google AdMob e UMP (<a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a>). Google Play applica la propria informativa.</p>
+
+    <h3>Minori</h3>
+    <p>Il Gioco non è rivolto a minori di 13 anni (o all'età del consenso digitale locale) e non raccoglie consapevolmente i loro dati.</p>
+
+    <h3>Modifiche</h3>
+    <p>Eventuali aggiornamenti saranno pubblicati su questa pagina con la data aggiornata.</p>
+
+    <h3>Contatti</h3>
+    <p>Domande: <a href="mailto:voronlabs1@gmail.com" dir="ltr">voronlabs1@gmail.com</a>. Email e messaggio sono usati solo per rispondere e poi eliminati.</p>
+  </section>
+
+  <section id="pl" data-lang="pl" data-label="Język" lang="pl">
+    <h2 class="policy-title">Polityka prywatności</h2>
+    <p class="meta">Data wejścia w życie: 25 grudnia 2026 r.</p>
+    <p class="note">To tłumaczenie ma charakter pomocniczy. W razie rozbieżności obowiązuje wersja angielska.</p>
+    <p>Niniejsza polityka dotyczy gry mobilnej Battery Defender („Gra”) stworzonej przez VoronLabs.</p>
+    <div class="summary">
+      <ul>
+        <li>VoronLabs nie zbiera, nie przechowuje na własnych serwerach ani nie sprzedaje danych osobowych; brak kont, logowania i mikropłatności.</li>
+        <li>Gra działa również offline; przy połączeniu z internetem Google AdMob wyświetla reklamy pełnoekranowe i opcjonalne reklamy z nagrodą.</li>
+        <li>Dane reklamowe (identyfikator reklamowy, przybliżona lokalizacja, interakcje i diagnostyka) przetwarza Google AdMob zgodnie z polityką Google i Twoją zgodą.</li>
+      </ul>
+    </div>
+
+    <h3>Zbierane dane</h3>
+    <p>VoronLabs nie zbiera danych osobowych ani nie prowadzi serwerów. Gdy urządzenie jest online, Gra korzysta z Google AdMob do wyświetlania reklam.</p>
+
+    <h3>Reklamy i zgoda (Google AdMob i UMP)</h3>
+    <p>Przy dostępie do internetu Gra korzysta z Google AdMob (Google LLC) do wyświetlania reklam pełnoekranowych po zakończonej grze oraz dobrowolnych reklam z nagrodą. Pakiet Google Mobile Ads SDK może przetwarzać identyfikator reklamowy Androida, przybliżoną lokalizację z adresu IP, interakcje z reklamami i dane diagnostyczne w celu wyświetlania reklam, pomiaru i zapobiegania nadużyciom. W EOG, Wielkiej Brytanii i Szwajcarii zgoda jest pobierana przez Google UMP i można ją zmienić w <strong>Ustawienia &gt; Prywatność reklam</strong> lub w ustawieniach Androida. Szczegóły: <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a> · <a href="https://policies.google.com/technologies/ads" rel="noopener noreferrer" target="_blank">Google Advertising Policy</a>.</p>
+
+    <h3>Gra offline i internet</h3>
+    <p>W Grę można grać bez internetu. W trybie offline reklamy nie są pobierane i żadne dane nie opuszczają urządzenia.</p>
+
+    <h3>Dane na urządzeniu</h3>
+    <p>Postęp i ustawienia (mAh, ulepszenia, motywy, wyniki z datą, statystyki, osiągnięcia, zadania i seria; język, dźwięk, wibracje, grafika i przypomnienia) zapisywane są wyłącznie lokalnie i usuwane po odinstalowaniu.</p>
+
+    <h3>Kopia zapasowa Androida</h3>
+    <p>Jeśli włączono kopię Google, Android może archiwizować dane lokalne zgodnie z polityką Google; twórca nie ma do nich dostępu.</p>
+
+    <h3>Uprawnienia</h3>
+    <p>Wibracje, lokalne powiadomienia i uruchamianie przy starcie (dla lokalnych przypomnień) oraz internet, stan sieci i AD_ID wyłącznie dla Google AdMob. To tylko gra: Twój prawdziwy telefon i bateria są bezpieczne.</p>
+
+    <h3>Podmioty trzecie</h3>
+    <p>Silnik Unity z wyłączoną analityką i diagnostyką Unity. Reklamy i zgodę obsługują Google AdMob i UMP (<a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a>). Sklep Google Play stosuje własną politykę.</p>
+
+    <h3>Dzieci</h3>
+    <p>Gra nie jest przeznaczona dla dzieci poniżej 13 roku życia (lub minimalnego wieku w danym kraju) i nie zbiera świadomie ich danych.</p>
+
+    <h3>Zmiany</h3>
+    <p>Aktualizacje będą publikowane na tej stronie wraz z nową datą.</p>
+
+    <h3>Kontakt</h3>
+    <p>Pytania: <a href="mailto:voronlabs1@gmail.com" dir="ltr">voronlabs1@gmail.com</a>. Wiadomości służą wyłącznie do udzielenia odpowiedzi, po czym są usuwane.</p>
+  </section>
+
+  <section id="id" data-lang="id" data-label="Bahasa" lang="id">
+    <h2 class="policy-title">Kebijakan Privasi</h2>
+    <p class="meta">Tanggal berlaku: 25 Desember 2026</p>
+    <p class="note">Terjemahan ini disediakan untuk kemudahan. Jika terdapat perbedaan, versi bahasa Inggris yang berlaku.</p>
+    <p>Kebijakan ini berlaku untuk gim seluler Battery Defender ("Gim") yang dikembangkan oleh VoronLabs.</p>
+    <div class="summary">
+      <ul>
+        <li>VoronLabs tidak mengumpulkan, menyimpan di server sendiri, atau menjual data pribadi Anda; tidak ada akun, login, atau pembelian dalam aplikasi.</li>
+        <li>Gim dapat dimainkan offline; saat terhubung ke internet, Google AdMob menampilkan iklan interstisial dan iklan berhadiah opsional.</li>
+        <li>Data iklan (ID Iklan, perkiraan lokasi, interaksi aplikasi, dan diagnostik) diproses oleh Google AdMob sesuai kebijakan Google dan pilihan persetujuan Anda.</li>
+      </ul>
+    </div>
+
+    <h3>Data yang kami kumpulkan</h3>
+    <p>VoronLabs tidak mengumpulkan data pribadi dan tidak mengoperasikan server sendiri. Saat koneksi internet tersedia, Gim menggunakan Google AdMob untuk menampilkan iklan.</p>
+
+    <h3>Iklan dan persetujuan (Google AdMob & UMP)</h3>
+    <p>Saat online, Gim menggunakan Google AdMob (Google LLC) untuk iklan interstisial setelah permainan selesai dan iklan berhadiah opsional. Google Mobile Ads SDK dapat memproses ID Iklan Android, perkiraan lokasi dari IP, interaksi iklan, serta data diagnostik untuk penayangan iklan, pengukuran, dan pencegahan penipuan. Di wilayah yang mewajibkan (seperti EEA, Inggris, dan Swiss), persetujuan diminta melalui Google UMP dan dapat diubah kapan saja lewat <strong>Pengaturan &gt; Privasi iklan</strong> atau pengaturan iklan Android. Detail: <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a> · <a href="https://policies.google.com/technologies/ads" rel="noopener noreferrer" target="_blank">Google Advertising Policy</a>.</p>
+
+    <h3>Main offline dan internet</h3>
+    <p>Gim tetap bisa dimainkan tanpa internet. Saat offline, tidak ada iklan diminta dan tidak ada data keluar dari perangkat.</p>
+
+    <h3>Data di perangkat Anda</h3>
+    <p>Kemajuan dan pengaturan gim (mAh, peningkatan, tema, skor beserta tanggal, statistik, pencapaian, misi dan hari berturut; bahasa, suara, getar, grafis, dan pengingat) hanya disimpan lokal dan terhapus saat aplikasi dihapus.</p>
+
+    <h3>Cadangan Android</h3>
+    <p>Jika cadangan Google aktif, Android dapat mencadangkan data lokal ke akun Google Anda; pengembang tidak memiliki akses.</p>
+
+    <h3>Izin</h3>
+    <p>Getar, notifikasi lokal, dan jalankan saat mulai (untuk pengingat lokal), serta akses internet, status jaringan, dan ID Iklan (AD_ID) khusus untuk Google AdMob. Ini hanya game: ponsel dan baterai aslimu aman.</p>
+
+    <h3>Pihak ketiga</h3>
+    <p>Dibangun dengan Unity (analitik dan diagnostik Unity dimatikan). Iklan dan persetujuan disediakan oleh Google AdMob dan UMP (<a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a>). Google Play mengikuti kebijakannya sendiri.</p>
+
+    <h3>Anak-anak</h3>
+    <p>Gim tidak ditujukan untuk anak di bawah 13 tahun (atau usia persetujuan digital yang berlaku) dan tidak dengan sengaja mengumpulkan data anak-anak.</p>
+
+    <h3>Perubahan</h3>
+    <p>Pembaruan akan ditampilkan di halaman ini dengan tanggal terbaru.</p>
+
+    <h3>Kontak</h3>
+    <p>Pertanyaan: <a href="mailto:voronlabs1@gmail.com" dir="ltr">voronlabs1@gmail.com</a>. Alamat email dan pesan Anda hanya digunakan untuk membalas lalu dihapus.</p>
+  </section>
+
+  <section id="vi" data-lang="vi" data-label="Ngôn ngữ" lang="vi">
+    <h2 class="policy-title">Chính sách quyền riêng tư</h2>
+    <p class="meta">Ngày có hiệu lực: 25 tháng 12 năm 2026</p>
+    <p class="note">Bản dịch này chỉ nhằm mục đích tham khảo. Nếu có khác biệt, bản tiếng Anh sẽ được áp dụng.</p>
+    <p>Chính sách này áp dụng cho trò chơi di động Battery Defender ("Trò chơi") do VoronLabs phát triển.</p>
+    <div class="summary">
+      <ul>
+        <li>VoronLabs không thu thập, lưu trữ trên máy chủ riêng hay bán dữ liệu cá nhân; không có tài khoản, đăng nhập hay mua hàng trong ứng dụng.</li>
+        <li>Trò chơi chơi được ngoại tuyến; khi có mạng, Google AdMob hiển thị quảng cáo xen kẽ và quảng cáo có thưởng tùy chọn.</li>
+        <li>Dữ liệu quảng cáo (ID quảng cáo, vị trí gần đúng, tương tác ứng dụng và chẩn đoán) do Google AdMob xử lý theo chính sách của Google và sự đồng ý của bạn.</li>
+      </ul>
+    </div>
+
+    <h3>Dữ liệu chúng tôi thu thập</h3>
+    <p>VoronLabs không thu thập dữ liệu cá nhân và không vận hành máy chủ riêng. Khi có kết nối mạng, Trò chơi dùng Google AdMob để hiển thị quảng cáo.</p>
+
+    <h3>Quảng cáo và quyền riêng tư (Google AdMob & UMP)</h3>
+    <p>Khi trực tuyến, Trò chơi sử dụng Google AdMob (Google LLC) để hiển thị quảng cáo xen kẽ sau khi kết thúc ván và quảng cáo có thưởng do người chơi chọn. Google Mobile Ads SDK có thể xử lý ID quảng cáo Android, vị trí gần đúng từ IP, tương tác quảng cáo và dữ liệu chẩn đoán để phân phối, đo lường và chống gian lận. Tại các khu vực luật yêu cầu (EEA, Vương quốc Anh, Thụy Sĩ), sự đồng ý được quản lý qua Google UMP và có thể thay đổi bất cứ lúc nào tại <strong>Cài đặt &gt; Quyền riêng tư quảng cáo</strong> hoặc cài đặt Android. Chi tiết: <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a> · <a href="https://policies.google.com/technologies/ads" rel="noopener noreferrer" target="_blank">Google Advertising Policy</a>.</p>
+
+    <h3>Chơi ngoại tuyến và Internet</h3>
+    <p>Bạn có thể chơi không cần mạng. Khi ngoại tuyến, không có quảng cáo nào được tải và không có dữ liệu rời khỏi thiết bị.</p>
+
+    <h3>Dữ liệu trên thiết bị</h3>
+    <p>Tiến trình và cài đặt (mAh, nâng cấp, giao diện, điểm số kèm ngày, thống kê, thành tựu, nhiệm vụ và chuỗi ngày; ngôn ngữ, âm thanh, rung, đồ họa và nhắc nhở) chỉ lưu cục bộ và bị xóa khi gỡ ứng dụng.</p>
+
+    <h3>Sao lưu Android</h3>
+    <p>Nếu bật sao lưu Google, Android có thể sao lưu dữ liệu cục bộ vào tài khoản Google của bạn; nhà phát triển không thể truy cập.</p>
+
+    <h3>Quyền truy cập</h3>
+    <p>Rung, thông báo cục bộ và chạy khi khởi động (cho nhắc nhở cục bộ), cùng truy cập Internet, trạng thái mạng và ID quảng cáo (AD_ID) chỉ dành cho Google AdMob. Đây là trò chơi: điện thoại và pin thật của bạn vẫn an toàn.</p>
+
+    <h3>Bên thứ ba</h3>
+    <p>Phát triển bằng Unity (đã tắt phân tích và chẩn đoán của Unity). Quảng cáo và đồng ý do Google AdMob và UMP cung cấp (<a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a>). Google Play áp dụng chính sách riêng.</p>
+
+    <h3>Trẻ em</h3>
+    <p>Trò chơi không dành cho trẻ dưới 13 tuổi (hoặc độ tuổi đồng ý kỹ thuật số tại quốc gia bạn) và không cố ý thu thập dữ liệu của trẻ em.</p>
+
+    <h3>Thay đổi</h3>
+    <p>Mọi cập nhật sẽ được đăng trên trang này cùng ngày hiệu lực mới.</p>
+
+    <h3>Liên hệ</h3>
+    <p>Thắc mắc: <a href="mailto:voronlabs1@gmail.com" dir="ltr">voronlabs1@gmail.com</a>. Email và nội dung chỉ dùng để phản hồi rồi sẽ được xóa.</p>
+  </section>
+
+  <section id="ru" data-lang="ru" data-label="Язык" lang="ru">
+    <h2 class="policy-title">Политика конфиденциальности</h2>
+    <p class="meta">Дата вступления в силу: 25 декабря 2026 г.</p>
+    <p class="note">Этот перевод предоставлен для удобства. В случае расхождений действует английская версия.</p>
+    <p>Настоящая политика относится к мобильной игре Battery Defender («Игра»), разработанной VoronLabs.</p>
+    <div class="summary">
+      <ul>
+        <li>VoronLabs не собирает, не хранит на собственных серверах и не продаёт личные данные; нет аккаунтов, входа и встроенных покупок.</li>
+        <li>В Игру можно играть офлайн; при наличии интернета Google AdMob показывает межстраничную и добровольную рекламу с вознаграждением.</li>
+        <li>Рекламные данные (рекламный ID, примерное местоположение, взаимодействия и диагностика) обрабатываются Google AdMob по политике Google и вашему согласию.</li>
+      </ul>
+    </div>
+
+    <h3>Собираемые данные</h3>
+    <p>VoronLabs не собирает личные данные и не использует собственные серверы. При подключении к интернету Игра использует Google AdMob для показа рекламы.</p>
+
+    <h3>Реклама и согласие (Google AdMob и UMP)</h3>
+    <p>При наличии интернета Игра использует Google AdMob (Google LLC) для показа межстраничной рекламы после окончания игры и добровольной рекламы за награду. Google Mobile Ads SDK может обрабатывать рекламный идентификатор Android, примерное местоположение по IP, взаимодействия с рекламой и данные диагностики для показа рекламы, измерений и защиты от мошенничества. В ЕЭЗ, Великобритании и Швейцарии согласие запрашивается через Google UMP; изменить выбор можно в <strong>Настройки &gt; Конфиденциальность рекламы</strong> или в настройках Android. Подробнее: <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a> · <a href="https://policies.google.com/technologies/ads" rel="noopener noreferrer" target="_blank">Google Advertising Policy</a>.</p>
+
+    <h3>Офлайн-режим и интернет</h3>
+    <p>В Игру можно играть без интернета. В офлайне реклама не запрашивается и данные не покидают устройство.</p>
+
+    <h3>Данные на устройстве</h3>
+    <p>Прогресс и настройки (mAh, улучшения, темы, результаты с датой, статистика, достижения, задания и серия; язык, звук, вибрация, графика и напоминания) хранятся только на устройстве и удаляются вместе с приложением.</p>
+
+    <h3>Резервное копирование Android</h3>
+    <p>При включённом резервном копировании Google Android может сохранять локальные данные в аккаунт Google; разработчик не имеет к ним доступа.</p>
+
+    <h3>Разрешения</h3>
+    <p>Вибрация, локальные уведомления и автозапуск (для локальных напоминаний), а также интернет, состояние сети и AD_ID исключительно для Google AdMob. Это игра: твой настоящий телефон и батарея в безопасности.</p>
+
+    <h3>Третьи стороны</h3>
+    <p>Создано на Unity (аналитика и диагностика Unity отключены). Реклама и согласие обеспечиваются Google AdMob и UMP (<a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a>). Google Play действует по своей политике.</p>
+
+    <h3>Дети</h3>
+    <p>Игра не предназначена для детей младше 13 лет (или применимого возраста цифрового согласия) и не собирает их данные намеренно.</p>
+
+    <h3>Изменения</h3>
+    <p>Обновления публикуются на этой странице с новой датой.</p>
+
+    <h3>Контакты</h3>
+    <p>Вопросы: <a href="mailto:voronlabs1@gmail.com" dir="ltr">voronlabs1@gmail.com</a>. Адрес и письмо используются только для ответа, после чего удаляются.</p>
+  </section>
+
+  <section id="uk" data-lang="uk" data-label="Мова" lang="uk">
+    <h2 class="policy-title">Політика конфіденційності</h2>
+    <p class="meta">Дата набрання чинності: 25 грудня 2026 р.</p>
+    <p class="note">Цей переклад надано для зручності. У разі розбіжностей чинною є англійська версія.</p>
+    <p>Ця політика стосується мобільної гри Battery Defender («Гра»), розробленої VoronLabs.</p>
+    <div class="summary">
+      <ul>
+        <li>VoronLabs не збирає, не зберігає на власних серверах і не продає особисті дані; немає облікових записів, входу чи покупок у додатку.</li>
+        <li>У Гру можна грати офлайн; за наявності інтернету Google AdMob показує міжсторінкову та добровільну рекламу з винагородою.</li>
+        <li>Рекламні дані (рекламний ID, приблизне розташування, взаємодії та діагностику) обробляє Google AdMob згідно з політикою Google та вашою згодою.</li>
+      </ul>
+    </div>
+
+    <h3>Дані, які ми збираємо</h3>
+    <p>VoronLabs не збирає особисті дані й не має власних серверів. За наявності інтернету Гра використовує Google AdMob для показу реклами.</p>
+
+    <h3>Реклама та згода (Google AdMob і UMP)</h3>
+    <p>Онлайн Гра використовує Google AdMob (Google LLC) для показу міжсторінкової реклами після завершення гри і добровільної реклами за винагороду. Google Mobile Ads SDK може обробляти рекламний ID Android, приблизне розташування за IP, взаємодії з рекламою та діагностику для показу реклами, вимірювань і запобігання шахрайству. У ЄЕЗ, Великій Британії та Швейцарії згода запитується через Google UMP і може бути змінена в <strong>Налаштування &gt; Приватність реклами</strong> або в налаштуваннях Android. Детальніше: <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a> · <a href="https://policies.google.com/technologies/ads" rel="noopener noreferrer" target="_blank">Google Advertising Policy</a>.</p>
+
+    <h3>Гра офлайн та інтернет</h3>
+    <p>У Гру можна грати без інтернету. В офлайні реклама не завантажується й дані не передаються.</p>
+
+    <h3>Дані на пристрої</h3>
+    <p>Прогрес і налаштування (mAh, покращення, теми, результати з датою, статистика, досягнення, завдання й серія; мова, звук, вібрація, графіка й нагадування) зберігаються лише локально й видаляються разом із додатком.</p>
+
+    <h3>Резервне копіювання Android</h3>
+    <p>Якщо ввімкнено резервне копіювання Google, Android може зберігати локальні дані у вашому обліковому записі Google; розробник не має до них доступу.</p>
+
+    <h3>Дозволи</h3>
+    <p>Вібрація, локальні сповіщення та запуск під час завантаження (для локальних нагадувань), а також інтернет, стан мережі та AD_ID виключно для Google AdMob. Це гра: твій справжній телефон і батарея в безпеці.</p>
+
+    <h3>Треті сторони</h3>
+    <p>Створено на Unity (аналітику та діагностику Unity вимкнено). Рекламу й керування згодою забезпечують Google AdMob та UMP (<a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a>). Google Play керується власною політикою.</p>
+
+    <h3>Діти</h3>
+    <p>Гра не призначена для дітей віком до 13 років (або відповідного віку цифрової згоди) і не збирає їхні дані свідомо.</p>
+
+    <h3>Зміни</h3>
+    <p>Оновлення публікуються на цій сторінці з новою датою.</p>
+
+    <h3>Контакти</h3>
+    <p>Запитання: <a href="mailto:voronlabs1@gmail.com" dir="ltr">voronlabs1@gmail.com</a>. Ваш лист використовується лише для відповіді, після чого видаляється.</p>
+  </section>
+
+  <section id="el" data-lang="el" data-label="Γλώσσα" lang="el">
+    <h2 class="policy-title">Πολιτική απορρήτου</h2>
+    <p class="meta">Ημερομηνία έναρξης ισχύος: 25 Δεκεμβρίου 2026</p>
+    <p class="note">Η μετάφραση αυτή παρέχεται για διευκόλυνση. Σε περίπτωση απόκλισης, υπερισχύει η αγγλική έκδοση.</p>
+    <p>Η παρούσα πολιτική ισχύει για το παιχνίδι κινητού Battery Defender («Παιχνίδι») της VoronLabs.</p>
+    <div class="summary">
+      <ul>
+        <li>Η VoronLabs δεν συλλέγει, δεν αποθηκεύει σε δικούς της διακομιστές και δεν πωλεί προσωπικά δεδομένα· δεν υπάρχουν λογαριασμοί, σύνδεση ή αγορές εντός εφαρμογής.</li>
+        <li>Το Παιχνίδι παίζεται και εκτός σύνδεσης· όταν υπάρχει διαδίκτυο, το Google AdMob εμφανίζει παρενθετικές και προαιρετικές διαφημίσεις με ανταμοιβή.</li>
+        <li>Τα διαφημιστικά δεδομένα (αναγνωριστικό διαφήμισης, κατά προσέγγιση τοποθεσία, αλληλεπιδράσεις και διαγνωστικά) επεξεργάζονται από το Google AdMob βάσει της πολιτικής της Google και της συγκατάθεσής σου.</li>
+      </ul>
+    </div>
+
+    <h3>Δεδομένα που συλλέγουμε</h3>
+    <p>Η VoronLabs δεν συλλέγει προσωπικά δεδομένα και δεν διατηρεί δικούς της διακομιστές. Όταν υπάρχει σύνδεση, το Παιχνίδι χρησιμοποιεί το Google AdMob για διαφημίσεις.</p>
+
+    <h3>Διαφημίσεις και συγκατάθεση (Google AdMob & UMP)</h3>
+    <p>Όταν είσαι συνδεδεμένος, το Παιχνίδι χρησιμοποιεί το Google AdMob (Google LLC) για παρενθετικές διαφημίσεις στο τέλος ενός παιχνιδιού και προαιρετικές διαφημίσεις με ανταμοιβή. Το Google Mobile Ads SDK μπορεί να επεξεργάζεται το Android Advertising ID, κατά προσέγγιση τοποθεσία από IP, αλληλεπιδράσεις και διαγνωστικά για προβολή, μέτρηση και πρόληψη απάτης. Στον ΕΟΧ, το Ηνωμένο Βασίλειο και την Ελβετία ζητείται συγκατάθεση μέσω Google UMP, με δυνατότητα αλλαγής στις <strong>Ρυθμισεις &gt; Απορρητο διαφημισεων</strong> ή στις ρυθμίσεις Android. Λεπτομέρειες: <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a> · <a href="https://policies.google.com/technologies/ads" rel="noopener noreferrer" target="_blank">Google Advertising Policy</a>.</p>
+
+    <h3>Παιχνίδι εκτός σύνδεσης</h3>
+    <p>Το Παιχνίδι παίζεται και χωρίς διαδίκτυο. Εκτός σύνδεσης δεν ζητούνται διαφημίσεις και δεν αποστέλλονται δεδομένα.</p>
+
+    <h3>Δεδομένα στη συσκευή</h3>
+    <p>Πρόοδος και ρυθμίσεις (mAh, αναβαθμίσεις, θέματα, σκορ με ημερομηνία, στατιστικά, επιτεύγματα, αποστολές και σερί· γλώσσα, ήχος, δόνηση, γραφικά και υπενθυμίσεις) αποθηκεύονται μόνο τοπικά και διαγράφονται με την απεγκατάσταση.</p>
+
+    <h3>Αντίγραφα ασφαλείας Android</h3>
+    <p>Αν είναι ενεργό το backup της Google, το Android μπορεί να αποθηκεύει τοπικά δεδομένα στον λογαριασμό σου Google· ο προγραμματιστής δεν έχει πρόσβαση.</p>
+
+    <h3>Δικαιώματα</h3>
+    <p>Δόνηση, τοπικές ειδοποιήσεις και εκτέλεση κατά την εκκίνηση (για τοπικές υπενθυμίσεις), καθώς και πρόσβαση στο διαδίκτυο, κατάσταση δικτύου και AD_ID αποκλειστικά για το Google AdMob. Είναι παιχνίδι: το πραγματικό σου κινητό και η μπαταρία είναι ασφαλή.</p>
+
+    <h3>Τρίτοι</h3>
+    <p>Κατασκευάστηκε με Unity (αναλυτικά και διαγνωστικά Unity απενεργοποιημένα). Διαφημίσεις και συγκατάθεση από Google AdMob και UMP (<a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a>). Το Google Play διέπεται από τη δική του πολιτική.</p>
+
+    <h3>Παιδιά</h3>
+    <p>Το Παιχνίδι δεν απευθύνεται σε παιδιά κάτω των 13 ετών (ή της ισχύουσας ηλικίας ψηφιακής συναίνεσης) και δεν συλλέγει εν γνώσει του δεδομένα τους.</p>
+
+    <h3>Αλλαγές</h3>
+    <p>Τυχόν ενημερώσεις δημοσιεύονται σε αυτή τη σελίδα με νέα ημερομηνία.</p>
+
+    <h3>Επικοινωνία</h3>
+    <p>Ερωτήσεις: <a href="mailto:voronlabs1@gmail.com" dir="ltr">voronlabs1@gmail.com</a>. Το μήνυμά σου χρησιμοποιείται μόνο για απάντηση και διαγράφεται στη συνέχεια.</p>
+  </section>
+
+  <section id="ja" data-lang="ja" data-label="言語" lang="ja">
+    <h2 class="policy-title">プライバシーポリシー</h2>
+    <p class="meta">発効日：2026年12月25日</p>
+    <p class="note">この翻訳は参考のために提供されています。英語版と内容が異なる場合は、英語版が優先されます。</p>
+    <p>本ポリシーは、VoronLabsが開発するモバイルゲーム『Battery Defender』（以下「本ゲーム」）に適用されます。</p>
+    <div class="summary">
+      <ul>
+        <li>VoronLabsは個人データを独自サーバーで収集・保存・販売しません。アカウント登録、ログイン、アプリ内課金はありません。</li>
+        <li>本ゲームはオフラインでもプレイ可能です。インターネット接続時にはGoogle AdMobによりインタースティシャル広告および任意のリワード広告が表示されます。</li>
+        <li>広告配信・計測のためのデータ（広告ID、おおよその位置情報、アプリ操作履歴、診断データ等）はGoogleのポリシーおよび同意設定に基づきGoogle AdMobにより処理されます。</li>
+      </ul>
+    </div>
+
+    <h3>収集するデータ</h3>
+    <p>VoronLabsは個人データを収集せず、独自サーバーを運用していません。インターネット接続時に広告表示のためGoogle AdMobを利用します。</p>
+
+    <h3>広告と同意管理（Google AdMob & UMP）</h3>
+    <p>オンライン時、本ゲームはGoogle LLCのGoogle AdMobを使用してプレイ終了時のインタースティシャル広告および任意のリワード広告を表示します。Google Mobile Ads SDKは、広告配信・頻度制御・計測・不正防止のため、Android広告ID、IPアドレスに基づくおおよその位置情報、広告とのインタラクション、診断データを処理する場合があります。EEA・英国・スイスなど法令で必要な地域ではGoogle UMPにより同意を確認します。ゲーム内の<strong>設定 &gt; 広告のプライバシー設定</strong>またはAndroidの広告設定からいつでも変更できます。詳細：<a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a> · <a href="https://policies.google.com/technologies/ads" rel="noopener noreferrer" target="_blank">Google Advertising Policy</a>。</p>
+
+    <h3>オフラインプレイと通信</h3>
+    <p>インターネットなしでもプレイできます。オフライン中は広告リクエストや外部送信は一切行われません。</p>
+
+    <h3>端末内に保存されるデータ</h3>
+    <p>進行状況や設定（mAh、強化、テーマ、日付付きスコア、統計、実績、任務と連続記録、言語、音量、振動、グラフィック、リマインダー設定）は端末内のみに保存され、アンインストールで完全に削除されます。</p>
+
+    <h3>Androidバックアップ</h3>
+    <p>端末のGoogleバックアップが有効な場合、AndroidがローカルデータをGoogleアカウントにバックアップすることがあります。開発者はアクセスできません。</p>
+
+    <h3>権限</h3>
+    <p>振動、ローカル通知および起動時実行（端末内リマインダー用）、ならびにオンライン時のGoogle AdMob広告表示のみに用いるインターネット・ネットワーク状態・広告ID（AD_ID）権限を使用します。 これはゲームです。実際のスマホやバッテリーには影響しません。</p>
+
+    <h3>第三者サービス</h3>
+    <p>Unity製（Unityの分析・診断機能は無効）。広告と同意管理はGoogle AdMobおよびGoogle UMPにより提供されます（<a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a>）。Google PlayはGoogleのポリシーに従います。</p>
+
+    <h3>お子様について</h3>
+    <p>本ゲームは13歳未満（または各国のデジタル同意年齢未満）のお子様を対象としておらず、意図的に個人データを収集しません。</p>
+
+    <h3>変更</h3>
+    <p>改定時は本ページに掲載し、発効日を更新します。</p>
+
+    <h3>お問い合わせ</h3>
+    <p>ご連絡先：<a href="mailto:voronlabs1@gmail.com" dir="ltr">voronlabs1@gmail.com</a>。いただいたメールは返信のみに使用し、対応後に削除します。</p>
+  </section>
+
+  <section id="ko" data-lang="ko" data-label="언어" lang="ko">
+    <h2 class="policy-title">개인정보 처리방침</h2>
+    <p class="meta">시행일: 2026년 12월 25일</p>
+    <p class="note">이 번역은 편의를 위해 제공됩니다. 영어 버전과 내용이 다를 경우 영어 버전이 우선합니다.</p>
+    <p>본 방침은 VoronLabs가 개발한 모바일 게임 Battery Defender("게임")에 적용됩니다.</p>
+    <div class="summary">
+      <ul>
+        <li>VoronLabs는 개인정보를 자체 서버에 수집·저장·판매하지 않으며, 계정·로그인·인앱 결제가 없습니다.</li>
+        <li>게임은 오프라인에서도 플레이할 수 있으며, 인터넷 연결 시 Google AdMob을 통해 전면 광고 및 선택형 보상형 광고가 표시됩니다.</li>
+        <li>광고 제공 및 측정을 위한 데이터(광고 ID, 대략적 위치, 앱 상호작용, 진단 정보)는 Google 정책 및 사용자 동의에 따라 Google AdMob이 처리합니다.</li>
+      </ul>
+    </div>
+
+    <h3>수집하는 데이터</h3>
+    <p>VoronLabs는 개인정보를 수집하지 않으며 자체 서버를 운영하지 않습니다. 인터넷 연결 시 광고 표시를 위해 Google AdMob을 사용합니다.</p>
+
+    <h3>광고 및 동의 설정 (Google AdMob & UMP)</h3>
+    <p>온라인 상태에서 게임은 Google LLC의 Google AdMob을 통해 게임 한 판이 끝난 뒤 전면 광고 및 사용자가 선택하는 보상형 광고를 제공합니다. Google Mobile Ads SDK는 광고 제공, 빈도 제한, 측정 및 부정행위 방지를 위해 Android 광고 ID, IP 기반 대략적 위치, 광고 상호작용 및 진단 데이터를 처리할 수 있습니다. EEA·영국·스위스 등 법적 요구 지역에서는 Google UMP로 동의를 요청하며, 게임 내 <strong>설정 &gt; 광고 개인정보 선택</strong> 또는 Android 광고 설정에서 언제든 변경할 수 있습니다. 자세히: <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a> · <a href="https://policies.google.com/technologies/ads" rel="noopener noreferrer" target="_blank">Google Advertising Policy</a>.</p>
+
+    <h3>오프라인 플레이 및 인터넷</h3>
+    <p>인터넷 없이도 게임을 플레이할 수 있습니다. 오프라인 상태에서는 광고가 요청되지 않으며 외부로 데이터가 전송되지 않습니다.</p>
+
+    <h3>기기에 저장되는 데이터</h3>
+    <p>게임 진행률과 설정(mAh, 업그레이드, 테마, 날짜가 있는 점수, 통계, 업적, 임무와 연속 기록, 언어, 소리, 진동, 그래픽, 알림 설정)은 기기에만 저장되며 앱 삭제 시 함께 삭제됩니다.</p>
+
+    <h3>Android 백업</h3>
+    <p>Google 백업이 켜져 있으면 Android가 기기 데이터를 Google 계정에 백업할 수 있으며 개발자는 이에 접근할 수 없습니다.</p>
+
+    <h3>권한</h3>
+    <p>진동, 로컬 알림 및 시작 시 실행(로컬 리마인더용), 그리고 온라인 시 Google AdMob 광고 표시만을 위한 인터넷, 네트워크 상태 및 광고 ID(AD_ID) 권한을 사용합니다. 이것은 게임입니다. 실제 휴대폰과 배터리는 안전합니다.</p>
+
+    <h3>제3자 서비스</h3>
+    <p>Unity 엔진으로 제작(Unity 분석 및 진단 기능 비활성화). 광고 및 동의 관리는 Google AdMob과 Google UMP가 제공합니다(<a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a>). Google Play는 자체 정책을 따릅니다.</p>
+
+    <h3>아동 보호</h3>
+    <p>본 게임은 만 13세 미만(또는 해당 국가의 디지털 동의 연령 미만) 아동을 대상으로 하지 않으며 의도적으로 개인정보를 수집하지 않습니다.</p>
+
+    <h3>변경 사항</h3>
+    <p>정책이 변경되면 이 페이지에 게시하고 시행일을 업데이트합니다.</p>
+
+    <h3>문의</h3>
+    <p>문의: <a href="mailto:voronlabs1@gmail.com" dir="ltr">voronlabs1@gmail.com</a>. 이메일과 메시지는 답변 용도로만 사용 후 삭제됩니다.</p>
+  </section>
+
+  <section id="zh" data-lang="zh" data-label="语言" lang="zh-Hans">
+    <h2 class="policy-title">隐私政策</h2>
+    <p class="meta">生效日期：2026年12月25日</p>
+    <p class="note">本翻译仅供参考。如与英文版本存在差异，以英文版本为准。</p>
+    <p>本政策适用于由 VoronLabs 开发的移动游戏 Battery Defender（以下简称“本游戏”）。</p>
+    <div class="summary">
+      <ul>
+        <li>VoronLabs 不会在自有服务器上收集、存储或出售您的个人数据；无账号系统、无需登录、无应用内购买。</li>
+        <li>本游戏支持离线游玩；联网时将通过 Google AdMob 展示插页广告及可选的激励视频广告。</li>
+        <li>广告相关数据（广告 ID、大致位置、应用交互及诊断信息）由 Google AdMob 依据 Google 隐私政策及您的同意选项进行处理。</li>
+      </ul>
+    </div>
+
+    <h3>我们收集的数据</h3>
+    <p>VoronLabs 不收集任何个人数据，也不运营自有服务器。仅在联网时通过 Google AdMob 展示广告。</p>
+
+    <h3>广告与隐私同意（Google AdMob 与 UMP）</h3>
+    <p>联网时，本游戏使用 Google LLC 提供的 Google AdMob 展示每局结束后的插页广告及玩家自愿观看的激励广告。Google Mobile Ads SDK 可能会处理 Android 广告 ID、基于 IP 的大致位置、广告互动及崩溃/诊断数据，用于广告投放、频次控制、效果衡量及防欺诈。在欧洲经济区、英国和瑞士等适用地区，本游戏通过 Google UMP 征求您的同意；您可随时在游戏内<strong>设置 &gt; 广告隐私选项</strong>或 Android 广告设置中更改。详情：<a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a> · <a href="https://policies.google.com/technologies/ads" rel="noopener noreferrer" target="_blank">Google Advertising Policy</a>。</p>
+
+    <h3>离线游玩与联网</h3>
+    <p>本游戏无需联网即可游玩。离线状态下不会请求广告，也不会向外部发送任何数据。</p>
+
+    <h3>设备本地数据</h3>
+    <p>游戏进度与设置（mAh、升级、主题、带日期的成绩、统计、成就、任务与连续记录，以及语言、音效、震动、画质和提醒偏好）仅保存在您的设备上，卸载应用或清除数据即可彻底删除。</p>
+
+    <h3>Android 备份</h3>
+    <p>若您开启了 Google 备份，Android 可能会按照 Google 隐私政策将本地数据备份至您的 Google 账号；开发者无法访问。</p>
+
+    <h3>权限说明</h3>
+    <p>本游戏使用震动、本地通知与开机启动权限（用于本地提醒），以及仅在联网时供 Google AdMob 展示广告使用的网络访问、网络状态与广告 ID（AD_ID）权限。 这是一款游戏，不会影响你的真实手机和电池。</p>
+
+    <h3>第三方服务</h3>
+    <p>本游戏基于 Unity 引擎制作（已关闭 Unity 分析与诊断服务）。广告与同意管理由 Google AdMob 与 UMP 提供（<a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a>）。Google Play 遵循其自身隐私政策。</p>
+
+    <h3>儿童隐私</h3>
+    <p>本游戏不面向 13 周岁以下（或所在国家/地区适用数字同意年龄以下）儿童，不会有意收集儿童个人数据。</p>
+
+    <h3>政策变更</h3>
+    <p>本政策更新后将发布于本页面并更新生效日期。</p>
+
+    <h3>联系我们</h3>
+    <p>如有疑问请联系：<a href="mailto:voronlabs1@gmail.com" dir="ltr">voronlabs1@gmail.com</a>。您的邮件仅用于回复咨询，处理完毕后将在合理时间内删除。</p>
+  </section>
+
+  <section id="ar" data-lang="ar" data-label="اللغة" lang="ar" dir="rtl">
+    <h2 class="policy-title">سياسة الخصوصية</h2>
+    <p class="meta">تاريخ السريان: 25 ديسمبر 2026</p>
+    <p class="note">تُقدَّم هذه الترجمة للتسهيل. في حال وجود أي اختلاف، تُعتمد النسخة الإنجليزية.</p>
+    <p>تسري هذه السياسة على لعبة الهاتف المحمول Battery Defender ("اللعبة") التي طورتها VoronLabs.</p>
+    <div class="summary">
+      <ul>
+        <li>لا تجمع VoronLabs بياناتك الشخصية ولا تخزّنها على خوادمها ولا تبيعها؛ لا توجد حسابات أو تسجيل دخول أو مشتريات داخل التطبيق.</li>
+        <li>اللعبة قابلة للعب دون إنترنت؛ وعند توفر الاتصال بالإنترنت يعرض Google AdMob إعلانات بينية وإعلانات بمكافأة اختيارية.</li>
+        <li>تُعالَج بيانات الإعلانات (معرّف الإعلان والموقع التقريبي وتفاعلات التطبيق والتشخيص) بواسطة Google AdMob وفق سياسة خصوصية Google وخيارات موافقتك.</li>
+      </ul>
+    </div>
+
+    <h3>البيانات التي نجمعها</h3>
+    <p>لا تجمع VoronLabs أي بيانات شخصية ولا تشغّل خوادم خاصة بها. عند الاتصال بالإنترنت، تستخدم اللعبة Google AdMob لعرض الإعلانات.</p>
+
+    <h3>الإعلانات وخيارات الموافقة (Google AdMob وUMP)</h3>
+    <p>عند الاتصال بالإنترنت، تستخدم اللعبة Google AdMob (من Google LLC) لعرض إعلانات بينية بعد انتهاء الجولة وإعلانات بمكافأة يختارها اللاعب. قد يعالج Google Mobile Ads SDK معرّف الإعلان في Android والموقع التقريبي المستنتج من عنوان IP والتفاعلات مع الإعلانات وبيانات الأعطال/التشخيص لأغراض عرض الإعلانات والقياس ومنع الاحتيال. حيثما يقتضي القانون (مثل المنطقة الاقتصادية الأوروبية والمملكة المتحدة وسويسرا)، تُطلب موافقتك عبر Google UMP ويمكنك تعديلها في أي وقت من <strong>الإعدادات &gt; خيارات خصوصية الإعلانات</strong> أو من إعدادات إعلانات Android. التفاصيل: <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a> · <a href="https://policies.google.com/technologies/ads" rel="noopener noreferrer" target="_blank">Google Advertising Policy</a>.</p>
+
+    <h3>اللعب دون إنترنت والاتصال</h3>
+    <p>يمكنك اللعب دون اتصال بالإنترنت. في وضع عدم الاتصال لا تُطلب أي إعلانات ولا تُرسَل أي بيانات خارج جهازك.</p>
+
+    <h3>البيانات المحفوظة على جهازك</h3>
+    <p>يُحفظ تقدمك وإعداداتك (mAh والترقيات والسمات والنتائج مع تواريخها والإحصاءات والإنجازات والمهام والأيام المتتالية واللغة والصوت والاهتزاز والرسومات والتذكيرات) محلياً فقط على جهازك وتُحذف عند إزالة التطبيق.</p>
+
+    <h3>النسخ الاحتياطي في Android</h3>
+    <p>إذا كان النسخ الاحتياطي من Google مفعّلاً، فقد ينسخ Android البيانات المحلية إلى حسابك في Google؛ ولا يملك المطور صلاحية الوصول إليها.</p>
+
+    <h3>الأذونات</h3>
+    <p>تستخدم اللعبة أذونات الاهتزاز والإشعارات المحلية والتشغيل عند بدء الجهاز (للتذكيرات المحلية)، بالإضافة إلى الوصول للإنترنت وحالة الشبكة ومعرّف الإعلان (AD_ID) حصراً لإعلانات Google AdMob. هذه لعبة: هاتفك الحقيقي وبطاريته في أمان.</p>
+
+    <h3>الأطراف الثالثة</h3>
+    <p>اللعبة مبنية بمحرك Unity مع تعطيل خدمات التحليلات والتشخيص في Unity. الإعلانات والموافقة عبر Google AdMob وUMP (<a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a>). يخضع متجر Google Play لسياسته الخاصة.</p>
+
+    <h3>الأطفال</h3>
+    <p>اللعبة غير موجهة للأطفال دون 13 عاماً (أو سن الموافقة الرقمية المعمول به في بلدك) ولا تجمع بياناتهم عمداً.</p>
+
+    <h3>التغييرات</h3>
+    <p>عند تحديث هذه السياسة يُنشر النص المحدّث في هذه الصفحة مع تاريخ جديد.</p>
+
+    <h3>التواصل</h3>
+    <p>للاستفسارات: <a href="mailto:voronlabs1@gmail.com" dir="ltr">voronlabs1@gmail.com</a>. يُستخدم بريدك ورسالتك للرد فقط ثم يُحذفان بعد ذلك.</p>
+  </section>
+
+  <section id="fa" data-lang="fa" data-label="زبان" lang="fa" dir="rtl">
+    <h2 class="policy-title">سیاست حفظ حریم خصوصی</h2>
+    <p class="meta">تاریخ اجرا: 25 دسامبر 2026</p>
+    <p class="note">این ترجمه صرفاً برای راحتی ارائه شده است. در صورت هرگونه تفاوت، نسخه انگلیسی ملاک است.</p>
+    <p>این سیاست برای بازی موبایل Battery Defender («بازی») ساخته‌شده توسط VoronLabs اعمال می‌شود.</p>
+    <div class="summary">
+      <ul>
+        <li>VoronLabs داده‌های شخصی شما را در سرورهای خود جمع‌آوری، ذخیره یا نمی‌فروشد؛ هیچ حساب کاربری، ورود یا خرید درون‌برنامه‌ای وجود ندارد.</li>
+        <li>بازی به‌صورت آفلاین قابل انجام است؛ هنگام اتصال به اینترنت، Google AdMob تبلیغات بینابینی و تبلیغات جایزه‌دار اختیاری نمایش می‌دهد.</li>
+        <li>داده‌های تبلیغاتی (شناسه تبلیغاتی، موقعیت تقریبی، تعاملات برنامه و داده‌های تشخیصی) توسط Google AdMob مطابق سیاست گوگل و انتخاب رضایت شما پردازش می‌شود.</li>
+      </ul>
+    </div>
+
+    <h3>داده‌هایی که جمع‌آوری می‌کنیم</h3>
+    <p>VoronLabs هیچ داده شخصی جمع‌آوری نمی‌کند و سرور اختصاصی ندارد. هنگام اتصال به اینترنت از Google AdMob برای نمایش تبلیغات استفاده می‌شود.</p>
+
+    <h3>تبلیغات و مدیریت رضایت (Google AdMob و UMP)</h3>
+    <p>در حالت آنلاین، بازی از Google AdMob (متعلق به Google LLC) برای نمایش تبلیغات بینابینی پس از پایان بازی و تبلیغات جایزه‌دار اختیاری استفاده می‌کند. Google Mobile Ads SDK ممکن است شناسه تبلیغاتی اندروید، موقعیت تقریبی بر پایه IP، تعامل با تبلیغات و داده‌های خطا/تشخیصی را برای نمایش تبلیغ، اندازه‌گیری و جلوگیری از تقلب پردازش کند. در مناطقی که قانون الزام دارد (مانند EEA، بریتانیا و سوئیس) رضایت از طریق Google UMP دریافت می‌شود و هر زمان از بخش <strong>تنظیمات &gt; حریم خصوصی تبلیغات</strong> یا تنظیمات تبلیغات اندروید قابل تغییر است. جزئیات: <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a> · <a href="https://policies.google.com/technologies/ads" rel="noopener noreferrer" target="_blank">Google Advertising Policy</a>.</p>
+
+    <h3>بازی آفلاین و اینترنت</h3>
+    <p>بازی بدون اینترنت نیز قابل انجام است. در حالت آفلاین هیچ تبلیغی درخواست نمی‌شود و هیچ داده‌ای از دستگاه خارج نمی‌شود.</p>
+
+    <h3>داده‌های ذخیره شده روی دستگاه</h3>
+    <p>پیشرفت و تنظیمات بازی (mAh، ارتقاها، پوسته‌ها، امتیازها با تاریخ، آمار، دستاوردها، مأموریت‌ها و روزهای پیاپی، زبان، صدا، لرزش، گرافیک و یادآورها) فقط روی دستگاه شما ذخیره می‌شود و با حذف برنامه پاک خواهد شد.</p>
+
+    <h3>پشتیبان‌گیری اندروید</h3>
+    <p>در صورت فعال بودن پشتیبان‌گیری گوگل، اندروید ممکن است داده‌های محلی را در حساب گوگل شما ذخیره کند؛ توسعه‌دهنده به آن دسترسی ندارد.</p>
+
+    <h3>مجوزها</h3>
+    <p>لرزش، اعلان‌های محلی و اجرا در هنگام راه‌اندازی (برای یادآورهای محلی) و همچنین دسترسی اینترنت، وضعیت شبکه و شناسه تبلیغاتی (AD_ID) صرفاً برای Google AdMob. این یک بازی است: گوشی و باتری واقعی‌ات در امان است.</p>
+
+    <h3>اشخاص ثالث</h3>
+    <p>ساخته‌شده با موتور Unity (تحلیل و عیب‌یابی Unity غیرفعال است). تبلیغات و رضایت توسط Google AdMob و UMP ارائه می‌شود (<a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a>). گوگل پلی تابع سیاست خود است.</p>
+
+    <h3>کودکان</h3>
+    <p>این بازی برای کودکان زیر ۱۳ سال (یا سن قانونی رضایت دیجیتال کشور شما) طراحی نشده است و آگاهانه داده‌های آنان را جمع‌آوری نمی‌کند.</p>
+
+    <h3>تغییرات</h3>
+    <p>در صورت به‌روزرسانی، نسخه جدید با تاریخ تازه در این صفحه منتشر می‌شود.</p>
+
+    <h3>تماس</h3>
+    <p>سؤالات: <a href="mailto:voronlabs1@gmail.com" dir="ltr">voronlabs1@gmail.com</a>. ایمیل و پیام شما فقط برای پاسخگویی استفاده و سپس حذف می‌شود.</p>
+  </section>
+
+  <section id="he" data-lang="he" data-label="שפה" lang="he" dir="rtl">
+    <h2 class="policy-title">מדיניות פרטיות</h2>
+    <p class="meta">תאריך תחילה: 25 בדצמבר 2026</p>
+    <p class="note">תרגום זה מסופק לנוחיותך. בכל מקרה של סתירה, הגרסה באנגלית היא הקובעת.</p>
+    <p>מדיניות זו חלה על משחק המובייל Battery Defender ("המשחק") שפותח על ידי VoronLabs.</p>
+    <div class="summary">
+      <ul>
+        <li>VoronLabs אינה אוספת, שומרת בשרתים משלה או מוכרת מידע אישי; אין חשבונות, התחברות או רכישות בתוך האפליקציה.</li>
+        <li>ניתן לשחק גם ללא אינטרנט; כאשר קיים חיבור לאינטרנט, Google AdMob מציג מודעות מעבר ומודעות מתוגמלות לבחירת השחקן.</li>
+        <li>נתוני פרסום (מזהה פרסום, מיקום משוער, אינטראקציות ואבחון) מעובדים על ידי Google AdMob בהתאם למדיניות Google ולהעדפות ההסכמה שלך.</li>
+      </ul>
+    </div>
+
+    <h3>המידע שאנו אוספים</h3>
+    <p>VoronLabs אינה אוספת מידע אישי ואינה מפעילה שרתים משלה. בעת חיבור לאינטרנט המשחק משתמש ב-Google AdMob להצגת מודעות.</p>
+
+    <h3>פרסום והעדפות הסכמה (Google AdMob ו-UMP)</h3>
+    <p>במצב מקוון המשחק משתמש ב-Google AdMob (מבית Google LLC) להצגת מודעות מעבר בסיום משחק ומודעות מתוגמלות לבחירתך. Google Mobile Ads SDK עשוי לעבד את מזהה הפרסום של Android, מיקום משוער מכתובת IP, אינטראקציות עם מודעות ונתוני אבחון לצורך הצגה, מדידה ומניעת הונאה. באזורים שבהם הדבר נדרש בחוק (כגון EEA, בריטניה ושווייץ) מתבקשת הסכמתך באמצעות Google UMP, וניתן לשנותה בכל עת דרך <strong>הגדרות &gt; פרטיות בפרסומות</strong> או בהגדרות הפרסום של Android. פרטים: <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a> · <a href="https://policies.google.com/technologies/ads" rel="noopener noreferrer" target="_blank">Google Advertising Policy</a>.</p>
+
+    <h3>משחק לא מקוון ואינטרנט</h3>
+    <p>ניתן לשחק ללא אינטרנט. במצב לא מקוון לא נטענות מודעות ולא נשלחים נתונים מהמכשיר.</p>
+
+    <h3>נתונים השמורים במכשיר</h3>
+    <p>ההתקדמות וההגדרות (mAh, שדרוגים, ערכות נושא, תוצאות עם תאריך, סטטיסטיקות, הישגים, משימות ורצף; שפה, שמע, רטט, גרפיקה ותזכורות) נשמרים מקומית בלבד ונמחקים בעת הסרת האפליקציה.</p>
+
+    <h3>גיבוי Android</h3>
+    <p>אם גיבוי Google פעיל, Android עשוי לגבות נתונים מקומיים לחשבון Google שלך; למפתח אין גישה אליהם.</p>
+
+    <h3>הרשאות</h3>
+    <p>רטט, התראות מקומיות והפעלה בעת אתחול (לתזכורות מקומיות), וכן גישה לאינטרנט, מצב רשת ומזהה פרסום (AD_ID) אך ורק עבור Google AdMob. זה משחק: הטלפון והסוללה האמיתיים שלך בטוחים.</p>
+
+    <h3>צדדים שלישיים</h3>
+    <p>נבנה במנוע Unity (שירותי האנליטיקה והאבחון של Unity כבויים). הפרסום וההסכמה מסופקים על ידי Google AdMob ו-UMP (<a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a>). Google Play כפוף למדיניותו.</p>
+
+    <h3>ילדים</h3>
+    <p>המשחק אינו מיועד לילדים מתחת לגיל 13 (או גיל ההסכמה הדיגיטלית במדינתך) ואינו אוסף ביודעין מידע אישי מילדים.</p>
+
+    <h3>שינויים</h3>
+    <p>עדכונים יפורסמו בדף זה עם תאריך מעודכן.</p>
+
+    <h3>יצירת קשר</h3>
+    <p>שאלות: <a href="mailto:voronlabs1@gmail.com" dir="ltr">voronlabs1@gmail.com</a>. הודעתך משמשת למתן מענה בלבד ונמחקת לאחר הטיפול.</p>
+  </section>
+
+  <section id="hi" data-lang="hi" data-label="भाषा" lang="hi">
+    <h2 class="policy-title">गोपनीयता नीति</h2>
+    <p class="meta">प्रभावी तिथि: 25 दिसंबर 2026</p>
+    <p class="note">यह अनुवाद आपकी सुविधा के लिए दिया गया है। किसी भी अंतर की स्थिति में अंग्रेज़ी संस्करण मान्य होगा।</p>
+    <p>यह नीति VoronLabs द्वारा विकसित मोबाइल गेम Battery Defender ("गेम") पर लागू होती है।</p>
+    <div class="summary">
+      <ul>
+        <li>VoronLabs आपका कोई भी व्यक्तिगत डेटा अपने सर्वर पर एकत्र, संग्रहीत या विक्रय नहीं करता; कोई खाता, लॉग-इन या इन-ऐप खरीदारी नहीं है।</li>
+        <li>गेम ऑफ़लाइन भी खेला जा सकता है; इंटरनेट उपलब्ध होने पर Google AdMob इंटरस्टिशियल और वैकल्पिक पुरस्कृत विज्ञापन दिखाता है।</li>
+        <li>विज्ञापन डेटा (विज्ञापन आईडी, अनुमानित स्थान, ऐप इंटरैक्शन और डायग्नोस्टिक्स) Google की नीति और आपकी सहमति के अनुसार Google AdMob द्वारा संसाधित किया जाता है।</li>
+      </ul>
+    </div>
+
+    <h3>हम जो डेटा एकत्र करते हैं</h3>
+    <p>VoronLabs कोई व्यक्तिगत डेटा एकत्र नहीं करता और न ही कोई सर्वर चलाता है। इंटरनेट होने पर विज्ञापन दिखाने के लिए Google AdMob का उपयोग होता है।</p>
+
+    <h3>विज्ञापन और सहमति विकल्प (Google AdMob और UMP)</h3>
+    <p>ऑनलाइन होने पर गेम खेल ख़त्म होने के बाद इंटरस्टिशियल विज्ञापन और खिलाड़ी द्वारा चुने गए वैकल्पिक पुरस्कृत विज्ञापन दिखाने के लिए Google AdMob (Google LLC) का उपयोग करता है। Google Mobile Ads SDK विज्ञापन प्रदर्शन, मापन और धोखाधड़ी रोकथाम के लिए Android विज्ञापन आईडी, IP से अनुमानित स्थान, विज्ञापन इंटरैक्शन और क्रैश/डायग्नोस्टिक डेटा संसाधित कर सकता है। जहाँ कानून द्वारा आवश्यक हो (जैसे EEA, यूके और स्विट्ज़रलैंड), Google UMP के माध्यम से सहमति ली जाती है जिसे आप कभी भी <strong>सेटिंग्स &gt; विज्ञापन गोपनीयता</strong> या Android सेटिंग्स से बदल सकते हैं। विवरण: <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a> · <a href="https://policies.google.com/technologies/ads" rel="noopener noreferrer" target="_blank">Google Advertising Policy</a>।</p>
+
+    <h3>ऑफ़लाइन खेल और इंटरनेट</h3>
+    <p>गेम बिना इंटरनेट के भी खेला जा सकता है। ऑफ़लाइन रहने पर कोई विज्ञापन लोड नहीं होता और कोई डेटा बाहर नहीं जाता।</p>
+
+    <h3>डिवाइस पर संग्रहीत डेटा</h3>
+    <p>गेम की प्रगति और सेटिंग्स (mAh, अपग्रेड, थीम, तारीख सहित स्कोर, आँकड़े, उपलब्धियाँ, मिशन और लगातार दिन; भाषा, ध्वनि, कंपन, ग्राफ़िक्स और रिमाइंडर) केवल आपके डिवाइस पर सहेजी जाती हैं और ऐप हटाने पर मिट जाती हैं।</p>
+
+    <h3>Android बैकअप</h3>
+    <p>यदि Google बैकअप चालू है, तो Android स्थानीय डेटा को आपके Google खाते में बैकअप कर सकता है; डेवलपर की उस तक कोई पहुँच नहीं होती।</p>
+
+    <h3>अनुमतियाँ</h3>
+    <p>कंपन, स्थानीय सूचनाएँ और स्टार्टअप पर चलना (स्थानीय रिमाइंडर के लिए), तथा केवल Google AdMob के लिए इंटरनेट, नेटवर्क स्थिति और विज्ञापन आईडी (AD_ID)। यह एक गेम है: आपका असली फ़ोन और बैटरी सुरक्षित हैं।</p>
+
+    <h3>तृतीय पक्ष</h3>
+    <p>Unity इंजन से निर्मित (Unity एनालिटिक्स और डायग्नोस्टिक्स बंद हैं)। विज्ञापन और सहमति प्रबंधन Google AdMob व UMP द्वारा प्रदान किया जाता है (<a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a>)। Google Play की अपनी नीति है।</p>
+
+    <h3>बच्चे</h3>
+    <p>यह गेम 13 वर्ष से कम (या आपके देश में लागू डिजिटल सहमति आयु से कम) के बच्चों के लिए नहीं है और जानबूझकर बच्चों का व्यक्तिगत डेटा एकत्र नहीं करता।</p>
+
+    <h3>परिवर्तन</h3>
+    <p>नीति में बदलाव होने पर अद्यतन संस्करण इस पृष्ठ पर नई तिथि के साथ प्रकाशित होगा।</p>
+
+    <h3>संपर्क</h3>
+    <p>प्रश्न: <a href="mailto:voronlabs1@gmail.com" dir="ltr">voronlabs1@gmail.com</a>। आपका ईमेल और संदेश केवल उत्तर देने के लिए उपयोग होता है और बाद में हटा दिया जाता है।</p>
+  </section>
+
+  <section id="th" data-lang="th" data-label="ภาษา" lang="th">
+    <h2 class="policy-title">นโยบายความเป็นส่วนตัว</h2>
+    <p class="meta">วันที่มีผลบังคับใช้: 25 ธันวาคม 2026</p>
+    <p class="note">คำแปลนี้จัดทำขึ้นเพื่อความสะดวก หากมีความแตกต่างให้ยึดตามฉบับภาษาอังกฤษเป็นหลัก</p>
+    <p>นโยบายนี้ใช้กับเกมมือถือ Battery Defender ("เกม") ที่พัฒนาโดย VoronLabs</p>
+    <div class="summary">
+      <ul>
+        <li>VoronLabs ไม่เก็บ บันทึกบนเซิร์ฟเวอร์ของตนเอง หรือขายข้อมูลส่วนบุคคลของคุณ ไม่มีบัญชี การเข้าสู่ระบบ หรือการซื้อภายในแอป</li>
+        <li>เกมเล่นแบบออฟไลน์ได้ เมื่อเชื่อมต่ออินเทอร์เน็ต Google AdMob จะแสดงโฆษณาคั่นหน้าและโฆษณารับรางวัลแบบเลือกดูได้</li>
+        <li>ข้อมูลโฆษณา (รหัสโฆษณา ตำแหน่งโดยประมาณ การโต้ตอบกับแอป และการวินิจฉัย) ประมวลผลโดย Google AdMob ตามนโยบายของ Google และความยินยอมของคุณ</li>
+      </ul>
+    </div>
+
+    <h3>ข้อมูลที่เราเก็บรวบรวม</h3>
+    <p>VoronLabs ไม่เก็บรวบรวมข้อมูลส่วนบุคคลและไม่มีเซิร์ฟเวอร์ของตนเอง เมื่อเชื่อมต่ออินเทอร์เน็ต เกมจะใช้ Google AdMob เพื่อแสดงโฆษณา</p>
+
+    <h3>โฆษณาและการจัดการความยินยอม (Google AdMob และ UMP)</h3>
+    <p>เมื่อออนไลน์ เกมใช้ Google AdMob (โดย Google LLC) แสดงโฆษณาคั่นหน้าหลังจบเกมและโฆษณารับรางวัลที่ผู้เล่นเลือกดู Google Mobile Ads SDK อาจประมวลผลรหัสโฆษณาของ Android ตำแหน่งโดยประมาณจาก IP การโต้ตอบกับโฆษณา และข้อมูลการวินิจฉัยเพื่อแสดงโฆษณา วัดผล และป้องกันการฉ้อโกง ในภูมิภาคที่กฎหมายกำหนด (เช่น EEA สหราชอาณาจักร และสวิตเซอร์แลนด์) เกมจะขอความยินยอมผ่าน Google UMP และคุณปรับเปลี่ยนได้ทุกเมื่อที่ <strong>ตั้งค่า &gt; ความเป็นส่วนตัวของโฆษณา</strong> หรือในการตั้งค่าโฆษณาของ Android รายละเอียด: <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a> · <a href="https://policies.google.com/technologies/ads" rel="noopener noreferrer" target="_blank">Google Advertising Policy</a></p>
+
+    <h3>การเล่นแบบออฟไลน์และอินเทอร์เน็ต</h3>
+    <p>คุณสามารถเล่นเกมได้โดยไม่ต้องใช้อินเทอร์เน็ต ขณะออฟไลน์จะไม่มีการโหลดโฆษณาและไม่มีข้อมูลส่งออกจากอุปกรณ์</p>
+
+    <h3>ข้อมูลที่จัดเก็บบนอุปกรณ์</h3>
+    <p>ความคืบหน้าและการตั้งค่า (mAh การอัปเกรด ธีม คะแนนพร้อมวันที่ สถิติ ความสำเร็จ ภารกิจและวันต่อเนื่อง รวมถึงภาษา เสียง การสั่น กราฟิก และการเตือน) จัดเก็บไว้เฉพาะในอุปกรณ์ของคุณและจะถูกลบเมื่อถอนการติดตั้ง</p>
+
+    <h3>การสำรองข้อมูล Android</h3>
+    <p>หากเปิดการสำรองข้อมูลของ Google ไว้ Android อาจสำรองข้อมูลในเครื่องไปยังบัญชี Google ของคุณ นักพัฒนาไม่สามารถเข้าถึงได้</p>
+
+    <h3>สิทธิ์การใช้งาน</h3>
+    <p>การสั่น การแจ้งเตือนในเครื่อง และการเริ่มทำงานเมื่อเปิดเครื่อง (สำหรับการเตือนในเครื่อง) รวมถึงอินเทอร์เน็ต สถานะเครือข่าย และรหัสโฆษณา (AD_ID) เฉพาะสำหรับ Google AdMob นี่คือเกม โทรศัพท์และแบตเตอรี่จริงของคุณปลอดภัย</p>
+
+    <h3>บุคคลที่สาม</h3>
+    <p>สร้างด้วย Unity (ปิดบริการวิเคราะห์และวินิจฉัยของ Unity แล้ว) โฆษณาและความยินยอมให้บริการโดย Google AdMob และ UMP (<a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a>) Google Play ใช้นโยบายของตนเอง</p>
+
+    <h3>เด็ก</h3>
+    <p>เกมไม่ได้มุ่งเป้าไปยังเด็กอายุต่ำกว่า 13 ปี (หรืออายุความยินยอมดิจิทัลในประเทศของคุณ) และไม่เจตนาเก็บข้อมูลส่วนบุคคลของเด็ก</p>
+
+    <h3>การเปลี่ยนแปลง</h3>
+    <p>หากมีการเปลี่ยนแปลง จะเผยแพร่ฉบับปรับปรุงพร้อมวันที่ใหม่ในหน้านี้</p>
+
+    <h3>ติดต่อ</h3>
+    <p>สอบถามข้อมูล: <a href="mailto:voronlabs1@gmail.com" dir="ltr">voronlabs1@gmail.com</a> อีเมลและข้อความของคุณจะใช้เพื่อตอบกลับเท่านั้นและจะถูกลบภายหลัง</p>
+  </section>
+</main>
+<script>
+  // Açılış dili: varsa ?lang= / #kod, yoksa cihaz/tarayıcı dil listesinden desteklenen ilk dil, o da yoksa İngilizce.
+  // Algılanan cihaz dili açılır listede en üstte yer alır; diğer tüm diller alfabetik olarak sıralanır.
+  (function () {
+    var root = document.documentElement;
+    var sections = document.querySelectorAll("section[data-lang]");
+    var select = document.getElementById("lang-select");
+    var title = document.getElementById("page-title");
+    var label = document.getElementById("lang-label");
+    var codes = [];
+    for (var i = 0; i < sections.length; i++) codes.push(sections[i].getAttribute("data-lang"));
+
+    function normalize(raw) {
+      if (!raw) return "";
+      var code = String(raw).trim().toLowerCase().replace("_", "-").split("-")[0];
+      if (code === "iw") return "he";
+      if (code === "in") return "id";
+      return code;
+    }
+
+    function supported(code) { return codes.indexOf(code) >= 0; }
+
+    function fromQuery() {
+      try {
+        var params = new URLSearchParams(location.search);
+        var code = normalize(params.get("lang"));
+        return supported(code) ? code : null;
+      } catch (e) { return null; }
+    }
+
+    function fromHash() {
+      var code = normalize(location.hash.replace(/^#/, ""));
+      return supported(code) ? code : null;
+    }
+
+    function fromBrowser() {
+      var list = (navigator.languages && navigator.languages.length)
+        ? navigator.languages
+        : [navigator.language || navigator.userLanguage || "en"];
+      for (var i = 0; i < list.length; i++) {
+        var code = normalize(list[i]);
+        if (supported(code)) return code;
+      }
+      return "en";
+    }
+
+    // Algılanan cihaz dilini en üste al, diğer dilleri alfabetik sırala
+    function orderOptions(primaryLang) {
+      var opts = Array.prototype.slice.call(select.options);
+      var primary = null;
+      var others = [];
+      for (var i = 0; i < opts.length; i++) {
+        if (opts[i].value === primaryLang) primary = opts[i];
+        else others.push(opts[i]);
+      }
+      others.sort(function (a, b) {
+        return a.textContent.localeCompare(b.textContent, primaryLang || undefined, { sensitivity: "base" });
+      });
+      while (select.firstChild) select.removeChild(select.firstChild);
+      if (primary) select.appendChild(primary);
+      for (var j = 0; j < others.length; j++) select.appendChild(others[j]);
+    }
+
+    function show(lang, updateUrl) {
+      for (var i = 0; i < sections.length; i++) {
+        var s = sections[i];
+        var on = s.getAttribute("data-lang") === lang;
+        s.classList.toggle("current", on);
+        if (!on) continue;
+        var heading = s.querySelector(".policy-title").textContent;
+        root.lang = s.getAttribute("lang");
+        root.dir = s.getAttribute("dir") || "ltr";
+        title.textContent = heading;
+        document.title = "Battery Defender — " + heading;
+        label.textContent = s.getAttribute("data-label");
+      }
+      select.value = lang;
+      if (updateUrl && history.replaceState) history.replaceState(null, "", "#" + lang);
+    }
+
+    var detected = fromBrowser();
+    var initial = fromQuery() || fromHash() || detected;
+    orderOptions(detected);
+    root.classList.add("js");
+    show(initial, false);
+
+    window.addEventListener("hashchange", function () {
+      var hash = fromHash();
+      if (hash) show(hash, false);
+    });
+    select.addEventListener("change", function () {
+      show(select.value, true);
+      window.scrollTo(0, 0);
+    });
+  })();
+</script>
+</body>
+</html>
