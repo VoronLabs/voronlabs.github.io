@@ -2,8 +2,6 @@
 export default {
   "VoronLabs — Turing Gate & Independent Mobile Game Studio":
     "VoronLabs — Turing Gate & Ανεξάρτητο Στούντιο Mobile Παιχνιδιών",
-  "Official website of VoronLabs. Turing Gate, Battery Defender, Glitch Master, Copy & Chaos, and Doner Blade: indie Android games in 21 languages, playable offline.":
-    "Επίσημη ιστοσελίδα της VoronLabs. Turing Gate, Battery Defender, Glitch Master, Copy & Chaos και Doner Blade: indie παιχνίδια Android σε 21 γλώσσες, διαθέσιμα και εκτός σύνδεσης.",
   "Skip to main content":
     "Μετάβαση στο κύριο περιεχόμενο",
   "Features":
@@ -178,22 +176,6 @@ export default {
     "32 πίστες & Μαραθώνιος",
   "Shake & Flash Off Switch":
     "Διακόπτης δόνησης & φλας",
-  "Classroom Aim & Stealth Game":
-    "Παιχνίδι στόχευσης & μυστικότητας στην τάξη",
-  "Aim while the teacher writes on the board, flick the note to your classmate's desk, and don't get caught. 20 exams, 4 boss exams, 6 exam twists, and an Endless Chaos mode. 21 languages: a cartoon comedy that is fully offline, has no ads, and collects no data.":
-    "Σημάδεψε όσο ο καθηγητής γράφει στον πίνακα, ρίξε το σκονάκι στο θρανίο του συμμαθητή σου και μην πιαστείς. 20 διαγωνίσματα, 4 boss διαγωνίσματα, 6 ανατροπές διαγωνισμάτων και λειτουργία Άπειρου Χάους. 21 γλώσσες: μια καρτούν κωμωδία εντελώς εκτός σύνδεσης, χωρίς διαφημίσεις και χωρίς συλλογή δεδομένων.",
-  "20 Exams & 4 Bosses":
-    "20 διαγωνίσματα & 4 boss",
-  "No Internet Permission":
-    "Χωρίς άδεια διαδικτύου",
-  "No Ads":
-    "Χωρίς διαφημίσεις",
-  "One-Finger Doner Slicing Arcade Game":
-    "Arcade παιχνίδι κοπής ντονέρ με ένα δάχτυλο",
-  "Slice the spinning doner while it is golden, dodge the flying bones, and serve every order before time's up. Build your combo and upgrade your knife and grill. 21 languages, fully offline, no ads, and no data collection.":
-    "Κόψε το ντονέρ που γυρίζει όσο είναι χρυσαφί, απόφυγε τα κόκαλα που πετούν και σέρβιρε κάθε παραγγελία πριν τελειώσει ο χρόνος. Χτίσε το κόμπο σου και αναβάθμισε το μαχαίρι και την ψησταριά σου. 21 γλώσσες, εντελώς εκτός σύνδεσης, χωρίς διαφημίσεις και χωρίς συλλογή δεδομένων.",
-  "Combos & 3 Stars":
-    "Κόμπο & 3 αστέρια",
   "Next VoronLabs Title":
     "Επόμενος τίτλος VoronLabs",
   "In R&D":
@@ -210,8 +192,6 @@ export default {
     "Για κινητά",
   "Can I play VoronLabs games offline?":
     "Μπορώ να παίξω τα παιχνίδια της VoronLabs εκτός σύνδεσης;",
-  "Yes. All VoronLabs games can be played without an internet connection. While offline, no ads are requested and no data leaves your device. Copy & Chaos and Doner Blade have no ads at all and do not ask for internet permission.":
-    "Ναι. Όλα τα παιχνίδια της VoronLabs παίζονται χωρίς σύνδεση στο διαδίκτυο. Όταν είσαι εκτός σύνδεσης, δεν ζητούνται διαφημίσεις και κανένα δεδομένο δεν φεύγει από τη συσκευή σου. Τα Copy & Chaos και Doner Blade δεν έχουν καθόλου διαφημίσεις και δεν ζητούν άδεια διαδικτύου.",
   "Where is my game progress stored?":
     "Πού αποθηκεύεται η πρόοδός μου στα παιχνίδια;",
   "Your progress, settings, and unlocks are stored on your device and, if Android backup is on, in your own Google account's backup. VoronLabs operates no user accounts or servers.":
@@ -224,4 +204,8 @@ export default {
     "Ποιες γλώσσες και επιλογές προσβασιμότητας υποστηρίζονται;",
   "All our games support 21 languages, including full RTL layout for Arabic, Persian, and Hebrew. Depending on the game, you will also find colorblind mode, reduced flash and shake, graphics quality, and 30/60/120 target FPS options.":
     "Όλα τα παιχνίδια μας υποστηρίζουν 21 γλώσσες, συμπεριλαμβανομένης πλήρους διάταξης RTL για αραβικά, περσικά και εβραϊκά. Ανάλογα με το παιχνίδι, θα βρεις επίσης λειτουργία αχρωματοψίας, μείωση φλας και δόνησης, ποιότητα γραφικών και επιλογές στόχου 30/60/120 FPS.",
+  "Official website of VoronLabs. Turing Gate, Battery Defender, and Glitch Master: indie Android games in 21 languages, playable offline.":
+    "Επίσημη ιστοσελίδα της VoronLabs. Turing Gate, Battery Defender και Glitch Master: indie παιχνίδια Android σε 21 γλώσσες, διαθέσιμα και εκτός σύνδεσης.",
+  "Yes. All VoronLabs games can be played without an internet connection. While offline, no ads are requested and no data leaves your device.":
+    "Ναι. Όλα τα παιχνίδια της VoronLabs παίζονται χωρίς σύνδεση στο διαδίκτυο. Όταν είσαι εκτός σύνδεσης, δεν ζητούνται διαφημίσεις και κανένα δεδομένο δεν φεύγει από τη συσκευή σου.",
 };

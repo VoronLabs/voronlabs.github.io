@@ -2,8 +2,6 @@
 export default {
   "VoronLabs — Turing Gate & Independent Mobile Game Studio":
     "VoronLabs — Turing Gate & Studio Game Mobile Independen",
-  "Official website of VoronLabs. Turing Gate, Battery Defender, Glitch Master, Copy & Chaos, and Doner Blade: indie Android games in 21 languages, playable offline.":
-    "Situs resmi VoronLabs. Turing Gate, Battery Defender, Glitch Master, Copy & Chaos, dan Doner Blade: game Android indie dalam 21 bahasa, bisa dimainkan offline.",
   "Skip to main content":
     "Langsung ke konten utama",
   "Features":
@@ -178,22 +176,6 @@ export default {
     "32 Level & Maraton",
   "Shake & Flash Off Switch":
     "Matikan Getar & Kilat",
-  "Classroom Aim & Stealth Game":
-    "Game Bidik & Mengendap di Kelas",
-  "Aim while the teacher writes on the board, flick the note to your classmate's desk, and don't get caught. 20 exams, 4 boss exams, 6 exam twists, and an Endless Chaos mode. 21 languages: a cartoon comedy that is fully offline, has no ads, and collects no data.":
-    "Bidik saat guru menulis di papan tulis, lempar contekan ke meja temanmu, dan jangan sampai ketahuan. 20 ujian, 4 ujian bos, 6 kejutan ujian, dan mode Kacau Tanpa Batas. 21 bahasa: komedi kartun yang sepenuhnya offline, tanpa iklan, dan tanpa mengumpulkan data.",
-  "20 Exams & 4 Bosses":
-    "20 Ujian & 4 Bos",
-  "No Internet Permission":
-    "Tanpa Izin Internet",
-  "No Ads":
-    "Tanpa Iklan",
-  "One-Finger Doner Slicing Arcade Game":
-    "Game Arcade Iris Doner Satu Jari",
-  "Slice the spinning doner while it is golden, dodge the flying bones, and serve every order before time's up. Build your combo and upgrade your knife and grill. 21 languages, fully offline, no ads, and no data collection.":
-    "Potong doner yang berputar saat keemasan, hindari tulang beterbangan, dan sajikan semua pesanan sebelum waktu habis. Bangun kombo lalu upgrade pisau dan pangganganmu. 21 bahasa, sepenuhnya offline, tanpa iklan, dan tanpa pengumpulan data.",
-  "Combos & 3 Stars":
-    "Kombo & 3 Bintang",
   "Next VoronLabs Title":
     "Game Berikutnya VoronLabs",
   "In R&D":
@@ -210,8 +192,6 @@ export default {
     "Khusus Mobile",
   "Can I play VoronLabs games offline?":
     "Bisakah aku main game VoronLabs secara offline?",
-  "Yes. All VoronLabs games can be played without an internet connection. While offline, no ads are requested and no data leaves your device. Copy & Chaos and Doner Blade have no ads at all and do not ask for internet permission.":
-    "Ya. Semua game VoronLabs bisa dimainkan tanpa koneksi internet. Saat offline, tidak ada iklan yang diminta dan tidak ada data yang keluar dari perangkatmu. Copy & Chaos dan Doner Blade sama sekali bebas iklan dan tidak meminta izin internet.",
   "Where is my game progress stored?":
     "Di mana progres game-ku disimpan?",
   "Your progress, settings, and unlocks are stored on your device and, if Android backup is on, in your own Google account's backup. VoronLabs operates no user accounts or servers.":
@@ -224,4 +204,8 @@ export default {
     "Bahasa dan opsi aksesibilitas apa saja yang didukung?",
   "All our games support 21 languages, including full RTL layout for Arabic, Persian, and Hebrew. Depending on the game, you will also find colorblind mode, reduced flash and shake, graphics quality, and 30/60/120 target FPS options.":
     "Semua game kami mendukung 21 bahasa, termasuk tata letak RTL penuh untuk bahasa Arab, Persia, dan Ibrani. Tergantung gamenya, kamu juga akan menemukan mode buta warna, pengurangan kilat dan getar, kualitas grafis, serta opsi target FPS 30/60/120.",
+  "Official website of VoronLabs. Turing Gate, Battery Defender, and Glitch Master: indie Android games in 21 languages, playable offline.":
+    "Situs resmi VoronLabs. Turing Gate, Battery Defender, dan Glitch Master: game Android indie dalam 21 bahasa, bisa dimainkan offline.",
+  "Yes. All VoronLabs games can be played without an internet connection. While offline, no ads are requested and no data leaves your device.":
+    "Ya. Semua game VoronLabs bisa dimainkan tanpa koneksi internet. Saat offline, tidak ada iklan yang diminta dan tidak ada data yang keluar dari perangkatmu.",
 };

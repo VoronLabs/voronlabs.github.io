@@ -2,8 +2,6 @@
 export default {
   "VoronLabs — Turing Gate & Independent Mobile Game Studio":
     "VoronLabs — Turing Gate e estúdio indie de jogos mobile",
-  "Official website of VoronLabs. Turing Gate, Battery Defender, Glitch Master, Copy & Chaos, and Doner Blade: indie Android games in 21 languages, playable offline.":
-    "Site oficial da VoronLabs. Turing Gate, Battery Defender, Glitch Master, Copy & Chaos e Doner Blade: jogos indie para Android em 21 idiomas, jogáveis offline.",
   "Skip to main content":
     "Ir para o conteúdo principal",
   "Features":
@@ -178,22 +176,6 @@ export default {
     "32 Fases e Maratona",
   "Shake & Flash Off Switch":
     "Sem Tremor e Flash",
-  "Classroom Aim & Stealth Game":
-    "Mira e Furtividade na Sala de Aula",
-  "Aim while the teacher writes on the board, flick the note to your classmate's desk, and don't get caught. 20 exams, 4 boss exams, 6 exam twists, and an Endless Chaos mode. 21 languages: a cartoon comedy that is fully offline, has no ads, and collects no data.":
-    "Mire enquanto o professor escreve no quadro, passe a cola para o colega e não seja pego. 20 provas, 4 provas de chefe, 6 reviravoltas nas provas e modo Caos Infinito. 21 idiomas: uma comédia em desenho animado totalmente offline, sem anúncios e sem coleta de dados.",
-  "20 Exams & 4 Bosses":
-    "20 Provas e 4 Chefes",
-  "No Internet Permission":
-    "Sem Acesso à Internet",
-  "No Ads":
-    "Sem Anúncios",
-  "One-Finger Doner Slicing Arcade Game":
-    "Arcade de Cortar Doner com Um Dedo",
-  "Slice the spinning doner while it is golden, dodge the flying bones, and serve every order before time's up. Build your combo and upgrade your knife and grill. 21 languages, fully offline, no ads, and no data collection.":
-    "Corte o doner dourado enquanto ele gira, desvie dos ossos voadores e sirva todos os pedidos antes que o tempo acabe. Aumente seu combo e melhore sua faca e chapa. 21 idiomas, totalmente offline, sem anúncios e sem coleta de dados.",
-  "Combos & 3 Stars":
-    "Combos e 3 Estrelas",
   "Next VoronLabs Title":
     "Próximo Jogo VoronLabs",
   "In R&D":
@@ -210,8 +192,6 @@ export default {
     "Nativo Mobile",
   "Can I play VoronLabs games offline?":
     "Posso jogar os jogos da VoronLabs offline?",
-  "Yes. All VoronLabs games can be played without an internet connection. While offline, no ads are requested and no data leaves your device. Copy & Chaos and Doner Blade have no ads at all and do not ask for internet permission.":
-    "Sim. Todos os jogos da VoronLabs funcionam sem internet. Offline, nenhum anúncio é carregado e nenhum dado sai do seu aparelho. Copy & Chaos e Doner Blade não têm anúncios e nem pedem permissão de internet.",
   "Where is my game progress stored?":
     "Onde meu progresso fica salvo?",
   "Your progress, settings, and unlocks are stored on your device and, if Android backup is on, in your own Google account's backup. VoronLabs operates no user accounts or servers.":
@@ -224,4 +204,8 @@ export default {
     "Quais idiomas e opções de acessibilidade estão disponíveis?",
   "All our games support 21 languages, including full RTL layout for Arabic, Persian, and Hebrew. Depending on the game, you will also find colorblind mode, reduced flash and shake, graphics quality, and 30/60/120 target FPS options.":
     "Todos os nossos jogos têm suporte a 21 idiomas, incluindo layout RTL completo para árabe, persa e hebraico. Dependendo do jogo, há também modo para daltônicos, redução de flash e tremor, qualidade gráfica e opção de 30/60/120 FPS.",
+  "Official website of VoronLabs. Turing Gate, Battery Defender, and Glitch Master: indie Android games in 21 languages, playable offline.":
+    "Site oficial da VoronLabs. Turing Gate, Battery Defender e Glitch Master: jogos indie para Android em 21 idiomas, jogáveis offline.",
+  "Yes. All VoronLabs games can be played without an internet connection. While offline, no ads are requested and no data leaves your device.":
+    "Sim. Todos os jogos da VoronLabs funcionam sem internet. Offline, nenhum anúncio é carregado e nenhum dado sai do seu aparelho.",
 };

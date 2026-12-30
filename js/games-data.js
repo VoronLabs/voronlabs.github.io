@@ -10,14 +10,10 @@ export const STUDIO = Object.freeze({
   privacyUrl: "./turinggate-legal/",
   batteryPrivacyUrl: "./batterydefender-legal/",
   glitchPrivacyUrl: "./glitchmaster-legal/",
-  copyPrivacyUrl: "./copyandcaos-legal/",
-  donerPrivacyUrl: "./perfectslice-legal/",
   appAdsUrl: "./app-ads.txt",
   playUrl: "https://play.google.com/store/apps/details?id=com.voronlabs.turinggate",
   batteryPlayUrl: null, // Yayına geçince: "https://play.google.com/store/apps/details?id=com.voronlabs.batterydefender"
   glitchPlayUrl: null, // Yayına geçince: "https://play.google.com/store/apps/details?id=com.voronlabs.glitchmaster"
-  copyPlayUrl: null, // Yayına geçince: "https://play.google.com/store/apps/details?id=com.voronlabs.copyandcaos"
-  donerPlayUrl: null, // Yayına geçince: "https://play.google.com/store/apps/details?id=com.voronlabs.perfectslice"
   year: 2026,
 });
 
@@ -214,50 +210,6 @@ export const GAMES = Object.freeze([
     privacyUrl: STUDIO.glitchPrivacyUrl,
   },
   {
-    id: "copy-and-chaos",
-    featured: true,
-    icon: "assets/copy-icon-256.png",
-    name: { tr: "Kopya & Kaos", en: "Copy & Chaos" },
-    status: { tr: "Yakında · Google Play", en: "Coming Soon · Google Play" },
-    statusTone: "gold",
-    subtitle: {
-      tr: "Sınıfta Geçen Nişan ve Gizlilik Oyunu",
-      en: "Classroom Aim & Stealth Game",
-    },
-    description: {
-      tr: "Hoca tahtaya yazarken nişan al, kopyayı arkadaşının sırasına fırlat ve yakalanma. 20 sınav, 4 boss sınavı, 6 sınav sürprizi ve Sonsuz Kaos modu. 21 dil; tamamen internetsiz, reklamsız ve veri toplamayan bir çizgi film komedisi.",
-      en: "Aim while the teacher writes on the board, flick the note to your classmate's desk, and don't get caught. 20 exams, 4 boss exams, 6 exam twists, and an Endless Chaos mode. 21 languages: a cartoon comedy that is fully offline, has no ads, and collects no data.",
-    },
-    specs: {
-      tr: ["Android (ARM64)", "20 Sınav & 4 Boss", "21 Dil (RTL destekli)", "İnternet İzni Yok", "Reklamsız", "Renk Körü Modu", "30 / 60 / 120 FPS", "Hesap & IAP Yok"],
-      en: ["Android (ARM64)", "20 Exams & 4 Bosses", "21 Languages (RTL Ready)", "No Internet Permission", "No Ads", "Colorblind Mode", "30 / 60 / 120 FPS", "No Accounts or IAP"],
-    },
-    playUrl: STUDIO.copyPlayUrl,
-    privacyUrl: STUDIO.copyPrivacyUrl,
-  },
-  {
-    id: "doner-blade",
-    featured: true,
-    icon: "assets/doner-icon-256.png",
-    name: { tr: "Kusursuz Dilim", en: "Doner Blade" },
-    status: { tr: "Yakında · Google Play", en: "Coming Soon · Google Play" },
-    statusTone: "gold",
-    subtitle: {
-      tr: "Tek Parmakla Oynanan Döner Kesme Oyunu",
-      en: "One-Finger Doner Slicing Arcade Game",
-    },
-    description: {
-      tr: "Dönen döneri altın rengindeyken kes, uçan kemiklerden kaç, siparişleri süre bitmeden yetiştir. Komboyu büyüt, bıçağını ve ocağını geliştir. 21 dil; tamamen internetsiz, reklamsız ve veri toplamayan bir oyun.",
-      en: "Slice the spinning doner while it is golden, dodge the flying bones, and serve every order before time's up. Build your combo and upgrade your knife and grill. 21 languages, fully offline, no ads, and no data collection.",
-    },
-    specs: {
-      tr: ["Android (ARM64)", "Kombo & 3 Yıldız", "21 Dil (RTL destekli)", "İnternet İzni Yok", "Reklamsız", "Tek Elle Dikey", "Hesap & IAP Yok"],
-      en: ["Android (ARM64)", "Combos & 3 Stars", "21 Languages (RTL Ready)", "No Internet Permission", "No Ads", "One-Handed Portrait", "No Accounts or IAP"],
-    },
-    playUrl: STUDIO.donerPlayUrl,
-    privacyUrl: STUDIO.donerPrivacyUrl,
-  },
-  {
     id: "next-project",
     featured: false,
     name: { tr: "Sıradaki VoronLabs Projesi", en: "Next VoronLabs Title" },
@@ -285,8 +237,8 @@ export const FAQS = Object.freeze([
       en: "Can I play VoronLabs games offline?",
     },
     a: {
-      tr: "Evet. Bütün VoronLabs oyunları internet bağlantısı olmadan oynanabilir. Çevrimdışı olduğunda reklam istenmez ve cihazdan veri çıkmaz. Kopya & Kaos ve Kusursuz Dilim tamamen reklamsızdır ve internet izni istemez.",
-      en: "Yes. All VoronLabs games can be played without an internet connection. While offline, no ads are requested and no data leaves your device. Copy & Chaos and Doner Blade have no ads at all and do not ask for internet permission.",
+      tr: "Evet. Bütün VoronLabs oyunları internet bağlantısı olmadan oynanabilir. Çevrimdışı olduğunda reklam istenmez ve cihazdan veri çıkmaz.",
+      en: "Yes. All VoronLabs games can be played without an internet connection. While offline, no ads are requested and no data leaves your device.",
     },
   },
   {

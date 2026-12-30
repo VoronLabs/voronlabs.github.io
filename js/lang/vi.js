@@ -2,8 +2,6 @@
 export default {
   "VoronLabs — Turing Gate & Independent Mobile Game Studio":
     "VoronLabs — Turing Gate & Studio game di động độc lập",
-  "Official website of VoronLabs. Turing Gate, Battery Defender, Glitch Master, Copy & Chaos, and Doner Blade: indie Android games in 21 languages, playable offline.":
-    "Trang chủ chính thức của VoronLabs. Turing Gate, Battery Defender, Glitch Master, Copy & Chaos và Doner Blade: game Android độc lập với 21 ngôn ngữ, chơi ngoại tuyến.",
   "Skip to main content":
     "Chuyển đến nội dung chính",
   "Features":
@@ -178,22 +176,6 @@ export default {
     "32 màn & Marathon",
   "Shake & Flash Off Switch":
     "Tắt rung & chớp sáng",
-  "Classroom Aim & Stealth Game":
-    "Game Ngắm Bắn & Lén Lút Trong Lớp Học",
-  "Aim while the teacher writes on the board, flick the note to your classmate's desk, and don't get caught. 20 exams, 4 boss exams, 6 exam twists, and an Endless Chaos mode. 21 languages: a cartoon comedy that is fully offline, has no ads, and collects no data.":
-    "Ngắm bắn lúc thầy đang viết bảng, búng tờ phao sang bàn bạn và đừng để bị bắt. 20 bài thi, 4 bài thi trùm, 6 biến cố phòng thi và chế độ Hỗn Loạn Vô Tận. 21 ngôn ngữ: game hài hoạt hình hoàn toàn ngoại tuyến, không quảng cáo, không thu thập dữ liệu.",
-  "20 Exams & 4 Bosses":
-    "20 bài thi & 4 trùm",
-  "No Internet Permission":
-    "Không cần quyền mạng",
-  "No Ads":
-    "Không quảng cáo",
-  "One-Finger Doner Slicing Arcade Game":
-    "Game Arcade Cắt Doner Một Ngón Tay",
-  "Slice the spinning doner while it is golden, dodge the flying bones, and serve every order before time's up. Build your combo and upgrade your knife and grill. 21 languages, fully offline, no ads, and no data collection.":
-    "Cắt cây doner đang xoay lúc vàng ươm, né xương bay và phục vụ mọi đơn hàng trước khi hết giờ. Giữ chuỗi combo và nâng cấp dao lẫn lò nướng. 21 ngôn ngữ, hoàn toàn ngoại tuyến, không quảng cáo, không thu thập dữ liệu.",
-  "Combos & 3 Stars":
-    "Combo & 3 sao",
   "Next VoronLabs Title":
     "Tựa Game Tiếp Theo Của VoronLabs",
   "In R&D":
@@ -210,8 +192,6 @@ export default {
     "Thuần di động",
   "Can I play VoronLabs games offline?":
     "Tôi có thể chơi game của VoronLabs ngoại tuyến không?",
-  "Yes. All VoronLabs games can be played without an internet connection. While offline, no ads are requested and no data leaves your device. Copy & Chaos and Doner Blade have no ads at all and do not ask for internet permission.":
-    "Có. Mọi game của VoronLabs đều chơi được khi không có mạng. Khi ngoại tuyến, game không yêu cầu quảng cáo và không gửi dữ liệu khỏi thiết bị. Copy & Chaos và Doner Blade hoàn toàn không có quảng cáo và không xin quyền truy cập internet.",
   "Where is my game progress stored?":
     "Tiến trình chơi game của tôi được lưu ở đâu?",
   "Your progress, settings, and unlocks are stored on your device and, if Android backup is on, in your own Google account's backup. VoronLabs operates no user accounts or servers.":
@@ -224,4 +204,8 @@ export default {
     "Game hỗ trợ những ngôn ngữ và tùy chọn hỗ trợ tiếp cận nào?",
   "All our games support 21 languages, including full RTL layout for Arabic, Persian, and Hebrew. Depending on the game, you will also find colorblind mode, reduced flash and shake, graphics quality, and 30/60/120 target FPS options.":
     "Tất cả game của chúng tôi đều hỗ trợ 21 ngôn ngữ, bao gồm bố cục RTL đầy đủ cho tiếng Ả Rập, Ba Tư và Do Thái. Tùy từng game, bạn cũng sẽ có chế độ mù màu, giảm chớp sáng và rung, chất lượng đồ họa và tùy chọn FPS mục tiêu 30/60/120.",
+  "Official website of VoronLabs. Turing Gate, Battery Defender, and Glitch Master: indie Android games in 21 languages, playable offline.":
+    "Trang chủ chính thức của VoronLabs. Turing Gate, Battery Defender và Glitch Master: game Android độc lập với 21 ngôn ngữ, chơi ngoại tuyến.",
+  "Yes. All VoronLabs games can be played without an internet connection. While offline, no ads are requested and no data leaves your device.":
+    "Có. Mọi game của VoronLabs đều chơi được khi không có mạng. Khi ngoại tuyến, game không yêu cầu quảng cáo và không gửi dữ liệu khỏi thiết bị.",
 };

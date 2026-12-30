@@ -2,8 +2,6 @@
 export default {
   "VoronLabs — Turing Gate & Independent Mobile Game Studio":
     "VoronLabs — Turing Gate & Indie-Studio für Mobile Games",
-  "Official website of VoronLabs. Turing Gate, Battery Defender, Glitch Master, Copy & Chaos, and Doner Blade: indie Android games in 21 languages, playable offline.":
-    "Offizielle Website von VoronLabs. Turing Gate, Battery Defender, Glitch Master, Copy & Chaos und Doner Blade: Indie-Spiele für Android in 21 Sprachen, offline spielbar.",
   "Skip to main content":
     "Zum Hauptinhalt springen",
   "Features":
@@ -178,22 +176,6 @@ export default {
     "32 Level & Marathon",
   "Shake & Flash Off Switch":
     "Blitz & Wackeln aus",
-  "Classroom Aim & Stealth Game":
-    "Ziel- & Schleichspiel im Klassenzimmer",
-  "Aim while the teacher writes on the board, flick the note to your classmate's desk, and don't get caught. 20 exams, 4 boss exams, 6 exam twists, and an Endless Chaos mode. 21 languages: a cartoon comedy that is fully offline, has no ads, and collects no data.":
-    "Ziele, während der Lehrer an die Tafel schreibt, schnipse den Zettel zum Mitschüler und lass dich nicht erwischen. 20 Prüfungen, 4 Boss-Prüfungen, 6 Prüfungs-Twists und Endlos-Chaos. 21 Sprachen: eine Cartoon-Komödie – komplett offline, ohne Werbung und ohne Datenerhebung.",
-  "20 Exams & 4 Bosses":
-    "20 Prüfungen & 4 Bosse",
-  "No Internet Permission":
-    "Keine Internet-Berechtigung",
-  "No Ads":
-    "Keine Werbung",
-  "One-Finger Doner Slicing Arcade Game":
-    "Ein-Finger-Döner-Arcadespiel",
-  "Slice the spinning doner while it is golden, dodge the flying bones, and serve every order before time's up. Build your combo and upgrade your knife and grill. 21 languages, fully offline, no ads, and no data collection.":
-    "Schneide den drehenden Döner, solange er goldbraun ist, weiche fliegenden Knochen aus und erfülle jede Bestellung rechtzeitig. Bau deine Kombo aus und verbessere Messer und Grill. 21 Sprachen, komplett offline, ohne Werbung und ohne Datenerhebung.",
-  "Combos & 3 Stars":
-    "Kombos & 3 Sterne",
   "Next VoronLabs Title":
     "Nächster VoronLabs-Titel",
   "In R&D":
@@ -210,8 +192,6 @@ export default {
     "Nativ mobil",
   "Can I play VoronLabs games offline?":
     "Kann ich VoronLabs-Spiele offline spielen?",
-  "Yes. All VoronLabs games can be played without an internet connection. While offline, no ads are requested and no data leaves your device. Copy & Chaos and Doner Blade have no ads at all and do not ask for internet permission.":
-    "Ja. Alle Spiele von VoronLabs lassen sich ohne Internetverbindung spielen. Offline wird keine Werbung geladen und keine Daten verlassen dein Gerät. Copy & Chaos und Doner Blade enthalten überhaupt keine Werbung und benötigen keine Internet-Berechtigung.",
   "Where is my game progress stored?":
     "Wo wird mein Spielfortschritt gespeichert?",
   "Your progress, settings, and unlocks are stored on your device and, if Android backup is on, in your own Google account's backup. VoronLabs operates no user accounts or servers.":
@@ -224,4 +204,8 @@ export default {
     "Welche Sprachen und Barrierefreiheitsoptionen werden unterstützt?",
   "All our games support 21 languages, including full RTL layout for Arabic, Persian, and Hebrew. Depending on the game, you will also find colorblind mode, reduced flash and shake, graphics quality, and 30/60/120 target FPS options.":
     "Alle unsere Spiele unterstützen 21 Sprachen, inklusive vollständigem RTL-Layout für Arabisch, Persisch und Hebräisch. Je nach Spiel findest du außerdem einen Farbenblind-Modus, reduziertes Blitzen und Wackeln, Grafikqualität sowie 30/60/120 Ziel-FPS.",
+  "Official website of VoronLabs. Turing Gate, Battery Defender, and Glitch Master: indie Android games in 21 languages, playable offline.":
+    "Offizielle Website von VoronLabs. Turing Gate, Battery Defender und Glitch Master: Indie-Spiele für Android in 21 Sprachen, offline spielbar.",
+  "Yes. All VoronLabs games can be played without an internet connection. While offline, no ads are requested and no data leaves your device.":
+    "Ja. Alle Spiele von VoronLabs lassen sich ohne Internetverbindung spielen. Offline wird keine Werbung geladen und keine Daten verlassen dein Gerät.",
 };

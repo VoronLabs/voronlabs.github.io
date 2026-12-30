@@ -2,8 +2,6 @@
 export default {
   "VoronLabs — Turing Gate & Independent Mobile Game Studio":
     "VoronLabs — Turing Gate и инди-студия мобильных игр",
-  "Official website of VoronLabs. Turing Gate, Battery Defender, Glitch Master, Copy & Chaos, and Doner Blade: indie Android games in 21 languages, playable offline.":
-    "Официальный сайт VoronLabs. Turing Gate, Battery Defender, Glitch Master, Copy & Chaos и Doner Blade — инди-игры для Android на 21 языке, в которые можно играть офлайн.",
   "Skip to main content":
     "К основному содержанию",
   "Features":
@@ -178,22 +176,6 @@ export default {
     "32 уровня и Марафон",
   "Shake & Flash Off Switch":
     "Отключение тряски и вспышек",
-  "Classroom Aim & Stealth Game":
-    "Меткость и стелс прямо в классе",
-  "Aim while the teacher writes on the board, flick the note to your classmate's desk, and don't get caught. 20 exams, 4 boss exams, 6 exam twists, and an Endless Chaos mode. 21 languages: a cartoon comedy that is fully offline, has no ads, and collects no data.":
-    "Целься, пока учитель пишет на доске, бросай записку на парту однокласснику и не попадись. 20 экзаменов, 4 экзамена с боссами, 6 сюрпризов и режим «Бесконечный хаос». 21 язык: мультяшная комедия полностью офлайн, без рекламы и сбора данных.",
-  "20 Exams & 4 Bosses":
-    "20 экзаменов и 4 босса",
-  "No Internet Permission":
-    "Без доступа в интернет",
-  "No Ads":
-    "Без рекламы",
-  "One-Finger Doner Slicing Arcade Game":
-    "Аркада про нарезку донера одним пальцем",
-  "Slice the spinning doner while it is golden, dodge the flying bones, and serve every order before time's up. Build your combo and upgrade your knife and grill. 21 languages, fully offline, no ads, and no data collection.":
-    "Срезай крутящийся донер, пока он золотистый, уворачивайся от летящих костей и отдавай все заказы вовремя. Набирай комбо и улучшай нож с грилем. 21 язык, полностью офлайн, без рекламы и сбора данных.",
-  "Combos & 3 Stars":
-    "Комбо и 3 звезды",
   "Next VoronLabs Title":
     "Следующая игра VoronLabs",
   "In R&D":
@@ -210,8 +192,6 @@ export default {
     "Для мобильных",
   "Can I play VoronLabs games offline?":
     "Можно ли играть в игры VoronLabs офлайн?",
-  "Yes. All VoronLabs games can be played without an internet connection. While offline, no ads are requested and no data leaves your device. Copy & Chaos and Doner Blade have no ads at all and do not ask for internet permission.":
-    "Да. Во все игры VoronLabs можно играть без подключения к интернету. В офлайн-режиме реклама не запрашивается, и никакие данные не покидают твоё устройство. В Copy & Chaos и Doner Blade рекламы нет вообще, и они не запрашивают доступ в интернет.",
   "Where is my game progress stored?":
     "Где хранится мой прогресс?",
   "Your progress, settings, and unlocks are stored on your device and, if Android backup is on, in your own Google account's backup. VoronLabs operates no user accounts or servers.":
@@ -224,4 +204,8 @@ export default {
     "Какие языки и функции доступности поддерживаются?",
   "All our games support 21 languages, including full RTL layout for Arabic, Persian, and Hebrew. Depending on the game, you will also find colorblind mode, reduced flash and shake, graphics quality, and 30/60/120 target FPS options.":
     "Все наши игры поддерживают 21 язык, включая полную RTL-вёрстку для арабского, персидского и иврита. В зависимости от игры также доступны режим для дальтоников, снижение вспышек и тряски, настройки качества графики и выбор целевой частоты кадров 30/60/120 FPS.",
+  "Official website of VoronLabs. Turing Gate, Battery Defender, and Glitch Master: indie Android games in 21 languages, playable offline.":
+    "Официальный сайт VoronLabs. Turing Gate, Battery Defender и Glitch Master — инди-игры для Android на 21 языке, в которые можно играть офлайн.",
+  "Yes. All VoronLabs games can be played without an internet connection. While offline, no ads are requested and no data leaves your device.":
+    "Да. Во все игры VoronLabs можно играть без подключения к интернету. В офлайн-режиме реклама не запрашивается, и никакие данные не покидают твоё устройство.",
 };

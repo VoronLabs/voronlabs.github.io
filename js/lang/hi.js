@@ -2,8 +2,6 @@
 export default {
   "VoronLabs — Turing Gate & Independent Mobile Game Studio":
     "VoronLabs — Turing Gate और स्वतंत्र मोबाइल गेम स्टूडियो",
-  "Official website of VoronLabs. Turing Gate, Battery Defender, Glitch Master, Copy & Chaos, and Doner Blade: indie Android games in 21 languages, playable offline.":
-    "VoronLabs की आधिकारिक वेबसाइट। Turing Gate, Battery Defender, Glitch Master, Copy & Chaos और Doner Blade: 21 भाषाओं में इंडी Android गेम, ऑफ़लाइन खेलने योग्य।",
   "Skip to main content":
     "मुख्य सामग्री पर जाएँ",
   "Features":
@@ -178,22 +176,6 @@ export default {
     "32 स्तर और मैराथन",
   "Shake & Flash Off Switch":
     "शेक और फ़्लैश बंद करने का स्विच",
-  "Classroom Aim & Stealth Game":
-    "कक्षा में निशाना और स्टील्थ गेम",
-  "Aim while the teacher writes on the board, flick the note to your classmate's desk, and don't get caught. 20 exams, 4 boss exams, 6 exam twists, and an Endless Chaos mode. 21 languages: a cartoon comedy that is fully offline, has no ads, and collects no data.":
-    "जब टीचर बोर्ड पर लिख रहे हों तो निशाना लगाएँ, सहपाठी की डेस्क पर पर्ची उछालें और पकड़े न जाएँ। 20 परीक्षाएँ, 4 बॉस परीक्षाएँ, 6 परीक्षा ट्विस्ट और अनंत हंगामा मोड। 21 भाषाएँ: एक कार्टून कॉमेडी जो पूरी तरह ऑफ़लाइन है, बिना विज्ञापनों की है और कोई डेटा इकट्ठा नहीं करती।",
-  "20 Exams & 4 Bosses":
-    "20 परीक्षाएँ और 4 बॉस",
-  "No Internet Permission":
-    "इंटरनेट अनुमति नहीं",
-  "No Ads":
-    "विज्ञापन मुक्त",
-  "One-Finger Doner Slicing Arcade Game":
-    "एक उँगली वाला डोनर स्लाइसिंग आर्केड गेम",
-  "Slice the spinning doner while it is golden, dodge the flying bones, and serve every order before time's up. Build your combo and upgrade your knife and grill. 21 languages, fully offline, no ads, and no data collection.":
-    "घूमते डोनर को सुनहरा रहते हुए काटें, उड़ती हड्डियों से बचें और समय खत्म होने से पहले हर ऑर्डर परोसें। कॉम्बो बनाएँ और अपना चाकू व ग्रिल अपग्रेड करें। 21 भाषाएँ, पूरी तरह ऑफ़लाइन, कोई विज्ञापन नहीं और कोई डेटा संग्रह नहीं।",
-  "Combos & 3 Stars":
-    "कॉम्बो और 3 सितारे",
   "Next VoronLabs Title":
     "VoronLabs का अगला गेम",
   "In R&D":
@@ -210,8 +192,6 @@ export default {
     "मोबाइल नेटिव",
   "Can I play VoronLabs games offline?":
     "क्या मैं VoronLabs के गेम ऑफ़लाइन खेल सकता हूँ?",
-  "Yes. All VoronLabs games can be played without an internet connection. While offline, no ads are requested and no data leaves your device. Copy & Chaos and Doner Blade have no ads at all and do not ask for internet permission.":
-    "हाँ। VoronLabs के सभी गेम बिना इंटरनेट कनेक्शन के खेले जा सकते हैं। ऑफ़लाइन रहने पर कोई विज्ञापन नहीं माँगा जाता और कोई डेटा आपके डिवाइस से बाहर नहीं जाता। Copy & Chaos और Doner Blade में बिल्कुल विज्ञापन नहीं हैं और वे इंटरनेट अनुमति भी नहीं माँगते।",
   "Where is my game progress stored?":
     "मेरी गेम प्रगति कहाँ सेव होती है?",
   "Your progress, settings, and unlocks are stored on your device and, if Android backup is on, in your own Google account's backup. VoronLabs operates no user accounts or servers.":
@@ -224,4 +204,8 @@ export default {
     "कौन-सी भाषाएँ और सुगम्यता विकल्प उपलब्ध हैं?",
   "All our games support 21 languages, including full RTL layout for Arabic, Persian, and Hebrew. Depending on the game, you will also find colorblind mode, reduced flash and shake, graphics quality, and 30/60/120 target FPS options.":
     "हमारे सभी गेम 21 भाषाओं का समर्थन करते हैं, जिनमें अरबी, फ़ारसी और हिब्रू के लिए पूरा RTL लेआउट शामिल है। गेम के अनुसार आपको रंग-अंधता मोड, कम फ्लैश और शेक, ग्राफ़िक्स क्वालिटी और 30/60/120 टारगेट FPS के विकल्प भी मिलेंगे।",
+  "Official website of VoronLabs. Turing Gate, Battery Defender, and Glitch Master: indie Android games in 21 languages, playable offline.":
+    "VoronLabs की आधिकारिक वेबसाइट। Turing Gate, Battery Defender और Glitch Master: 21 भाषाओं में इंडी Android गेम, ऑफ़लाइन खेलने योग्य।",
+  "Yes. All VoronLabs games can be played without an internet connection. While offline, no ads are requested and no data leaves your device.":
+    "हाँ। VoronLabs के सभी गेम बिना इंटरनेट कनेक्शन के खेले जा सकते हैं। ऑफ़लाइन रहने पर कोई विज्ञापन नहीं माँगा जाता और कोई डेटा आपके डिवाइस से बाहर नहीं जाता।",
 };

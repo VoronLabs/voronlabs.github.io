@@ -2,8 +2,6 @@
 export default {
   "VoronLabs — Turing Gate & Independent Mobile Game Studio":
     "VoronLabs — Turing Gate 与独立手游工作室",
-  "Official website of VoronLabs. Turing Gate, Battery Defender, Glitch Master, Copy & Chaos, and Doner Blade: indie Android games in 21 languages, playable offline.":
-    "VoronLabs 官方网站。Turing Gate、Battery Defender、Glitch Master、Copy & Chaos 与 Doner Blade：支持 21 种语言、可离线游玩的独立安卓游戏。",
   "Skip to main content":
     "跳至正文",
   "Features":
@@ -178,22 +176,6 @@ export default {
     "32关 · 马拉松",
   "Shake & Flash Off Switch":
     "震动与闪光开关",
-  "Classroom Aim & Stealth Game":
-    "课堂瞄准潜行游戏",
-  "Aim while the teacher writes on the board, flick the note to your classmate's desk, and don't get caught. 20 exams, 4 boss exams, 6 exam twists, and an Endless Chaos mode. 21 languages: a cartoon comedy that is fully offline, has no ads, and collects no data.":
-    "趁老师在黑板上写字时瞄准，把纸条弹到同学桌上，千万别被抓到！20场考试、4场首领考试、6种考场变数，以及无尽混乱模式。支持21种语言：完全离线、无广告、不收集数据的卡通喜剧。",
-  "20 Exams & 4 Bosses":
-    "20场考试 · 4场首领",
-  "No Internet Permission":
-    "无需联网权限",
-  "No Ads":
-    "无广告",
-  "One-Finger Doner Slicing Arcade Game":
-    "单指烤肉切片街机游戏",
-  "Slice the spinning doner while it is golden, dodge the flying bones, and serve every order before time's up. Build your combo and upgrade your knife and grill. 21 languages, fully offline, no ads, and no data collection.":
-    "趁旋转的烤肉烤至金黄时切下肉片，躲开飞来的骨头，在时间结束前完成所有订单。叠加连击，升级你的刀和烤炉。支持21种语言，完全离线，无广告，不收集数据。",
-  "Combos & 3 Stars":
-    "连击与三星",
   "Next VoronLabs Title":
     "VoronLabs 下一款新作",
   "In R&D":
@@ -210,8 +192,6 @@ export default {
     "原生手游",
   "Can I play VoronLabs games offline?":
     "VoronLabs 的游戏可以离线玩吗？",
-  "Yes. All VoronLabs games can be played without an internet connection. While offline, no ads are requested and no data leaves your device. Copy & Chaos and Doner Blade have no ads at all and do not ask for internet permission.":
-    "可以。所有 VoronLabs 游戏都无需联网即可游玩。离线时不会请求广告，也不会有任何数据离开你的设备。Copy & Chaos 和 Doner Blade 完全没有广告，也不申请联网权限。",
   "Where is my game progress stored?":
     "我的游戏进度保存在哪里？",
   "Your progress, settings, and unlocks are stored on your device and, if Android backup is on, in your own Google account's backup. VoronLabs operates no user accounts or servers.":
@@ -224,4 +204,8 @@ export default {
     "支持哪些语言和无障碍选项？",
   "All our games support 21 languages, including full RTL layout for Arabic, Persian, and Hebrew. Depending on the game, you will also find colorblind mode, reduced flash and shake, graphics quality, and 30/60/120 target FPS options.":
     "我们的所有游戏都支持21种语言，包括对阿拉伯语、波斯语和希伯来语的完整 RTL 布局支持。根据游戏不同，你还可以使用色盲模式、减少闪光与震动、画质调节，以及 30/60/120 目标帧率选项。",
+  "Official website of VoronLabs. Turing Gate, Battery Defender, and Glitch Master: indie Android games in 21 languages, playable offline.":
+    "VoronLabs 官方网站。Turing Gate、Battery Defender 与 Glitch Master：支持 21 种语言、可离线游玩的独立安卓游戏。",
+  "Yes. All VoronLabs games can be played without an internet connection. While offline, no ads are requested and no data leaves your device.":
+    "可以。所有 VoronLabs 游戏都无需联网即可游玩。离线时不会请求广告，也不会有任何数据离开你的设备。",
 };

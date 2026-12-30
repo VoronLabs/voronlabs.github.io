@@ -2,8 +2,6 @@
 export default {
   "VoronLabs — Turing Gate & Independent Mobile Game Studio":
     "VoronLabs — Turing Gate וסטודיו משחקי מובייל עצמאי",
-  "Official website of VoronLabs. Turing Gate, Battery Defender, Glitch Master, Copy & Chaos, and Doner Blade: indie Android games in 21 languages, playable offline.":
-    "האתר הרשמי של VoronLabs. Turing Gate, Battery Defender, Glitch Master, Copy & Chaos ו-Doner Blade: משחקי אינדי לאנדרואיד ב-21 שפות, זמינים גם אופליין.",
   "Skip to main content":
     "דילוג לתוכן הראשי",
   "Features":
@@ -178,22 +176,6 @@ export default {
     "32 שלבים ומרתון",
   "Shake & Flash Off Switch":
     "כיבוי רעידות והבזקים",
-  "Classroom Aim & Stealth Game":
-    "משחק דיוק והתגנבות בכיתה",
-  "Aim while the teacher writes on the board, flick the note to your classmate's desk, and don't get caught. 20 exams, 4 boss exams, 6 exam twists, and an Endless Chaos mode. 21 languages: a cartoon comedy that is fully offline, has no ads, and collects no data.":
-    "כוונו בזמן שהמורה כותב על הלוח, שלחו את הפתק לשולחן של החבר ואל תיתפסו. 20 מבחנים, 4 מבחני בוס, 6 טוויסטים למבחן ומצב כאוס אינסופי. 21 שפות: קומדיה מצוירת שפועלת לגמרי ללא אינטרנט, ללא פרסומות וללא איסוף נתונים.",
-  "20 Exams & 4 Bosses":
-    "20 מבחנים ו-4 בוסים",
-  "No Internet Permission":
-    "ללא הרשאת אינטרנט",
-  "No Ads":
-    "ללא פרסומות",
-  "One-Finger Doner Slicing Arcade Game":
-    "משחק ארקייד לחיתוך דונר באצבע אחת",
-  "Slice the spinning doner while it is golden, dodge the flying bones, and serve every order before time's up. Build your combo and upgrade your knife and grill. 21 languages, fully offline, no ads, and no data collection.":
-    "חתכו את הדונר המסתובב כשהוא זהוב, התחמקו מהעצמות העפות והגישו כל הזמנה לפני שהזמן נגמר. בנו את הקומבו ושדרגו את הסכין והגריל. 21 שפות, פועל לגמרי ללא אינטרנט, ללא פרסומות וללא איסוף נתונים.",
-  "Combos & 3 Stars":
-    "קומבו ו-3 כוכבים",
   "Next VoronLabs Title":
     "המשחק הבא של VoronLabs",
   "In R&D":
@@ -210,8 +192,6 @@ export default {
     "נבנה למובייל",
   "Can I play VoronLabs games offline?":
     "האם אפשר לשחק במשחקי VoronLabs אופליין?",
-  "Yes. All VoronLabs games can be played without an internet connection. While offline, no ads are requested and no data leaves your device. Copy & Chaos and Doner Blade have no ads at all and do not ask for internet permission.":
-    "כן. בכל המשחקים של VoronLabs אפשר לשחק בלי חיבור לאינטרנט. במצב אופליין לא נשלחות בקשות לפרסומות ולא נשלחים נתונים מהמכשיר. ב-Copy & Chaos וב-Doner Blade אין פרסומות כלל והם אינם מבקשים הרשאת אינטרנט.",
   "Where is my game progress stored?":
     "איפה ההתקדמות שלי במשחק נשמרת?",
   "Your progress, settings, and unlocks are stored on your device and, if Android backup is on, in your own Google account's backup. VoronLabs operates no user accounts or servers.":
@@ -224,4 +204,8 @@ export default {
     "באילו שפות ואפשרויות נגישות המשחקים תומכים?",
   "All our games support 21 languages, including full RTL layout for Arabic, Persian, and Hebrew. Depending on the game, you will also find colorblind mode, reduced flash and shake, graphics quality, and 30/60/120 target FPS options.":
     "כל המשחקים שלנו תומכים ב-21 שפות, כולל פריסת RTL מלאה לערבית, פרסית ועברית. בהתאם למשחק, תמצאו גם מצב עיוורון צבעים, הפחתת הבזקים ורעידות, איכות גרפיקה ובחירת קצב פריימים של 30/60/120 FPS.",
+  "Official website of VoronLabs. Turing Gate, Battery Defender, and Glitch Master: indie Android games in 21 languages, playable offline.":
+    "האתר הרשמי של VoronLabs. Turing Gate, Battery Defender ו-Glitch Master: משחקי אינדי לאנדרואיד ב-21 שפות, זמינים גם אופליין.",
+  "Yes. All VoronLabs games can be played without an internet connection. While offline, no ads are requested and no data leaves your device.":
+    "כן. בכל המשחקים של VoronLabs אפשר לשחק בלי חיבור לאינטרנט. במצב אופליין לא נשלחות בקשות לפרסומות ולא נשלחים נתונים מהמכשיר.",
 };

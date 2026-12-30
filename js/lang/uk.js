@@ -2,8 +2,6 @@
 export default {
   "VoronLabs — Turing Gate & Independent Mobile Game Studio":
     "VoronLabs — Turing Gate і незалежна студія мобільних ігор",
-  "Official website of VoronLabs. Turing Gate, Battery Defender, Glitch Master, Copy & Chaos, and Doner Blade: indie Android games in 21 languages, playable offline.":
-    "Офіційний сайт VoronLabs. Turing Gate, Battery Defender, Glitch Master, Copy & Chaos і Doner Blade: інді-ігри для Android 21 мовою, у які можна грати офлайн.",
   "Skip to main content":
     "Перейти до основного вмісту",
   "Features":
@@ -178,22 +176,6 @@ export default {
     "32 рівні й марафон",
   "Shake & Flash Off Switch":
     "Вимкнення тряски й спалахів",
-  "Classroom Aim & Stealth Game":
-    "Гра на влучність і непомітність у класі",
-  "Aim while the teacher writes on the board, flick the note to your classmate's desk, and don't get caught. 20 exams, 4 boss exams, 6 exam twists, and an Endless Chaos mode. 21 languages: a cartoon comedy that is fully offline, has no ads, and collects no data.":
-    "Цілься, поки вчитель пише на дошці, кидай записку на парту однокласнику й не попадися. 20 іспитів, 4 іспити з босами, 6 сюрпризів на іспитах і режим «Нескінченний хаос». 21 мова: мультяшна комедія повністю офлайн, без реклами й збору даних.",
-  "20 Exams & 4 Bosses":
-    "20 іспитів і 4 боси",
-  "No Internet Permission":
-    "Без доступу до мережі",
-  "No Ads":
-    "Без реклами",
-  "One-Finger Doner Slicing Arcade Game":
-    "Аркада з нарізання донера одним пальцем",
-  "Slice the spinning doner while it is golden, dodge the flying bones, and serve every order before time's up. Build your combo and upgrade your knife and grill. 21 languages, fully offline, no ads, and no data collection.":
-    "Зрізай донер, що крутиться, поки він золотистий, оминай кістки й встигни віддати всі замовлення, поки не спливе час. Набивай комбо та покращуй ніж і гриль. 21 мова, повністю офлайн, без реклами й збору даних.",
-  "Combos & 3 Stars":
-    "Комбо й 3 зірки",
   "Next VoronLabs Title":
     "Наступна гра VoronLabs",
   "In R&D":
@@ -210,8 +192,6 @@ export default {
     "Створено для смартфонів",
   "Can I play VoronLabs games offline?":
     "Чи можна грати в ігри VoronLabs офлайн?",
-  "Yes. All VoronLabs games can be played without an internet connection. While offline, no ads are requested and no data leaves your device. Copy & Chaos and Doner Blade have no ads at all and do not ask for internet permission.":
-    "Так. У всі ігри VoronLabs можна грати без інтернету. В офлайні реклама не запитується, а жодні дані не покидають твій пристрій. У Copy & Chaos і Doner Blade взагалі немає реклами й вони не вимагають доступу до інтернету.",
   "Where is my game progress stored?":
     "Де зберігається мій прогрес у грі?",
   "Your progress, settings, and unlocks are stored on your device and, if Android backup is on, in your own Google account's backup. VoronLabs operates no user accounts or servers.":
@@ -224,4 +204,8 @@ export default {
     "Які мови та параметри доступності підтримуються?",
   "All our games support 21 languages, including full RTL layout for Arabic, Persian, and Hebrew. Depending on the game, you will also find colorblind mode, reduced flash and shake, graphics quality, and 30/60/120 target FPS options.":
     "Усі наші ігри підтримують 21 мову, включно з повною підтримкою RTL для арабської, перської та івриту. Залежно від гри, ти також знайдеш режим для дальтоніків, зменшення спалахів і тряски, налаштування якості графіки та вибір цільових 30/60/120 FPS.",
+  "Official website of VoronLabs. Turing Gate, Battery Defender, and Glitch Master: indie Android games in 21 languages, playable offline.":
+    "Офіційний сайт VoronLabs. Turing Gate, Battery Defender і Glitch Master: інді-ігри для Android 21 мовою, у які можна грати офлайн.",
+  "Yes. All VoronLabs games can be played without an internet connection. While offline, no ads are requested and no data leaves your device.":
+    "Так. У всі ігри VoronLabs можна грати без інтернету. В офлайні реклама не запитується, а жодні дані не покидають твій пристрій.",
 };

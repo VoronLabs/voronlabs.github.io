@@ -33,7 +33,7 @@ export const STRINGS = Object.freeze({
   tr: {
     pageTitle: "VoronLabs — Turing Gate & Bağımsız Mobil Oyun Stüdyosu",
     pageDescription:
-      "VoronLabs resmi web sitesi. Turing Gate, Batarya Savunucu, Glitch Master, Kopya & Kaos ve Kusursuz Dilim: 21 dilde, çevrimdışı oynanabilir bağımsız Android oyunları.",
+      "VoronLabs resmi web sitesi. Turing Gate, Batarya Savunucu ve Glitch Master: 21 dilde, çevrimdışı oynanabilir bağımsız Android oyunları.",
     skipToContent: "Ana içeriğe geç",
     brandSub: "INDIE MOBILE STUDIO",
     nav: {
@@ -115,7 +115,7 @@ export const STRINGS = Object.freeze({
   en: {
     pageTitle: "VoronLabs — Turing Gate & Independent Mobile Game Studio",
     pageDescription:
-      "Official website of VoronLabs. Turing Gate, Battery Defender, Glitch Master, Copy & Chaos, and Doner Blade: indie Android games in 21 languages, playable offline.",
+      "Official website of VoronLabs. Turing Gate, Battery Defender, and Glitch Master: indie Android games in 21 languages, playable offline.",
     skipToContent: "Skip to main content",
     brandSub: "INDIE MOBILE STUDIO",
     nav: {
