@@ -3,7 +3,7 @@
    ========================================================================== */
 
 import { STUDIO, STATS, PILLARS, SCREENSHOTS, GAMES, FAQS } from "./games-data.js";
-import { STRINGS, detectLang, resolveInitialLang, getText } from "./i18n.js";
+import { LANGS, detectLang, resolveInitialLang, rememberLang, loadLang, pick, getText } from "./i18n.js";
 
 const SVG_NS = "http://www.w3.org/2000/svg";
 
@@ -21,7 +21,7 @@ const ICONS = Object.freeze({
 });
 
 const state = {
-  lang: resolveInitialLang(),
+  lang: "en",
   theme: document.documentElement.dataset.theme === "light" ? "light" : "dark",
   lightboxIndex: -1,
   lastFocused: null,
@@ -83,7 +83,7 @@ function renderStats(lang) {
     ...STATS.map((item) =>
       el("div", { className: "stat-card" }, [
         el("div", { className: "stat-value", text: item.value }),
-        el("div", { className: "stat-label", text: item.label[lang] || item.label.en }),
+        el("div", { className: "stat-label", text: pick(item.label, lang) }),
       ])
     )
   );
@@ -99,9 +99,9 @@ function renderPillars(lang) {
           el("span", { className: `pillar-icon pillar-icon--${item.accent}` }, [
             createIcon(item.icon, 22),
           ]),
-          el("h3", { text: item.title[lang] || item.title.en }),
+          el("h3", { text: pick(item.title, lang) }),
         ]),
-        el("p", { text: item.desc[lang] || item.desc.en }),
+        el("p", { text: pick(item.desc, lang) }),
       ])
     )
   );
@@ -114,8 +114,8 @@ function renderGallery(lang) {
 
   grid.replaceChildren(
     ...SCREENSHOTS.map((shot, idx) => {
-      const title = shot.title[lang] || shot.title.en;
-      const caption = shot.caption[lang] || shot.caption.en;
+      const title = pick(shot.title, lang);
+      const caption = pick(shot.caption, lang);
       const src = `assets/shot-${shot.id}-${lang}.webp`;
 
       return el(
@@ -156,11 +156,11 @@ function renderGames(lang) {
 
   grid.replaceChildren(
     ...GAMES.map((game) => {
-      const title = typeof game.name === "string" ? game.name : game.name[lang] || game.name.en;
-      const status = game.status[lang] || game.status.en;
-      const subtitle = game.subtitle[lang] || game.subtitle.en;
-      const desc = game.description[lang] || game.description.en;
-      const specs = game.specs[lang] || game.specs.en;
+      const title = typeof game.name === "string" ? game.name : pick(game.name, lang);
+      const status = pick(game.status, lang);
+      const subtitle = pick(game.subtitle, lang);
+      const desc = pick(game.description, lang);
+      const specs = pick(game.specs, lang);
 
       const topChildren = [];
       if (game.icon) {
@@ -217,7 +217,7 @@ function renderGames(lang) {
             el(
               "a",
               {
-                href: game.privacyUrl,
+                href: `${game.privacyUrl}#${lang}`,
                 className: "btn btn-secondary",
               },
               [privacyLabel, createIcon("external", 15)]
@@ -241,7 +241,7 @@ function renderGames(lang) {
 function renderPrivacyPoints(lang) {
   const list = document.getElementById("privacy-points");
   if (!list) return;
-  const points = (STRINGS[lang] || STRINGS.en).privacy.points;
+  const points = getText(lang, "privacy.points");
   list.replaceChildren(
     ...points.map((line) =>
       el("li", {}, [createIcon("check", 18, "privacy-check"), el("span", { text: line })])
@@ -256,10 +256,10 @@ function renderFaqs(lang) {
     ...FAQS.map((item, idx) =>
       el("details", { className: "faq-item", open: idx === 0 ? "" : null }, [
         el("summary", {}, [
-          el("span", { text: item.q[lang] || item.q.en }),
+          el("span", { text: pick(item.q, lang) }),
           createIcon("chevron", 18, "faq-chevron"),
         ]),
-        el("div", { className: "faq-answer", text: item.a[lang] || item.a.en }),
+        el("div", { className: "faq-answer", text: pick(item.a, lang) }),
       ])
     )
   );
@@ -276,8 +276,8 @@ function syncLightboxContent() {
   const counterEl = document.getElementById("lightbox-counter");
   if (!shot || !img || !titleEl || !captionEl || !counterEl) return;
 
-  const title = shot.title[state.lang] || shot.title.en;
-  const caption = shot.caption[state.lang] || shot.caption.en;
+  const title = pick(shot.title, state.lang);
+  const caption = pick(shot.caption, state.lang);
   img.src = `assets/shot-${shot.id}-${state.lang}.webp`;
   img.alt = `${title} — Turing Gate`;
   titleEl.textContent = title;
@@ -340,9 +340,15 @@ function applyTheme(theme) {
   }
 }
 
-function applyLanguage(lang) {
-  state.lang = lang === "tr" ? "tr" : "en";
-  document.documentElement.lang = state.lang;
+let languageRequest = 0;
+
+async function applyLanguage(wanted) {
+  const request = ++languageRequest;
+  const lang = await loadLang(wanted);
+  if (request !== languageRequest) return; // a newer choice was made while this one was loading
+  state.lang = lang;
+  document.documentElement.lang = LANGS[lang].tag || lang;
+  document.documentElement.dir = LANGS[lang].dir || "ltr";
 
   document.title = getText(state.lang, "pageTitle");
   const descMeta = document.querySelector('meta[name="description"]');
@@ -356,6 +362,10 @@ function applyLanguage(lang) {
   document.querySelectorAll("[data-i18n-aria]").forEach((node) => {
     const val = getText(state.lang, node.dataset.i18nAria);
     if (val) node.setAttribute("aria-label", val);
+  });
+
+  document.querySelectorAll("a[data-policy]").forEach((link) => {
+    link.setAttribute("href", `${STUDIO.privacyUrl}#${state.lang}`);
   });
 
   const langSelect = document.getElementById("lang-select");
@@ -399,6 +409,19 @@ async function copySupportEmail() {
   }
 }
 
+/** As on the privacy pages: the detected language comes first, the rest are in alphabetical order. */
+function buildLanguageMenu(select) {
+  const detected = detectLang();
+  const others = Object.keys(LANGS)
+    .filter((code) => code !== detected)
+    .sort((a, b) => LANGS[a].name.localeCompare(LANGS[b].name, detected, { sensitivity: "base" }));
+  select.replaceChildren(
+    ...[detected, ...others].map((code) =>
+      el("option", { value: code, lang: LANGS[code].tag || code, text: LANGS[code].name })
+    )
+  );
+}
+
 /* ---- Bootstrap ---- */
 
 function init() {
@@ -407,14 +430,10 @@ function init() {
 
   const langSelect = document.getElementById("lang-select");
   if (langSelect) {
-    // The detected language always leads the list, whichever one is selected
-    const detected = langSelect.querySelector(`option[value="${detectLang()}"]`);
-    if (detected) langSelect.prepend(detected);
+    buildLanguageMenu(langSelect);
     langSelect.addEventListener("change", () => {
+      rememberLang(langSelect.value);
       applyLanguage(langSelect.value);
-      try {
-        window.localStorage.setItem("voronlabs_lang", state.lang);
-      } catch (_) {}
     });
   }
 
@@ -466,11 +485,11 @@ function init() {
   document.addEventListener("keydown", (e) => {
     if (state.lightboxIndex < 0) return;
     if (e.key === "Escape") closeLightbox();
-    else if (e.key === "ArrowLeft") stepLightbox(-1);
-    else if (e.key === "ArrowRight") stepLightbox(1);
+    const forward = document.documentElement.dir === "rtl" ? "ArrowLeft" : "ArrowRight";
+    if (e.key === "ArrowLeft" || e.key === "ArrowRight") stepLightbox(e.key === forward ? 1 : -1);
   });
 
-  applyLanguage(state.lang);
+  applyLanguage(resolveInitialLang());
 }
 
 init();

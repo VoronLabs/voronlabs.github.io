@@ -94,15 +94,20 @@
   color: var(--muted);
 }
 
+html:not(.js) .lang-picker {
+  display: none;
+}
+
 .lang-picker svg {
   position: absolute;
-  left: 10px;
+  inset-inline-start: 10px;
   pointer-events: none;
 }
 
 .lang-picker select {
   height: 36px;
-  padding: 0 8px 0 32px;
+  padding: 0 8px;
+  padding-inline-start: 32px;
   background: var(--surface-solid);
   border: 1px solid var(--border);
   border-radius: var(--radius-sm);
@@ -411,6 +416,8 @@
 }
 
 .stat-label {
+  overflow-wrap: anywhere;
+  hyphens: auto;
   font-size: 0.88rem;
   color: var(--fg-soft);
 }
@@ -489,7 +496,7 @@
   flex-direction: column;
   gap: 10px;
   cursor: pointer;
-  text-align: left;
+  text-align: start;
   transition: border-color var(--t-med), transform var(--t-med), box-shadow var(--t-med);
 }
 
@@ -520,7 +527,7 @@
 
 .shot-badge {
   position: absolute;
-  right: 8px;
+  inset-inline-end: 8px;
   bottom: 8px;
   background: rgba(7, 13, 25, 0.78);
   color: #ecf3fc;
@@ -867,7 +874,7 @@
 /* ---- Toast ---- */
 .toast {
   position: fixed;
-  right: 20px;
+  inset-inline-end: 20px;
   bottom: 20px;
   z-index: 400;
   background: var(--surface-solid);
@@ -960,7 +967,9 @@
   }
 
   .lang-picker select {
-    padding-left: 8px;
+    max-width: 90px;
+    padding-inline-start: 8px;
+    text-overflow: ellipsis;
   }
 }
 
@@ -968,4 +977,13 @@
   .brand-text {
     display: none;
   }
+}
+
+/* Right-to-left languages; letter spacing would break joined scripts */
+[dir="rtl"] .lightbox-nav svg {
+  transform: scaleX(-1);
+}
+
+:is(:lang(ar), :lang(fa), :lang(hi), :lang(th)) :is(h1, h2, h3, span, div, a, li) {
+  letter-spacing: 0;
 }

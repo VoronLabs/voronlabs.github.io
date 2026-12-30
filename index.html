@@ -20,6 +20,7 @@
 
   <script>
     (function () {
+      document.documentElement.classList.add("js");
       try {
         var t = localStorage.getItem("voronlabs_theme");
         if (t === "light" || t === "dark") document.documentElement.dataset.theme = t;
@@ -59,7 +60,6 @@
           </svg>
           <select id="lang-select" data-i18n-aria="nav.langLabel" aria-label="Language">
             <option value="en" lang="en">English</option>
-            <option value="tr" lang="tr">Türkçe</option>
           </select>
         </div>
 
@@ -117,7 +117,7 @@
               <span data-i18n="hero.ctaPlay">Google Play</span>
             </a>
             <a class="btn btn-secondary" href="#gallery" data-i18n="hero.ctaGallery">See Gameplay</a>
-            <a class="btn btn-ghost" href="./turinggate-legal/" data-i18n="hero.ctaPrivacy">Privacy Policy</a>
+            <a class="btn btn-ghost" href="./turinggate-legal/" data-policy data-i18n="hero.ctaPrivacy">Privacy Policy</a>
           </div>
 
           <div class="hero-chips">
@@ -261,7 +261,7 @@
           </div>
 
           <div class="privacy-actions">
-            <a class="btn btn-primary" href="./turinggate-legal/" data-i18n="privacy.btnPolicy">
+            <a class="btn btn-primary" href="./turinggate-legal/" data-policy data-i18n="privacy.btnPolicy">
               Read Privacy Policy (21 Languages)
             </a>
             <a class="btn btn-secondary" href="./app-ads.txt" data-i18n="privacy.btnAppAds">
@@ -326,7 +326,7 @@
         &copy; <span id="footer-year">2026</span> VoronLabs · <span data-i18n="footer.rights">All rights reserved.</span>
       </div>
       <nav class="footer-links" aria-label="Footer">
-        <a href="./turinggate-legal/" data-i18n="hero.ctaPrivacy">Privacy Policy</a>
+        <a href="./turinggate-legal/" data-policy data-i18n="hero.ctaPrivacy">Privacy Policy</a>
         <a href="./app-ads.txt">app-ads.txt</a>
         <a href="mailto:voronlabs1@gmail.com">voronlabs1@gmail.com</a>
         <a href="#top" data-i18n="footer.backToTop">Back to top</a>

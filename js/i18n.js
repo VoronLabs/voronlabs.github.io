@@ -1,8 +1,33 @@
 /* ==========================================================================
-   VoronLabs Bilingual UI Dictionary (TR / EN)
+   VoronLabs UI Dictionary
+   Turkish and English live here; the other 19 languages are in js/lang/<code>.js,
+   keyed by the English text, and are loaded only when they are needed.
    ========================================================================== */
 
-export const SUPPORTED_LANGS = ["tr", "en"];
+/** Same list and same native names as the privacy pages. */
+export const LANGS = Object.freeze({
+  id: { name: "Bahasa Indonesia" },
+  de: { name: "Deutsch" },
+  en: { name: "English" },
+  es: { name: "Español" },
+  fr: { name: "Français" },
+  it: { name: "Italiano" },
+  pl: { name: "Polski" },
+  pt: { name: "Português (Brasil)", tag: "pt-BR" },
+  vi: { name: "Tiếng Việt" },
+  tr: { name: "Türkçe" },
+  el: { name: "Ελληνικά" },
+  ru: { name: "Русский" },
+  uk: { name: "Українська" },
+  he: { name: "עברית", dir: "rtl" },
+  ar: { name: "العربية", dir: "rtl" },
+  fa: { name: "فارسی", dir: "rtl" },
+  hi: { name: "हिन्दी" },
+  th: { name: "ไทย" },
+  ko: { name: "한국어" },
+  ja: { name: "日本語" },
+  zh: { name: "简体中文", tag: "zh-Hans" },
+});
 
 export const STRINGS = Object.freeze({
   tr: {
@@ -170,37 +195,62 @@ export const STRINGS = Object.freeze({
   },
 });
 
+const STORAGE_KEY = "voronlabs_lang_choice";
+const tables = {};
+
+function normalize(raw) {
+  const code = String(raw || "").trim().toLowerCase().replace("_", "-").split("-")[0];
+  if (code === "iw") return "he";
+  if (code === "in") return "id";
+  return Object.hasOwn(LANGS, code) ? code : "";
+}
+
 /** First supported language in the visitor's browser list; English otherwise. */
 export function detectLang() {
   const list = navigator.languages && navigator.languages.length
     ? navigator.languages
-    : [navigator.language || "en"];
+    : [navigator.language];
   for (const raw of list) {
-    const code = String(raw || "").toLowerCase().split("-")[0];
-    if (SUPPORTED_LANGS.includes(code)) return code;
+    const code = normalize(raw);
+    if (code) return code;
   }
   return "en";
 }
 
 export function resolveInitialLang() {
+  let saved = "";
   try {
-    const urlLang = new URLSearchParams(window.location.search).get("lang");
-    if (urlLang && SUPPORTED_LANGS.includes(urlLang.toLowerCase())) {
-      return urlLang.toLowerCase();
-    }
+    saved = window.localStorage.getItem(STORAGE_KEY);
   } catch (_) {}
+  return normalize(new URLSearchParams(window.location.search).get("lang")) || normalize(saved) || detectLang();
+}
 
+export function rememberLang(lang) {
   try {
-    const saved = window.localStorage.getItem("voronlabs_lang");
-    if (saved && SUPPORTED_LANGS.includes(saved)) {
-      return saved;
-    }
+    window.localStorage.setItem(STORAGE_KEY, lang);
   } catch (_) {}
+}
 
-  return detectLang();
+/** Fetches the table of a language once. Returns the code that can be shown: English if the file cannot be loaded. */
+export async function loadLang(lang) {
+  if (lang === "tr" || lang === "en" || tables[lang]) return lang;
+  try {
+    tables[lang] = (await import(`./lang/${lang}.js`)).default;
+    return lang;
+  } catch (_) {
+    return "en";
+  }
+}
+
+/** Reads a { tr, en } entry (text or list of texts) in the given language. */
+export function pick(entry, lang) {
+  if (lang === "tr" || lang === "en") return entry[lang];
+  const table = tables[lang] || {};
+  const translate = (text) => table[text] || text;
+  return Array.isArray(entry.en) ? entry.en.map(translate) : translate(entry.en);
 }
 
 export function getText(lang, path) {
-  const dict = STRINGS[lang] || STRINGS.en;
-  return path.split(".").reduce((acc, key) => (acc && key in acc ? acc[key] : ""), dict);
+  const read = (dict) => path.split(".").reduce((acc, key) => (acc && key in acc ? acc[key] : ""), dict);
+  return pick({ tr: read(STRINGS.tr), en: read(STRINGS.en) }, lang);
 }

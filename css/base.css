@@ -141,7 +141,7 @@ p {
 .skip-link {
   position: absolute;
   top: -100px;
-  left: 16px;
+  inset-inline-start: 16px;
   z-index: 200;
   background: var(--btn-primary-bg);
   color: var(--btn-primary-fg);
